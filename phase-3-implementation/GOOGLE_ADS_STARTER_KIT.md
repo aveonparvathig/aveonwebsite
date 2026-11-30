@@ -335,6 +335,110 @@ clicks cost about ₹25 (₹46 before).
   in a popup on the same page (`components/forms/LeadDialogHost.tsx`). The ad landing pages under
   `/get-started` are unchanged; they already show the form at the top.
 
+### Changes made 18 Nov 2026
+
+**Results first.** 17 Nov was the first full day under the hard cap and the exact keywords: 380 impressions,
+32 clicks, ₹644.09, one Call or WhatsApp tap, no junk in the 23 clicks whose search term Google shows.
+18 Nov to 17:12: 31 clicks, ₹578.21, no enquiry; 4 of 25 visible clicks were other products' or colleges'
+names, all through the phrase keywords still running ("university management software" in ad group B,
+"school management system/software" in S). The owner chose not to change those yet.
+
+**Why few enquiries (11–17 Nov: 275 clicks, ₹6,769, 4 enquiries).** Phones took 207 clicks and ₹5,005 for
+1 enquiry; computers 67 clicks and ₹1,742 for 3. Hostel keywords in both campaigns took 64 clicks and
+₹1,413 for none. Google Analytics counted 179 visits for the 275 clicks and 76 engaged ones; the form
+itself records no errors. On a phone the landing-page form sits below the pitch. Proposed and not yet
+approved: form first on phones; pause `[hostel management]`.
+
+**Google's Recommendations page (score 73.6%), read 18 Nov.** Auto-apply is off; keep it off.
+- Worth doing: add funds; improve the ads below "Good"; add image assets; add a business logo.
+- Wait: *Maximise conversions* (removes the click caps; too few enquiries to learn from) and
+  *dynamic images*.
+- Do not apply: the spend increase ("55 clicks for ₹919"), **Remove redundant keywords** (it deletes the
+  exact keywords and keeps the phrase ones, undoing the 16 Nov fix), Search partners, Display Expansion,
+  Customer Match.
+
+**Ad text added, 18 Nov at 18:35, owner approved ("Yes, add the text").** Edited in place after the
+schedule ended; Google reviewed each save at once and found no policy issues. Every ad now has 15
+headlines. Nothing was removed or reworded.
+
+| Ad group | Was | Added | Strength after |
+|---|---|---|---|
+| A - College ERP | 12 headlines, 4 descriptions | College Management System · College Management Software · ERP for Colleges in India | Average → Excellent |
+| E - Admissions | 10 headlines, 3 descriptions | College Admission Software · College Admission System · Online Admissions for Colleges · Admission Automation Software · Free Admission Software Demo; description "See your admission process on Aveon in a free 30-minute demo. Itemised quote in 24 hours." | Average → Excellent |
+| N - NAAC | 10 headlines, 3 descriptions | NAAC Software for Colleges · NAAC SSR Software · AQAR Software for IQAC · IQAC Software for Colleges · NAAC Documentation Software; description "One system for IQAC records, SSR and AQAR data. Free demo and free on-campus training." | Poor → Excellent in the editor (list showed "Pending" just after saving) |
+
+How: Ads → hover the ad → pencil, or open
+`/aw/ads/edit/search?campaignId=<campaign>&adId=<ad>&adGroupIdForAd=<ad group>`. A new empty headline field
+appears as each one is filled. Focus the field, confirm it has focus, then type.
+
+**Images and logo: prepared, not uploaded.** Ten product-screen images (square 1200×1200 and landscape
+1200×628) and a square logo are in `ad-assets/`; details in `AD_IMPROVEMENTS_DRAFT_2026-11-18.md`. Google
+asks the advertiser to confirm ownership of the image rights at upload, so that step is the owner's.
+
+### Changes made 19 Nov 2026
+
+- **Thursday review of the phrase-to-exact change (16 Nov): keep it.** Over 17–18 Nov, 4 of 48 visible
+  clicks were junk (8%, under the 10% line), against 74% on the phrase keywords before. The College
+  campaign got 18 clicks on 18 Nov, above the 8-a-day floor. Enquiries are thin: one Call or WhatsApp tap
+  on 17 Nov, none on 18 Nov.
+- **Twenty-one name negatives added to both campaigns** (owner approved the combined list, 117 campaign
+  negatives each, checked in each campaign's list after saving): `cyborg`, `giet`, `jusklik`, `fedena`,
+  `deskrocket`, `digivarsity`, `edumarshal`, `orataro`, `proschool360`, `iimt`, `qualcampus`, `uucms`,
+  `educhanger`, `eskooly` (broad); `"manage academy"`, `"skool 360"`, `"school canvas"`,
+  `"academia serosoft"`, `"kl erp"`, `"preksha cloud"`, `"sjc erp"` (phrase). The list shown to the owner
+  had 22 names; `schoollog` was already a negative since 16 Nov. The first four cost clicks on 18 Nov;
+  the rest had only been shown. "kl" and "sjc" are kept as "name + erp" because the bare letters are too
+  short to block safely.
+- **Nine more name negatives at about 10:50, both campaigns** (owner approved, 126 campaign negatives
+  each, checked in each list after saving): `linways`, `lnct`, `myclasscampus`, `shikshaware` (broad);
+  `"klu erp"`, `"ifw campus"`, `"violet sync"`, `"school ology"`, `"study base"` (phrase). "linways erp"
+  cost one click (₹22.39) that morning; the rest had only been shown. All of the day's name searches in
+  the College campaign came through two phrase keywords in B - Campus Management:
+  "university management software" and "higher education erp". Both are still phrase match.
+- The three ads edited on 18 Nov are approved and rated Excellent. The five exact keywords added on
+  16 Nov are all Eligible.
+- **Day's result, 19 Nov (read 19:35):** 506 impressions, 36 clicks, ₹646.25, **3 enquiries** (1 form,
+  2 Call or WhatsApp taps), all from the School, Hostel & Fees campaign (276 impressions, 17 clicks,
+  ₹246.96). College & University ERP: 230 impressions, 19 clicks, ₹399.29, no enquiry. Junk at 14:11 was
+  1 of 16 visible clicks. Week Mon–Thu ₹3,819.95 of ₹7,000. Prepay balance ₹497.73 at 19:35.
+
+### State on 30 Nov 2026 (read 10:18) — ads are off, balance ₹0.00
+
+- **The prepay balance ran out on about Fri 20 Nov and was not topped up** (last payment still 15 Nov,
+  ₹5,000). 20–21 Nov spent about ₹419; the whole week 23–29 Nov had 34 impressions, 2 clicks, ₹25.56.
+  On 30 Nov: 0 impressions. Billing shows "Funds exhausted"; November net cost ₹10,000.00 with GST.
+- Nothing else has moved: budgets ₹300 + ₹200, the three Smart campaigns paused, all seven live ads
+  Eligible. Both campaigns show "Eligible (Limited) — Limited by search volume".
+- **Last 30 days (31 Oct–29 Nov), from the account:** 3,907 impressions, 368 clicks, ₹8,497.65,
+  7 enquiries, ₹1,213.95 per enquiry. School, Hostel & Fees: 113 clicks, ₹2,242.86, 4 enquiries
+  (₹560.72 each). College & University ERP: 255 clicks, ₹6,254.79, 3 enquiries (₹2,084.93 each).
+- The days-and-hours review planned for 30 Nov has no new data to use; redo it after about two weeks of
+  running ads. The session's hourly checks ended (they last seven days).
+- **Why leads are few — 30-day diagnosis (31 Oct–29 Nov, read 30 Nov):**
+  - *Device:* phones 272 clicks, ₹6,261.30, 2 enquiries (₹3,131 each); computers 94 clicks, ₹2,198.92,
+    5 enquiries (₹440 each). Phones take 74% of the spend.
+  - *Ad group:* School ERP 134 clicks, ₹2,478, 5 enquiries; Campus Management 83 clicks, ₹2,148, 1;
+    College ERP 70 clicks, ₹2,086, 1; Hostel 73 clicks, ₹1,551, 0.
+  - *Landing page:* `/get-started` took 153 clicks and ₹4,233.52, half the spend.
+  - *Form funnel (Analytics, Paid Search, 2–29 Nov):* 242 sessions, 103 engaged, 38 form starts,
+    3 submitted forms, 5 WhatsApp taps, 0 server errors. Validation errors are not tracked.
+  - *Delivery, not verified:* `saveLead` in `lib/leads.ts` always answers "ok", so a visitor sees success
+    and Google counts an enquiry even if the notification email did not go out. Analytics counted 47
+    submitted demo forms site-wide in those 28 days (27 Direct, 9 Organic, 3 Paid); the owner should
+    compare that with the lead emails received.
+  - Proposed, not approved: pause the Hostel ad group.
+- **Phone-first form built on 30 Nov (owner: "Yes, build it"); live only after a push to `main`.**
+  On the `/get-started` ad pages, below the `lg` breakpoint the order is now headline → form → pitch
+  (`components/landing/LandingPage.tsx`). Below `sm` the form shows only name, contact number and
+  institute; product (preselected), email and city sit behind a "Change product or add email" link
+  (`compactOnMobile` on `DemoBookingForm`). Name, phone and institute allow browser autofill on these
+  pages. A new Analytics event `form_invalid` (with `invalid_fields`) fires when submit is pressed with a
+  field failing validation. Desktop layout and the contact, pricing and popup forms are unchanged.
+  Checked locally at 375, 820 and 1280 px wide; no test lead was submitted.
+- **Back on the same morning (read 11:18):** a ₹5,000 UPI payment dated 29 Nov was credited, balance
+  ₹4,926.61, about seven days at ₹600 a day plus GST. Ads serving again: 42 impressions, 6 clicks,
+  ₹140.98 by 11:18. The three Smart campaigns stayed paused after the top-up. Hourly checks restarted.
+
 ---
 
 ## 3. Keywords (start tight — phrase & exact only, no broad)
