@@ -9,9 +9,9 @@ import AuthorBox from "@/components/blog/AuthorBox";
 const post = getStaticPost("what-is-campus-erp")!;
 
 export const metadata: Metadata = {
-  title: "What Is a Campus ERP? Guide for Indian Colleges",
+  title: "What Is Campus ERP? Meaning, Modules & Pricing in India",
   description:
-    "A campus ERP is one integrated system for admissions, academics, exams, fees, hostel, library, HR and accreditation. Modules, pricing and how to choose.",
+    "ERP in college means one system for admissions, attendance, exams, fees, hostel, library, HR and NAAC. See the full form, modules, pricing and how to choose.",
   openGraph: { ...baseOpenGraph, type: "article", publishedTime: post.publishedAt, modifiedTime: post.dateModified },
   keywords: [
     "what is campus ERP",

@@ -192,9 +192,9 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "college-erp": {
-    title: "College ERP Software for Colleges in India",
+    title: "College ERP Software in India: OBE, NAAC, Fees",
     description:
-      "College ERP software for affiliated and autonomous colleges in India: admissions, OBE, COE, fees, hostel, HR and NAAC reporting on one platform.",
+      "College ERP software for affiliated and autonomous colleges: admissions, attendance, OBE, exams, fees, hostel and NAAC reports in one system. Book a demo.",
     keywords: [
       "College ERP Software",
       "College Management Software",
