@@ -17,6 +17,8 @@ export enum EventType {
   FORM_START = "form_start",
   FORM_SUBMIT = "form_submit",
   FORM_ERROR = "form_error",
+  /** Submit pressed but a field failed validation, so nothing was sent. */
+  FORM_INVALID = "form_invalid",
   FORM_FIELD_CHANGE = "form_field_change",
 
   // CTA & Button Clicks

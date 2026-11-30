@@ -117,21 +117,29 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
         </div>
       </header>
 
-      {/* Hero + form above the fold */}
+      {/* Hero + form above the fold.
+          Three grid items: headline, form, pitch. On phones they stack in that
+          order, so the form follows the headline directly (most ad clicks are on
+          phones and few scrolled past the pitch to reach it). From `lg` up the
+          headline and pitch share the left column and the form takes the right,
+          which looks the same as when they were one column. */}
       <section className="bg-navy-50">
-        <div className="mx-auto grid max-w-[1180px] items-start gap-10 px-4 py-12 sm:px-6 lg:grid-cols-[1.08fr_0.92fr] lg:gap-14 lg:py-16">
-          {/* Left: pitch */}
-          <div className="flex flex-col gap-6">
+        <div className="mx-auto grid max-w-[1180px] items-start gap-7 px-4 py-7 sm:px-6 sm:py-12 lg:grid-cols-[1.08fr_0.92fr] lg:grid-rows-[auto_1fr] lg:gap-x-14 lg:gap-y-6 lg:py-16">
+          {/* Left, top: headline */}
+          <div className="flex flex-col gap-4 sm:gap-6 lg:col-start-1 lg:row-start-1">
             <span className="inline-flex items-center gap-2 self-start rounded-full border border-navy-200 bg-white py-1.5 pl-2.5 pr-3.5 text-xs font-extrabold uppercase tracking-[0.1em] text-accent-700">
               <span aria-hidden className="h-2 w-2 rounded-full bg-accent-500" />
               Free 30-minute demo
             </span>
 
-            <h1 className="max-w-[600px] text-[clamp(34px,4.4vw,54px)] font-extrabold leading-[1.08] tracking-[-0.02em] text-navy-900">
+            <h1 className="max-w-[600px] text-[clamp(28px,4.4vw,54px)] font-extrabold leading-[1.08] tracking-[-0.02em] text-navy-900">
               {variant.headlineLead}{" "}
               <span className="text-primary-700">{variant.headlineHighlight}</span>
             </h1>
+          </div>
 
+          {/* Left, bottom: pitch (below the form on phones) */}
+          <div className="order-last flex flex-col gap-6 lg:order-none lg:col-start-1 lg:row-start-2">
             <p className="max-w-[540px] text-lg leading-relaxed text-navy-700">{variant.intro}</p>
 
             <ul className="flex flex-col gap-3.5">
@@ -168,17 +176,17 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
           </div>
 
           {/* Right: the form */}
-          <div id="demo" className="scroll-mt-6 lg:sticky lg:top-6">
+          <div id="demo" className="scroll-mt-6 lg:sticky lg:top-6 lg:col-start-2 lg:row-span-2 lg:row-start-1">
             <div className="overflow-hidden rounded-[20px] border border-navy-200 bg-white shadow-[0_24px_48px_-28px_rgb(16_26_51_/_0.35)]">
               <div className="h-1.5 bg-primary-700" />
-              <div className="p-6 sm:p-7">
+              <div className="p-5 sm:p-7">
                 <h2 className="text-2xl font-extrabold tracking-[-0.01em] text-navy-900">Book your free demo</h2>
                 <p className="mt-1 text-[15px] text-navy-600">
                   No cost, no obligation. We respond within one business day.
                 </p>
                 <div className="mt-5">
                   <ContactFormsProvider>
-                    <DemoBookingForm labeled short defaultProduct={variant.product} />
+                    <DemoBookingForm labeled short compactOnMobile defaultProduct={variant.product} />
                   </ContactFormsProvider>
                 </div>
                 <p className="mt-4 text-center text-sm text-navy-600">
@@ -372,9 +380,9 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
         </div>
       </footer>
 
-      {/* Fixed contact bar on phones and small tablets, where about half the ad
-          clicks arrive and the form sits below the pitch. Taps on tel: and wa.me
-          links are reported by LeadSignals in the root layout. */}
+      {/* Fixed contact bar on phones and small tablets, where most ad clicks
+          arrive. Taps on tel: and wa.me links are reported by LeadSignals in the
+          root layout. */}
       <nav
         aria-label="Quick contact"
         className="fixed inset-x-0 bottom-0 z-40 border-t border-navy-200 bg-white px-3 pt-2.5 pb-[max(0.625rem,env(safe-area-inset-bottom))] shadow-[0_-8px_24px_-16px_rgb(16_26_51_/_0.35)] md:hidden"

@@ -1,7 +1,7 @@
 "use client";
 
 import { useCallback, useId, useState } from "react";
-import { useForm, type Resolver } from "react-hook-form";
+import { useForm, type FieldErrors, type Resolver } from "react-hook-form";
 import { zodResolver } from "@hookform/resolvers/zod";
 import {
   demoBookingSchema,
@@ -36,16 +36,25 @@ interface DemoBookingFormProps {
   short?: boolean;
   /** Product slug to preselect, so a visitor from a product ad need not choose. */
   defaultProduct?: string;
+  /**
+   * Phone layout for ad traffic (use with `short`): below the `sm` breakpoint only
+   * name, phone and institute show. The optional fields, and the product when it
+   * is preselected, sit behind a "More details" link. Wider screens are unchanged.
+   * Also lets the browser autofill name and phone.
+   */
+  compactOnMobile?: boolean;
 }
 
 export default function DemoBookingForm({
   labeled = false,
   short = false,
   defaultProduct = "",
+  compactOnMobile = false,
 }: DemoBookingFormProps) {
   const uid = useId();
   const fieldClass = labeled ? labeledInputClass : inputClass;
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
+  const [moreOpen, setMoreOpen] = useState(false);
   const { trackEvent, trackLead } = useAnalytics();
 
   const {
@@ -143,6 +152,15 @@ export default function DemoBookingForm({
     }
   }
 
+  // Submit pressed with a field failing validation: nothing reaches the server, so
+  // without this event an abandoned attempt is invisible in Analytics.
+  function onInvalid(formErrors: FieldErrors<DemoBookingShortInput>) {
+    trackEvent(EventType.FORM_INVALID, {
+      form_name: "demo_booking",
+      invalid_fields: Object.keys(formErrors).join(","),
+    });
+  }
+
   if (status === "success") {
     return (
       <div className="rounded-2xl border border-primary-100 bg-primary-50 p-8 text-center">
@@ -173,29 +191,37 @@ export default function DemoBookingForm({
   // Placeholder suffix for the two fields that are optional in the short form.
   const star = short ? " (optional)" : " *";
 
+  // Compact phone layout: what is tucked away below `sm`, and whether it is open.
+  // A validation error on a tucked-away field opens it so the message is visible.
+  const productTucked = compactOnMobile && defaultProduct !== "";
+  const showMore = moreOpen || Boolean(errors.email || errors.city || errors.product);
+  const tucked = compactOnMobile && !showMore;
+  // Autofill tokens for the phone layout; the other forms keep autofill off.
+  const auto = (token: string) => (compactOnMobile ? token : "off");
+
   const nameField = (
     <div>
       {labeled && <label htmlFor={`${uid}-name`} className={labelClass}>Name</label>}
-      <input id={`${uid}-name`} placeholder={labeled ? undefined : "Name *"} autoComplete="off" className={fieldClass} {...register("name")} />
+      <input id={`${uid}-name`} placeholder={labeled ? undefined : "Name *"} autoComplete={auto("name")} className={fieldClass} {...register("name")} />
       {errors.name && <p className="mt-1 text-xs text-red-600">{errors.name.message}</p>}
     </div>
   );
   const emailField = (
     <div>
       {labeled && <label htmlFor={`${uid}-email`} className={labelClass}>Work email{optional}</label>}
-      <input id={`${uid}-email`} placeholder={labeled ? undefined : `Email${star}`} type="email" autoComplete="off" className={fieldClass} {...register("email")} />
+      <input id={`${uid}-email`} placeholder={labeled ? undefined : `Email${star}`} type="email" autoComplete={auto("email")} className={fieldClass} {...register("email")} />
       {errors.email && <p className="mt-1 text-xs text-red-600">{errors.email.message}</p>}
     </div>
   );
   const phoneField = (
     <div>
       {labeled && <label htmlFor={`${uid}-phone`} className={labelClass}>Contact number</label>}
-      <input id={`${uid}-phone`} placeholder={labeled ? undefined : "Contact Number *"} type="tel" autoComplete="off" className={fieldClass} {...register("phone")} />
+      <input id={`${uid}-phone`} placeholder={labeled ? undefined : "Contact Number *"} type="tel" autoComplete={auto("tel")} className={fieldClass} {...register("phone")} />
       {errors.phone && <p className="mt-1 text-xs text-red-600">{errors.phone.message}</p>}
     </div>
   );
   const productField = (
-    <div>
+    <div className={productTucked && tucked ? "hidden sm:block" : undefined}>
       {labeled && <label htmlFor={`${uid}-product`} className={labelClass}>Product</label>}
       {/* defaultValue makes the server-rendered HTML show the preselected product before hydration. */}
       <select id={`${uid}-product`} className={fieldClass} defaultValue={defaultProduct} {...register("product")}>
@@ -214,7 +240,7 @@ export default function DemoBookingForm({
   const instituteField = (
     <div>
       {labeled && <label htmlFor={`${uid}-institute`} className={labelClass}>Institute</label>}
-      <input id={`${uid}-institute`} placeholder={labeled ? undefined : "Institute *"} autoComplete="off" className={fieldClass} {...register("institute")} />
+      <input id={`${uid}-institute`} placeholder={labeled ? undefined : "Institute *"} autoComplete={auto("organization")} className={fieldClass} {...register("institute")} />
       {errors.institute && <p className="mt-1 text-xs text-red-600">{errors.institute.message}</p>}
     </div>
   );
@@ -229,7 +255,7 @@ export default function DemoBookingForm({
   return (
     <div className="relative flex flex-1 flex-col">
       <div className="flex flex-1 flex-col">
-    <form onSubmit={handleSubmit(onSubmit)} onFocusCapture={handleFormFocus} noValidate autoComplete="off" className="flex flex-1 flex-col justify-between gap-4">
+    <form onSubmit={handleSubmit(onSubmit, onInvalid)} onFocusCapture={handleFormFocus} noValidate autoComplete={compactOnMobile ? "on" : "off"} className="flex flex-1 flex-col justify-between gap-4">
       {/* Honeypot */}
       <input
         type="text"
@@ -250,10 +276,20 @@ export default function DemoBookingForm({
         {productField}
       </div>
 
-      <div className="grid gap-4 sm:grid-cols-2">
+      <div className={`${tucked ? "hidden sm:grid" : "grid"} gap-4 sm:grid-cols-2`}>
         {short ? emailField : instituteField}
         {cityField}
       </div>
+
+      {tucked && (
+        <button
+          type="button"
+          onClick={() => setMoreOpen(true)}
+          className="-my-1 min-h-11 self-start text-left text-sm font-bold text-primary-700 underline underline-offset-2 sm:hidden"
+        >
+          {productTucked ? "Change product or add email (optional)" : "Add email and city (optional)"}
+        </button>
+      )}
 
       {status === "error" && (
         <p className="rounded-lg bg-red-50 px-4 py-3 text-sm text-red-700">
