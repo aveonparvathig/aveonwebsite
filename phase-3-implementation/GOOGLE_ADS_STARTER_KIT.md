@@ -435,9 +435,72 @@ asks the advertiser to confirm ownership of the image rights at upload, so that 
   pages. A new Analytics event `form_invalid` (with `invalid_fields`) fires when submit is pressed with a
   field failing validation. Desktop layout and the contact, pricing and popup forms are unchanged.
   Checked locally at 375, 820 and 1280 px wide; no test lead was submitted.
+- **Google Recommendations re-read 30 Nov (score 71.2%, auto-apply off, nothing applied).** Worth
+  doing: add images (files ready, rights confirmation is the owner's), three more headlines on the
+  B - Campus Management ad ("Average", 12 of 15), business logo. Leave: Maximise conversions (7
+  enquiries in 30 days is too few), dynamic images, search partners, Customer Match, Google-written
+  ads, Display Expansion, Remove redundant keywords. Of the three suggested keywords only
+  "admission management system" fits, and as exact match.
+  **"Add callouts — missing from 1 campaign" is wrong:** the Assets page shows both Search campaigns
+  already carry the same eight callouts (six at campaign level, two at account level) and they are
+  serving. Nothing to attach; do not apply that card.
+- **Day's result, 30 Nov (read 18:37, schedule off):** 551 impressions, 44 clicks, ₹983.36, no
+  enquiry. College & University ERP 196 impressions, 21 clicks, ₹583.46; School, Hostel & Fees 355
+  impressions, 23 clicks, ₹399.90 (stopped at its ₹400 limit). A catch-up day after ten days off, as on
+  16 Nov; with GST about ₹1,160 left the balance, now ₹3,854.34. Junk at 17:13 was 2 of 36 visible
+  clicks. Owner confirmed the budgets stay ₹300 + ₹200. The phone-first form went live at about 15:00,
+  so most of these clicks saw the old page.
 - **Back on the same morning (read 11:18):** a ₹5,000 UPI payment dated 29 Nov was credited, balance
   ₹4,926.61, about seven days at ₹600 a day plus GST. Ads serving again: 42 impressions, 6 clicks,
   ₹140.98 by 11:18. The three Smart campaigns stayed paused after the top-up. Hourly checks restarted.
+
+### Changes made 1 Dec 2026
+
+Owner said "Yes, make exact" at about 13:35, after the 13:30 check.
+
+- **Why:** by 13:30 the College campaign had 6 clicks and both junk ones (₹45.23, 20% of the day's
+  ₹226.24) came through the last two phrase keywords in B - Campus Management: "alpha campus admin
+  panel" via "university management software" and "agam educational erp" via "higher education erp".
+  The first also matched ncu erp, dmiher erp, erp manav rachna, ct unisys, edu marshall, campus dice
+  and eduloom pro without a click. These were that ad group's only two clicks of the day.
+- **Done (College campaign, ad group B only):** paused "university management software" and "higher
+  education erp" (phrase); added [university management software] and [higher education erp] (exact).
+  Both new keywords showed "Pending — Under review" straight after saving, as the five did on 16 Nov.
+- **B - Campus Management now:** seven exact keywords enabled ([education erp software], [campus
+  management software], [campus management system], [university erp], [campus erp software] and the
+  two new ones); five phrase keywords paused. The College campaign has no enabled phrase keyword left
+  in ad groups A and B. Admissions (E) and NAAC (N) still have theirs; they have had almost no clicks.
+- **Not touched:** bids, budgets (₹300 + ₹200), ads, schedule, negatives, the School campaign.
+- **Expect:** fewer clicks in B (it had 2 of the day's 11). Judge by junk share and enquiries, as with
+  the 16 Nov change. If B falls silent, add exact keywords from clean searches already seen, with a
+  new yes from the owner.
+- **Also on 1 Dec:** Google shows "Protect your account from unauthorised activity" at the top of the
+  account (owner's step). Monday 30 Nov now reads ₹989.70 in the account (₹983.36 at 18:37 that day).
+- **Day's result, Tue 1 Dec (read 18:40, schedule off):** ₹564.29, 28 clicks, 377 impressions, no enquiry.
+  College ₹341.60 for 14 clicks (165 impressions, 8.55% CTR, ₹24.40 a click); School ₹222.69 for 14 clicks
+  (212 impressions, 6.76%, ₹15.91 a click). Junk was 4 of the 27 clicks read by 17:25 (₹80.45): two in
+  College before the 13:35 change, none after it, and "school cloud pro com" twice in School. Monday and
+  Tuesday together: about 73 clicks, no enquiry. Balance still shows ₹3,839.63.
+- **Analytics check on the form (read 19:00 on 1 Dec, owner said "Yes, check"):** 30 Nov to 1 Dec, all
+  channels: 139 sessions, 12 form starts, 2 failed submits, **0 valid submits**. Paid Search: 37 sessions
+  (Monday 26, Tuesday 11 with the day still processing) for 73 ad clicks; 7 form starts (all Monday),
+  1 failed submit, 0 valid submits, 0 phone taps. Baseline 16 to 28 Nov: Paid Search 133 sessions,
+  24 form starts, 4 `form_submit` events; all channels 949 sessions, 149 starts, 44 `form_submit` events
+  (a successful demo form sends two, and our own tests may be in there).
+  - The one `demo_request` in the period was a demo-button click by a referral visitor, not a lead:
+    `trackCTAClick(…, "demo")` sends the same event name. Count leads in Analytics by `form_submit`.
+  - Local test at phone width (375 px, request blocked, nothing sent): name and phone filled with
+    institute empty gives one error on Institute and `form_invalid` with `invalid_fields=institute`;
+    with all three filled, `form_submit` fires and the request is made. The phone form works.
+  - Reading: the form is not broken. Ad visitors start it (Monday 27% of sessions, 18% before) and stop
+    before pressing the button. Two days is too few to call it worse than before: at the old rate 37
+    paid sessions would give about one submission. `invalid_fields` is not a registered custom
+    dimension, so Analytics cannot yet show which field failed.
+  - Open: only 26 of Monday's 45 ad clicks appear as Paid Search sessions.
+  - **Registered 1 Dec, about 19:15 (owner said "Yes, register it"):** custom dimension "Invalid fields"
+    (event scope, parameter `invalid_fields`) in the Aveon Infotech Website property. It fills from
+    events received after that time; the two failed submits before it stay blank. Read it in the
+    Events report by adding "Invalid fields" as a secondary dimension, usually from the next day.
 
 ---
 
