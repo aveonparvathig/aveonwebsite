@@ -33,7 +33,7 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = await loadPost(slug);
   if (!post) return {};
-  return { title: post.title, description: post.excerpt };
+  return { title: getPost(slug)?.seoTitle ?? post.title, description: post.excerpt };
 }
 
 function formatDate(iso: string) {

@@ -1,5 +1,7 @@
 export type Post = {
   title: string;
+  /** Shorter <title> tag; wins over the CMS title for search results only. */
+  seoTitle?: string;
   slug: string;
   excerpt: string;
   author: string;
@@ -12,7 +14,8 @@ export type Post = {
 /** Fallback content mirroring the Sanity `post` schema. */
 export const posts: Post[] = [
   {
-    title: "Integrated ERP vs Point Solutions",
+    title: "Why Integrated ERP Beats Point Solutions for Campuses",
+    seoTitle: "Integrated ERP vs Point Solutions",
     slug: "integrated-erp-vs-point-solutions",
     excerpt:
       "Most institutions run five to ten disconnected tools. Here's what that really costs and what changes when everything shares one database.",
@@ -41,7 +44,8 @@ export const posts: Post[] = [
     ],
   },
   {
-    title: "Going Live in 30 Days: ERP Implementation",
+    title: "Going Live in 30 Days: How Implementation Works",
+    seoTitle: "Going Live in 30 Days: ERP Implementation",
     slug: "erp-implementation-30-days",
     excerpt:
       "ERP has a reputation for year-long rollouts. Our playbook gets campuses live in weeks: here's the process.",
