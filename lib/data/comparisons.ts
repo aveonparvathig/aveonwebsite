@@ -58,7 +58,7 @@ export const comparisons: Comparison[] = [
     vendorFull: "MasterSoft ERP Solutions (iitms.co.in)",
     vendorUrl: "https://www.iitms.co.in/",
     reviewed: "2026-11-13",
-    title: "Aveon vs MasterSoft: College ERP Compared (2026)",
+    title: "Aveon vs MasterSoft: College ERP (2026)",
     description:
       "Aveon vs MasterSoft ERP for Indian colleges and universities: modules, OBE and NAAC support, deployment, pricing model and when each is the better fit.",
     h1: "Aveon vs MasterSoft: Which Campus ERP Fits Your Institution?",
@@ -159,7 +159,7 @@ export const comparisons: Comparison[] = [
     vendorFull: "Camu by Octoze (camudigitalcampus.com)",
     vendorUrl: "https://camudigitalcampus.com/",
     reviewed: "2026-11-13",
-    title: "Aveon vs Camu: Campus ERP and SIS Compared (2026)",
+    title: "Aveon vs Camu: Campus ERP Compared (2026)",
     description:
       "Aveon vs Camu for Indian colleges and universities: SIS and LMS scope, OBE, NAAC and NBA support, deployment, implementation and which fits your campus.",
     h1: "Aveon vs Camu: Comparing Two Campus Platforms for Indian Higher Education",
@@ -249,7 +249,7 @@ export const comparisons: Comparison[] = [
     vendorFull: "Academia ERP by Serosoft (academiaerp.com)",
     vendorUrl: "https://www.academiaerp.com/",
     reviewed: "2026-11-13",
-    title: "Aveon vs Academia ERP: College ERP Compared (2026)",
+    title: "Aveon vs Academia ERP: Compared (2026)",
     description:
       "Aveon vs Academia ERP by Serosoft: modules, NEP 2020 and OBE support, NAAC and NBA reporting, licensing model and deployment, for Indian colleges.",
     h1: "Aveon vs Academia ERP: Which Fits an Indian College Better?",
@@ -348,7 +348,7 @@ export const comparisons: Comparison[] = [
     vendorFull: "UniversityERP / IUMS by Expedien eSolutions (universityerp.com)",
     vendorUrl: "https://www.universityerp.com/",
     reviewed: "2026-11-13",
-    title: "Aveon vs UniversityERP (Expedien IUMS), 2026",
+    title: "Aveon vs UniversityERP (Expedien), 2026",
     description:
       "Aveon vs UniversityERP (Expedien's IUMS) for Indian universities and colleges: modules, agricultural and veterinary focus, OBE and NAAC support, deployment.",
     h1: "Aveon vs UniversityERP (Expedien IUMS)",
@@ -445,7 +445,7 @@ export const comparisons: Comparison[] = [
     vendorFull: "Proctur by Eduspace Technologies (proctur.com)",
     vendorUrl: "https://proctur.com/",
     reviewed: "2026-11-13",
-    title: "Aveon vs Proctur: Coaching App or College ERP? (2026)",
+    title: "Aveon vs Proctur: Coaching App or ERP?",
     description:
       "Aveon vs Proctur compared: coaching-institute software vs college and university ERP. Live classes, white-label apps, OBE, NAAC and pricing, side by side.",
     h1: "Aveon vs Proctur: Coaching Institute Software or College ERP?",

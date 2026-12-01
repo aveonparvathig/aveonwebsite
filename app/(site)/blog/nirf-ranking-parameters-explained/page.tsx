@@ -9,7 +9,7 @@ import AuthorBox from "@/components/blog/AuthorBox";
 const post = getStaticPost("nirf-ranking-parameters-explained")!;
 
 export const metadata: Metadata = {
-  title: "NIRF Ranking Parameters Explained | Weightages",
+  title: "NIRF Ranking Parameters & Weightages",
   description:
     "How NIRF scores institutions: the five parameters (TLR, RP, GO, OI, PR), their weightages by category, the data each needs and how to improve your inputs.",
   openGraph: { ...baseOpenGraph, type: "article", publishedTime: post.publishedAt, modifiedTime: post.dateModified },

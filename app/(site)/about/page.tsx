@@ -6,7 +6,7 @@ import { siteConfig } from "@/lib/constants";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: `About Us: Coimbatore Campus ERP Company Since ${siteConfig.stats.foundedYear}`,
+  title: `About Aveon: Campus ERP Company Since ${siteConfig.stats.foundedYear}`,
   description: `Aveon Infotech is a Coimbatore software company building campus ERP and LMS since ${siteConfig.stats.foundedYear}. Meet the team behind ${siteConfig.stats.institutions} institutions and ${siteConfig.stats.students} students.`,
 };
 

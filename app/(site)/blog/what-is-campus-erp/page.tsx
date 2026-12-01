@@ -9,12 +9,14 @@ import AuthorBox from "@/components/blog/AuthorBox";
 const post = getStaticPost("what-is-campus-erp")!;
 
 export const metadata: Metadata = {
-  title: "What Is Campus ERP? Meaning, Modules & Pricing in India",
+  title: "What Is Campus ERP (ERP in College)?",
   description:
     "ERP in college means one system for admissions, attendance, exams, fees, hostel, library, HR and NAAC. See the full form, modules, pricing and how to choose.",
   openGraph: { ...baseOpenGraph, type: "article", publishedTime: post.publishedAt, modifiedTime: post.dateModified },
   keywords: [
     "what is campus ERP",
+    "ERP in college meaning",
+    "ERP full form in college",
     "campus management system",
     "college ERP meaning",
     "campus ERP modules",
@@ -132,6 +134,21 @@ export default function WhatIsCampusErp() {
             choose one.
           </p>
           <ArticleMeta post={post} />
+          <div className="mt-8 grid gap-3 sm:grid-cols-2">
+            <Link
+              href="/products/college-erp"
+              className="block rounded-xl border border-primary-600/25 bg-primary-50 p-5 transition-colors hover:border-primary-600"
+            >
+              <span className="block text-[15px] font-bold text-navy-900">Choosing a campus ERP for your institution?</span>
+              <span className="mt-1 block text-sm text-navy-700">See Aveon&apos;s campus ERP software for colleges &rarr;</span>
+            </Link>
+            <div className="rounded-xl border border-navy-900/10 bg-navy-50 p-5">
+              <span className="block text-[15px] font-bold text-navy-900">Student looking for your college ERP login?</span>
+              <span className="mt-1 block text-sm text-navy-700">
+                Use the portal link or app your college gave you. Your college office can reset your password.
+              </span>
+            </div>
+          </div>
         </div>
 
         <div className="prose prose-lg max-w-none text-navy-800">

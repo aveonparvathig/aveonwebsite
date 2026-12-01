@@ -8,7 +8,7 @@ import CustomSoftwareContent from "@/components/sections/CustomSoftwareContent";
 import { customSoftwareFaqs } from "@/lib/data/custom-software-faqs";
 
 export const metadata: Metadata = {
-  title: "Custom Software Development Company in Coimbatore",
+  title: "Custom Software Development, Coimbatore",
   description:
     "Custom software development company in Coimbatore, India, building enterprise applications, SaaS platforms and web solutions from MVP to enterprise scale.",
   keywords: [

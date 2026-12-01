@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { siteConfig } from "@/lib/constants";
 import AboutIllustration from "@/components/sections/AboutIllustration";
 
 export default function AboutSection() {
@@ -15,9 +16,16 @@ export default function AboutSection() {
           </h2>
 
           <p className="mt-4.5 max-w-[520px] text-[17px] leading-[1.72] text-navy-700">
-            Aveon Infotech delivers innovative technology solutions that simplify business
-            operations, improve efficiency and help organizations grow. We build reliable
-            digital solutions that solve real-world challenges for modern organizations.
+            Aveon Infotech builds{" "}
+            <Link href="/products/college-erp" className="font-semibold text-primary-600 hover:underline">
+              campus ERP software for colleges
+            </Link>{" "}
+            and{" "}
+            <Link href="/products/university-erp" className="font-semibold text-primary-600 hover:underline">
+              university ERP
+            </Link>
+            , used by {siteConfig.stats.institutions} institutions across India to run admissions, exams, fees,
+            HR, hostel and NAAC reporting on one database.
           </p>
           <p className="mt-3 max-w-[520px] text-[17px] leading-[1.72] text-navy-700">
             Our platforms are engineered to enterprise security and reliability standards, bringing consistent quality to every solution we build.

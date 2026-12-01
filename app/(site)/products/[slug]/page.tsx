@@ -117,7 +117,7 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "coe": {
-    title: "Examination Management System & COE Software",
+    title: "Examination Management & COE Software",
     description:
       "Examination management and COE software for colleges and universities: question papers, timetables, hall seating, evaluation, results and mark sheets.",
     keywords: [
@@ -154,7 +154,7 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "school-erp": {
-    title: "School Management Software & School ERP in India",
+    title: "School ERP & School Management Software",
     description:
       "School management software for CBSE, state-board and matriculation schools: admissions, attendance, fees, exams, report cards, transport and a parent app.",
     keywords: [
@@ -192,11 +192,13 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "college-erp": {
-    title: "College ERP Software in India: OBE, NAAC, Fees",
+    title: "College & Campus ERP Software for India",
     description:
-      "College ERP software for affiliated and autonomous colleges: admissions, attendance, OBE, exams, fees, hostel and NAAC reports in one system. Book a demo.",
+      "College and campus ERP software for affiliated and autonomous colleges: admissions, attendance, OBE, exams, fees, hostel and NAAC reports in one system.",
     keywords: [
       "College ERP Software",
+      "Campus ERP",
+      "Campus ERP Software",
       "College Management Software",
       "College ERP Software in India",
       "College ERP for Affiliated Colleges",

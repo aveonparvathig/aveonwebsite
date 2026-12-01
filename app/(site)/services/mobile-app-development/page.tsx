@@ -7,7 +7,7 @@ import CTASection from "@/components/sections/CTASection";
 import MobileAppContent, { mobileAppFaqs } from "@/components/sections/MobileAppContent";
 
 export const metadata: Metadata = {
-  title: "Mobile App Development Company in Coimbatore",
+  title: "Mobile App Development in Coimbatore",
   description:
     "Mobile app development company in Coimbatore building Android, iOS and cross-platform apps: UI/UX design, API integration, testing, launch and support.",
   keywords: [

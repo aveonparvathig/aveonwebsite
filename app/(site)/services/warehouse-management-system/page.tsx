@@ -7,7 +7,7 @@ import CTASection from "@/components/sections/CTASection";
 import WarehouseContent, { warehouseFaqs } from "@/components/sections/WarehouseContent";
 
 export const metadata: Metadata = {
-  title: "Warehouse Management System (WMS) Software in India",
+  title: "Warehouse Management Software (WMS) India",
   description:
     "Warehouse management software for logistics, distribution and manufacturing in India: real-time inventory, picking and packing, and multi-warehouse control.",
   keywords: [

@@ -6,7 +6,7 @@ import RelatedGuides from "@/components/blog/RelatedGuides";
 import { faqJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "NBA Accreditation Software | OBE, CO-PO & SAR",
+  title: "NBA Accreditation Software: OBE & SAR",
   description:
     "NBA accreditation software for outcome-based education: PO and CO mapping, automatic CO-PO attainment and Self Assessment Report (SAR) preparation.",
   keywords: [

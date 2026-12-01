@@ -5,7 +5,7 @@ import { HeroImage } from "@/components/ui/OptimizedImage";
 import { faqJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "Canteen Management System for Colleges & Campuses",
+  title: "Canteen Management System for Colleges",
   description:
     "Canteen management system for colleges and campuses: cashless ID-card and RFID payments, digital ordering, GST billing, stock and vendor management.",
   keywords: [

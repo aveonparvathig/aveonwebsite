@@ -5,7 +5,7 @@ import CTASection from "@/components/sections/CTASection";
 import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
-  title: "Education ERP Software: 14 Integrated Products",
+  title: "Education ERP Software: 14 Products",
   description: "Explore our complete suite of campus management solutions: Student Information System, LMS, HR/Payroll, Admissions & more.",
   keywords: [
     "university ERP",

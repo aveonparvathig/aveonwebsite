@@ -5,7 +5,7 @@ import RelatedGuides from "@/components/blog/RelatedGuides";
 import { faqJsonLd } from "@/lib/structured-data";
 
 export const metadata: Metadata = {
-  title: "NAAC Accreditation Software | SSR, AQAR & DVV",
+  title: "NAAC Accreditation Software: SSR & AQAR",
   description:
     "NAAC accreditation software that captures evidence across all seven criteria year-round and prepares your SSR, AQAR and DVV data from one IQAC workspace.",
   keywords: [

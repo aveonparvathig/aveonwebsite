@@ -7,7 +7,7 @@ import CTASection from "@/components/sections/CTASection";
 import OffshoreContent, { offshoreFaqs } from "@/components/sections/OffshoreContent";
 
 export const metadata: Metadata = {
-  title: "Offshore Development Team in India for US Companies",
+  title: "Offshore Development Team in India",
   description:
     "Dedicated offshore development teams in India for US companies: developers, QA, DevOps and AI specialists, with 40-60% savings and daily US-hours overlap.",
   keywords: [
