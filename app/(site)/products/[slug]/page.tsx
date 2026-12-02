@@ -15,6 +15,8 @@ import CoeContent, { coeFaqs } from "@/components/sections/CoeContent";
 import LibraryContent, { libraryFaqs } from "@/components/sections/LibraryContent";
 import HostelContent, { hostelFaqs } from "@/components/sections/HostelContent";
 import InventoryContent, { inventoryFaqs } from "@/components/sections/InventoryContent";
+import ModuleDeepContent from "@/components/sections/ModuleDeepContent";
+import { feesContent, onlineExamContent } from "@/lib/data/module-content";
 import { fetchOrFallback } from "@/lib/sanity";
 import { productBySlugQuery } from "@/lib/queries";
 
@@ -32,6 +34,7 @@ const brandedTitles: Record<string, string> = {
   "school-erp": "School Management Software",
   "coe": "Controller of Examination & Examination Management Software",
   "online-examination": "Online Examination Software for Colleges",
+  "fees-management": "Fee Management Software for Colleges & Schools",
 };
 
 async function loadProduct(slug: string): Promise<Product | undefined> {
@@ -50,6 +53,7 @@ const guidesBySlug: Record<string, string[]> = {
   "lms-ai-chatbot": ["ai-in-higher-education", "obe-implementation-guide", "what-is-campus-erp"],
   coe: ["obe-implementation-guide", "nba-accreditation-guide", "naac-accreditation-checklist"],
   "online-examination": ["obe-implementation-guide", "ai-in-higher-education", "what-is-campus-erp"],
+  "fees-management": ["what-is-campus-erp", "erp-migration-best-practices", "benefits-unified-campus-management"],
   "iqac-naac-nba": ["naac-accreditation-checklist", "nba-accreditation-guide", "aicte-approval-compliance-checklist"],
 };
 
@@ -60,10 +64,6 @@ const seoOverrides: Record<string, Metadata> = {
   "lms-ai-chatbot": {
     description:
       "Learning management system with an AI chatbot: courses, learning resources, assessments and instant student assistance in one digital environment.",
-  },
-  "fees-management": {
-    description:
-      "Fee management software for campuses: fee structures, online payments, digital receipts, dues tracking, scholarships and financial reports in one place.",
   },
   "inventory-management": {
     title: "Inventory Management System for Campuses",
@@ -215,6 +215,19 @@ const seoOverrides: Record<string, Metadata> = {
       "College Placement Management Software",
     ],
   },
+  "fees-management": {
+    title: "Fee Management Software for Colleges",
+    description:
+      "Fee management software for colleges and schools: fee structures, installments, online payment, digital receipts, dues, scholarships and reports.",
+    keywords: [
+      "Fee Management Software",
+      "Fee Management Software for Colleges",
+      "College Fee Management System",
+      "School Fee Management Software",
+      "Online Fee Payment System",
+      "Fee Collection Software",
+    ],
+  },
   "online-examination": {
     title: "Online Examination Software for Colleges",
     description:
@@ -265,6 +278,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
     "library-management",
     "hostel-mess",
     "inventory-management",
+    "fees-management",
+    "online-examination",
   ]);
   const hasRichContent = richContentSlugs.has(product.slug);
 
@@ -283,6 +298,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
     ...(product.slug === "library-management" ? [faqJsonLd(libraryFaqs)] : []),
     ...(product.slug === "hostel-mess" ? [faqJsonLd(hostelFaqs)] : []),
     ...(product.slug === "inventory-management" ? [faqJsonLd(inventoryFaqs)] : []),
+    ...(product.slug === "fees-management" ? [faqJsonLd(feesContent.faqs)] : []),
+    ...(product.slug === "online-examination" ? [faqJsonLd(onlineExamContent.faqs)] : []),
   ];
 
   return (
@@ -350,6 +367,8 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {product.slug === "library-management" && <LibraryContent />}
       {product.slug === "hostel-mess" && <HostelContent />}
       {product.slug === "inventory-management" && <InventoryContent />}
+      {product.slug === "fees-management" && <ModuleDeepContent {...feesContent} />}
+      {product.slug === "online-examination" && <ModuleDeepContent {...onlineExamContent} />}
 
       {/* ── Key Features (only for products without a bespoke content page) ── */}
       {!hasRichContent && (
