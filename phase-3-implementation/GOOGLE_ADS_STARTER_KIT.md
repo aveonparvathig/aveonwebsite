@@ -501,6 +501,63 @@ Owner said "Yes, make exact" at about 13:35, after the 13:30 check.
     (event scope, parameter `invalid_fields`) in the Aveon Infotech Website property. It fills from
     events received after that time; the two failed submits before it stay blank. Read it in the
     Events report by adding "Invalid fields" as a secondary dimension, usually from the next day.
+- **Re-read Wed 2 Dec, 10:45:** Tuesday 1 Dec final in Analytics: 78 sessions, 8 form starts, no failed
+  submit, and **one demo form submitted successfully** (2 `form_submit`, no `form_error`) by a visitor
+  from the "AI Assistant" channel, not from an ad. Paid Search on Tuesday: 17 sessions for 28 ad clicks,
+  0 form starts. No `form_invalid` since the dimension was registered, so "Invalid fields" is still empty.
+  Ads on 2 Dec by 10:45: ₹61.80, 4 clicks (all School, 66 impressions); College 24 impressions, 0 clicks.
+
+### Changes made 2 Dec 2026
+
+Owner said "Yes, make exact" at about 14:10, after the 14:05 check.
+
+- **Why:** by 14:05 the School campaign had 11 clicks (₹153.28) and three of the nine visible ones came
+  through two phrase keywords in S - School ERP: "bhc erp" (₹12.78, a college's ERP login) and "aveon erp"
+  (₹13.45, our own name) via "school erp software"; "big brand school erp" (₹13.18) via "school management
+  system". On 1 Dec "school management system" also let in "school cloud pro com" twice (₹35.22).
+- **Done (School campaign, ad group S only, about 14:15):** paused "school management system" and
+  "school erp software" (phrase). Nothing was added: the exact copies [school management system],
+  [school erp software], [school management software] and [school erp] were already there and stay enabled.
+- **S - School ERP now:** four exact keywords enabled; two phrase paused; the phrase keyword "school
+  management software" is still enabled (it was not part of the yes and has not leaked so far).
+- **Not touched:** bids, budgets (₹300 + ₹200), ads, schedule, negatives, Hostel and Fees ad groups, the
+  College campaign. The School campaign still has 45 keywords.
+- **Expect:** fewer School ERP clicks; buyer variants such as "school erp in india" may stop matching.
+- **College on 2 Dec (first full day after the 1 Dec change):** quiet until 11:25 (33 impressions,
+  1 click), then 108 impressions and 6 clicks by 14:05, every visible search through an exact keyword and
+  none a name or login search.
+- **Day's result, Wed 2 Dec (read 08:20 on 3 Dec):** ₹575.16, 30 clicks, 385 impressions, **1 form lead**
+  (conversion action Demo/Lead, value 50). College ₹348.13 for 14 clicks (203 impressions); School ₹227.03
+  for 16 clicks (182 impressions). Ad groups: College ERP 12 clicks ₹298.62, School ERP 10 clicks ₹134.97
+  (the lead), Hostel 6 clicks ₹92.06, Campus Management 2 clicks ₹49.51. Week Mon to Wed: ₹2,129.15.
+- **The lead's search:** "best school management software in india", one click for ₹12.80, matched by the
+  phrase keyword "school management system" in S - School ERP. That is one of the two keywords paused at
+  about 14:15 the same afternoon, minutes after this click. The same keyword also brought "big brand
+  school erp" and, on 1 Dec, "school cloud pro com" twice. Whether to turn it back on (with name
+  negatives) is the owner's call; asked on 3 Dec.
+- **3 Dec 08:20:** balance ₹2,495.08 and Google now shows "Funds running low".
+
+### Changes made 3 Dec 2026
+
+Owner said "Yes, turn it on" at about 09:00, after seeing where Wednesday's lead came from.
+
+- **Done (School campaign only, about 09:10):**
+  - Re-enabled the phrase keyword "school management system" in S - School ERP (status Eligible).
+  - Added seven campaign-level negatives, phrase match: "school cloud pro", "big brand", "bhc", "accsoft",
+    "edutinker", "moccb", "schoolio". The School campaign's negatives went from 126 to 133.
+- **Left as it was:** "school erp software" (phrase) stays paused; its clicks were "bhc erp" and "aveon
+  erp". Bids, budgets (₹300 + ₹200), ads, schedule and the College campaign are untouched. The College
+  campaign's negatives were not changed (still 126).
+- **S - School ERP now:** four exact keywords and two phrase keywords enabled ("school management system",
+  "school management software"); one phrase keyword paused ("school erp software").
+- **Also on 3 Dec, about 09:45 (owner said "yes, add attendance negative"):** added "attendance" (phrase,
+  campaign level) to the School campaign; negatives now 134. Reason: "online attendance for students" took
+  a ₹14.43 click at 09:30 through "school management software" (phrase), and "student attendance app",
+  "smart attendance in school" and "emis attendance" had shown earlier in the week. Cost: a buyer search
+  such as "school attendance management software" is blocked too.
+- **Lesson:** in the School campaign phrase match brings leads as well as name searches, so block names
+  with negatives there rather than pausing the keyword. Check the Conversions column in the search terms
+  report before pausing any keyword.
 
 ---
 
