@@ -667,7 +667,110 @@ enquiries; otherwise pause it and return the ₹50 to College.
 **Order of work:** (1) owner tops up; (2) build and deploy the landing page and form; (3) create the
 campaign paused, owner reviews; (4) move ₹50 from College and enable; (5) add it to the hourly check.
 
-**Landing page built 4 Dec 2026 (owner said "Yes, build page"); local only, not committed or deployed:**
+**Budget request, 4 Dec about 18:10 (open, nothing changed):** the owner asked for the software campaign at
+₹200 a day, so 300 + 200 + 200 = ₹700 a day. The sum is right, but it does not fit the owner's own rule of
+16 Nov: Google may spend twice a daily budget, so ₹700 of budgets means up to ₹1,400 in a day (₹1,652 with
+GST), above the ₹1,000 ceiling. Asked the owner to choose: raise the ceiling to ₹1,400, or keep ₹1,000 and
+fit the software campaign inside ₹500. Also noted: the launch keywords can use only about ₹40 to ₹60 a
+day, so ₹200 needs the broader keywords and a higher click cap; the balance (₹1,245.51) covers about a
+day and a half; and the campaign wizard has a declaration step only the owner can answer.
+
+**Owner's decision, 4 Dec about 18:20: "Keep ₹1,000 ceiling".** The three campaigns must total ₹500 a day.
+The split is still open: recommended College ₹250, School ₹200, Software ₹50 (School untouched, software
+sized to what its keywords can use); the alternative shown to the owner was ₹200 / ₹150 / ₹150.
+
+**Owner's decision, 4 Dec about 18:30: "No - software campaign allocate - 200".** With the ₹1,000 ceiling
+kept, College and School must share ₹300 once the software campaign is switched on. Default proposed to
+the owner: ₹150 each. Their budgets were NOT changed on 4 Dec (still ₹300 and ₹200).
+
+**Owner's instruction, 4 Dec about 18:50: "college - 300, School - 200 and software development - 200".**
+That is how the three budgets already stand in the account, so nothing was changed. It totals ₹700 a
+day, which supersedes the "Keep ₹1,000 ceiling" answer given about 40 minutes earlier: with ₹700 of
+budgets Google may spend up to ₹1,400 in a day (₹1,652 with GST). The owner was told this again and asked
+for an explicit go-ahead to switch the software campaign on; until that yes it stays paused. A normal
+day should come to about ₹650 to ₹800.
+
+**Owner, 4 Dec about 19:00, on seeing the ₹1,400 figure: "no my daily ceiling is 1000.00 only."** The
+₹1,000 ceiling stands. The owner wants both ₹300 / ₹200 / ₹200 and a ₹1,000 day; budgets alone cannot
+give that, because Google may spend twice a daily budget. Two ways were offered: (A) the same proportions
+inside ₹500 (₹215 / ₹143 / ₹142), or (B) keep ₹300 / ₹200 / ₹200 and add an hourly automated rule that
+pauses each campaign for the rest of the day at a spend limit (about ₹360 / ₹240 / ₹240, which with an
+hour's lag keeps the day at about ₹1,000) and switches them back on the next morning. No choice yet;
+the software campaign stays paused and no budget or rule was changed.
+
+**Daily stop added, 4 Dec 2026 about 18:50 to 19:10 (owner said "Yes, add the stop"):** two automated
+rules under Tools → Bulk actions → Rules, both enabled.
+
+- **"Daily cap - pause at spend limit (hourly)"**, rule ID 62930735. Runs every hour on today's cost and
+  has three actions: pause College when cost is above ₹360, pause School above ₹240, pause Software above
+  ₹240 (₹840 in all, leaving room for about an hour's spend before the pause lands). Checked by opening
+  the saved rule ("Hourly using data from today") and by its Preview at 18:58, which said no campaign
+  would change, correct for that day's costs of ₹335 and ₹209. The rules list sometimes prints "Using data
+  from all time" for this rule; that is a display quirk, the saved setting is today.
+- **"Daily cap - switch campaigns back on (morning)"**, rule ID 63014487. Runs daily between 07:00 and
+  08:00 and enables College and School only.
+- Both email the account owner only when they change something or fail.
+- **Software campaign still PAUSED.** Switching it on was blocked as needing the owner's explicit
+  go-ahead, so it was also taken out of the morning rule (otherwise the rule would have switched it on
+  at 07:00). On the owner's yes: enable campaign 24595520765 and add it back to rule 63014487.
+- **Owner, 4 Dec about 19:15: "Keep it paused".** The software campaign stays paused until the owner
+  says to switch it on; do not raise it again unprompted.
+- **Effect while only two campaigns run:** College and School now stop at about ₹360 and ₹240, so a day
+  tops out near ₹600 to ₹700 instead of ₹1,000.
+- Slip while building the first rule: typing into the "Add condition" box fired Google Ads keyboard
+  shortcuts and left the form; nothing in the account changed (all six campaigns re-read unchanged) and the
+  rule was rebuilt by picking the condition from the menu.
+- If one of the three is ever paused by hand and should stay off, remove it from rule 63014487.
+
+**Day's result, Fri 4 Dec (read 18:40, schedule off):** ₹543.85, 28 clicks, 357 impressions, 1 Demo/Lead
+form lead. College ₹335.27 for 13 clicks (215 impressions); School ₹208.58 for 15 clicks (142 impressions)
+with the lead. Week Mon to Fri: ₹3,224.63 and 3 form leads. **Balance ₹6,225.82: a top-up of about ₹5,000
+arrived between 17:25 and 18:40.**
+
+**Campaign created 4 Dec 2026, about 18:10 to 18:35, and left PAUSED:**
+
+- "Search - Software Development - Coimbatore", campaign ID **24595520765**, budget ₹200.00/day, status
+  Paused, start date 7 Dec 2026. Account total of active budgets is still ₹500/day.
+- Settings: Search campaign created "without guidance"; bidding Maximise clicks with a ₹45 maximum CPC
+  limit; networks Google Search only (search partners and Display unticked); location India, "Presence"
+  (people in or regularly in India); AI Max off; Google's AI keyword and asset generation skipped.
+- Ad schedule: Mon to Fri 08:30 to 18:30, Saturday 08:30 to 13:30, no Sunday.
+- One ad group, still named "Ad group 1", with four exact keywords: [software development company in
+  coimbatore], [software development companies in coimbatore], [custom software development company in
+  coimbatore], [software development services in coimbatore].
+- One responsive search ad to `https://www.aveoninfotech.com/get-started/software` with the 12 headlines
+  and 4 descriptions listed below; Google rated it "Good".
+- 31 campaign-level phrase negatives: job, jobs, career, careers, vacancy, hiring, fresher, freshers,
+  internship, intern, salary, walk in, interview, course, courses, training, institute, class, classes,
+  tutorial, free, download, list, top 10, reviews, glassdoor, naukri, linkedin, address, phone number,
+  contact number.
+- Google pre-selected its own recommended budget of ₹1,536.34/day on the budget step; changed to a custom
+  ₹200.00 before publishing. Its estimate at ₹200 was 147 clicks and ₹1,400 a week.
+- **Slip, corrected:** on the settings page the wizard scrolled itself to the "EU political ads" question
+  and a click meant for a network tick box selected "Yes" there. The page was reloaded before anything was
+  saved, which cleared it (both options unselected). After the location was set to India only, Google no
+  longer showed that question, so nobody answered it. For the rest of the setup every control was focused
+  and checked from the page first and then operated with the keyboard.
+- **Not done yet:** the second ad group for mobile apps ([mobile app development company in coimbatore],
+  [app development company in coimbatore], [mobile app developers in coimbatore]); renaming "Ad group 1";
+  the held-back keyword [software company in coimbatore]; adding the campaign to the hourly check.
+- **To go live (each needs the owner's yes):** top-up; lower College and School so the three total ₹500;
+  then switch the campaign on. It cannot run before its start date of 7 Dec.
+
+**Ad text used (lengths checked 4 Dec: headlines 30 or under, descriptions 90 or under):**
+
+- Final URL: `https://www.aveoninfotech.com/get-started/software`
+- Headlines: Software Company in Coimbatore (30) · Software Development Company (28) · Custom Software
+  Development (27) · Mobile App Development (22) · App Development in Coimbatore (29) · Web, Mobile & SaaS
+  Apps (23) · Built Around Your Business (26) · From Requirement to Go-Live (27) · Free Project
+  Consultation (25) · Talk to Our Team (16) · Aveon Infotech, Coimbatore (26) · Coimbatore Based Since
+  2012 (27).
+- Descriptions: "Custom web, mobile and SaaS applications built around how your business works." (78) ·
+  "Coimbatore development centre serving clients across India. Request a free consultation." (88) ·
+  "From requirement study to go-live with one team. Tell us what you need built." (77) · "Applications
+  built to work with your existing systems and data. Talk to our team." (81).
+
+**Landing page built 4 Dec 2026 (owner said "Yes, build page"); deployed 4 Dec 18:04 (commit 3248e31):**
 
 - `/get-started/software` → `app/get-started/software/page.tsx` (noindex) rendering
   `components/landing/SoftwareLandingPage.tsx`. It is a separate component, so the ERP landing pages
