@@ -218,8 +218,10 @@ const seoOverrides: Record<string, Metadata> = {
   "fees-management": {
     title: "Fee Management Software for Colleges",
     description:
-      "Fee management software for colleges and schools: fee structures, installments, online payment, digital receipts, dues, scholarships and reports.",
+      "Fee management software for colleges and schools: Razorpay, PayU, Paytm and more, multi-bank collection, Tally integration, reminders and digital receipts.",
     keywords: [
+      "Online Fee Collection Software",
+      "Fee Management Software with Tally Integration",
       "Fee Management Software",
       "Fee Management Software for Colleges",
       "College Fee Management System",

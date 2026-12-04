@@ -5,6 +5,12 @@ import type { ModuleDeepContentProps } from "@/components/sections/ModuleDeepCon
  * Feature claims stay within what lib/data/products.ts and the ad landing
  * pages already state; do not add named gateways, accounting integrations or
  * numbers without the owner's confirmation.
+ *
+ * Fees page, confirmed by the owner on 4 Dec 2026: the six supported gateways
+ * (TechProcess, Razorpay, PayU, PhonePe, Paytm, CCAvenue), multiple bank
+ * accounts, Tally, mobile app payment and SMS/email/app reminders. Wording is
+ * "supported gateways" (not "partners") and one-way "transfer to Tally" until
+ * the owner confirms formal partnerships or two-way sync.
  */
 
 export const feesContent: ModuleDeepContentProps = {
@@ -12,33 +18,38 @@ export const feesContent: ModuleDeepContentProps = {
   intro: [
     "Fee management software is the part of a campus ERP that runs a college's fee office: it holds every fee structure, collects payments online, issues digital receipts, tracks dues and records scholarships, concessions, refunds and adjustments, then turns all of it into financial reports. Aveon Fees Management does this on the same database as admissions, academics and examinations, so a student's fee record is the same record every other office sees.",
     "Most Indian colleges still split fee work between a counter register, a spreadsheet of dues and a separate accounting package. Every term that means re-typing receipts, chasing parents for payments that were already made, and reconciling totals by hand before the auditor arrives. With fees inside the ERP, the fee structure is set once per programme and batch, every payment lands against the right student and head, and the accounts team reads collections and outstanding dues from a dashboard instead of compiling them.",
+    "Online collection is not tied to one provider. Aveon supports TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue, and a college can run more than one gateway and more than one bank account in the same ERP, with each gateway mapped to the account it settles into. Parents and students pay from the Aveon mobile app or the web portal by UPI, card or net banking; the counter still records cash and cheque. Fee collection transactions are transferred to Tally under the fee heads you configured, so the accounts team does not key the same receipts twice.",
     "You can start with the fees module on its own and add admissions, exams, hostel or HR later without migrating data between systems.",
   ],
   stepsTitle: "How fee collection works in Aveon",
   steps: [
-    { title: "Set up fee structures", text: "Define fee heads, amounts and installment plans per programme, batch and category, once, before the term starts." },
+    { title: "Set up fee structures", text: "Define fee heads, amounts, late fees and installment plans per programme, batch, category and academic year, once, before the term starts." },
     { title: "Apply to students", text: "Apply each structure to students by programme and batch instead of keying fees in student by student." },
-    { title: "Collect payments online", text: "Parents and students pay online through the integrated payment gateway, and the payment posts to their fee account." },
-    { title: "Issue digital receipts", text: "Every payment produces a digital receipt immediately, so duplicate or lost paper receipts stop being a problem." },
-    { title: "Track dues and adjustments", text: "Outstanding dues, scholarships, concessions, waivers, refunds and fee adjustments sit together on each student's account." },
-    { title: "Report and reconcile", text: "Collection, dues and concession reports come from the system for the management, the auditor and the accounts team." },
+    { title: "Remind students and parents", text: "Reminders go out by SMS, email and the mobile app before each due date, and again when an installment is overdue." },
+    { title: "Collect and issue receipts", text: "Parents pay through the app or portal, or at the counter by cash or cheque. The payment posts to the student's account and a digital receipt is issued at once." },
+    { title: "Track dues and adjustments", text: "Outstanding dues, partial payments, scholarships, concessions, waivers, refunds and fee adjustments sit together on each student's account." },
+    { title: "Reconcile and report", text: "Check collections bank by bank and gateway by gateway, transfer the entries to Tally, and read collection and dues reports from the dashboard." },
   ],
   featuresTitle: "Fee management features",
   features: [
     { title: "Fee structures & installment plans", text: "Programme-, batch- and category-wise fee heads with installment schedules that match how your college actually bills." },
-    { title: "Online payment gateway integration", text: "Students and parents pay online; payments post to the student's fee account without manual entry." },
-    { title: "Digital receipts", text: "Instant, consistent receipts for every payment, retrievable later from the student's record." },
-    { title: "Dues tracking", text: "See who owes what, for which head and installment, across the whole college or one class." },
+    { title: "Multiple payment gateways", text: "Supported gateways: TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue. Run one or several; UPI, card and net banking payments post to the student's fee account without manual entry, and failed or pending transactions are tracked separately." },
+    { title: "Multiple bank accounts", text: "Configure every institutional bank account, map each gateway to the account it settles into, and read collections bank-wise when you reconcile." },
+    { title: "Mobile app fee payment", text: "Parents and students see fee details, dues and upcoming installments in the Aveon mobile app, pay from it and download receipts later." },
+    { title: "Automated fee reminders", text: "Scheduled reminders before the due date, overdue notices and payment confirmations by SMS, email and app notification, in place of phone follow-ups." },
+    { title: "Tally integration", text: "Fee collection transactions are transferred to Tally under your configured fee heads, which removes duplicate entry and shortens bank reconciliation." },
+    { title: "Digital receipts", text: "Instant receipts for online, cash and cheque payments, retrievable and reprintable from the student's record, with cancelled and adjusted receipts kept on file." },
+    { title: "Dues tracking", text: "See who owes what, for which head and installment, across the whole college or one class, including partial payments and defaulter lists." },
     { title: "Scholarships, concessions & waivers", text: "Record scholarships, concessions and waivers against the right student and fee head so dues are always correct." },
-    { title: "Refunds & fee adjustments", text: "Handle refunds and corrections with a record of what changed, instead of overwriting the original entry." },
-    { title: "Financial reports & dashboards", text: "Collections, outstanding dues and concession totals for the principal, management and auditors." },
+    { title: "Refunds & fee adjustments", text: "Handle refunds, excess and advance payments and corrections with an approval record and audit trail, instead of overwriting the original entry." },
+    { title: "Financial reports & dashboards", text: "Collections by day, month, semester, course, payment mode, bank and gateway, plus outstanding dues and concession totals for the principal, management and auditors." },
     { title: "One record with the rest of the ERP", text: "Fees share the student record with admissions, academics, examinations and hostel, so offices stop reconciling separate lists." },
   ],
   rolesTitle: "Who uses it",
   roles: [
     { role: "Accounts & fee office", text: "Set up structures, record payments, issue receipts and follow up on dues from one screen." },
     { role: "Principal & management", text: "See collections and outstanding dues at any time without asking for a spreadsheet." },
-    { role: "Students & parents", text: "Pay online and get a receipt immediately, without a trip to the counter." },
+    { role: "Students & parents", text: "Pay from the mobile app, get a receipt immediately and check dues and past payments without a trip to the counter." },
     { role: "Scholarship & admin staff", text: "Apply scholarships and concessions to the right students and heads with a clear record." },
   ],
   connectedTitle: "Connected Aveon modules",
@@ -57,8 +68,24 @@ export const feesContent: ModuleDeepContentProps = {
       answer: "Yes. Colleges can start with Aveon Fees Management alone and add other modules later. Because every Aveon module uses one database, adding modules later needs no data migration between them.",
     },
     {
-      question: "Does Aveon support online fee payment?",
-      answer: "Yes. Aveon Fees Management includes online payment gateway integration, so students and parents can pay online and receive a digital receipt.",
+      question: "Which payment gateways does Aveon Fees Management support?",
+      answer: "Aveon supports TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue. Students and parents can pay by UPI, debit or credit card and net banking, and each successful payment updates the student's fee account and produces a digital receipt.",
+    },
+    {
+      question: "Can a college use more than one payment gateway at the same time?",
+      answer: "Yes. Several gateways can run in the same ERP, subject to the college's own arrangement with each provider. Collections are reported gateway-wise, so each one can be reconciled separately.",
+    },
+    {
+      question: "Can we manage multiple bank accounts in one ERP?",
+      answer: "Yes. A college can configure all its institutional bank accounts, map each payment gateway to the account it settles into, and view collections and transaction references bank-wise.",
+    },
+    {
+      question: "Does Aveon Fees Management integrate with Tally?",
+      answer: "Yes. Fee collection transactions are transferred from Aveon to Tally, organised by the fee heads you configured. The accounts team does not re-enter receipts, and bank reconciliation starts from matching figures.",
+    },
+    {
+      question: "Can parents pay fees through a mobile app?",
+      answer: "Yes. In the Aveon mobile app, parents and students can view fee details, pending dues and upcoming installments, pay online, see past payments and download receipts. Reminders reach them by SMS, email and app notification.",
     },
     {
       question: "Can the software handle installments, scholarships and concessions?",
