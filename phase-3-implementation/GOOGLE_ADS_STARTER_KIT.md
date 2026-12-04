@@ -555,9 +555,138 @@ Owner said "Yes, turn it on" at about 09:00, after seeing where Wednesday's lead
   a ₹14.43 click at 09:30 through "school management software" (phrase), and "student attendance app",
   "smart attendance in school" and "emis attendance" had shown earlier in the week. Cost: a buyer search
   such as "school attendance management software" is blocked too.
+- **Day so far, Thu 3 Dec (read 17:25):** ₹513.29, 27 clicks, 316 impressions, no lead. College ₹301.01
+  for 12 clicks, all visible ones buyer searches through exact keywords. School ₹212.28 for 15 clicks;
+  of the 10 listed, 3 were junk (₹43.62): "online attendance for students" (before the negative),
+  "erpschoollog" and "tripura school management system", the last two through the re-enabled phrase
+  keyword "school management system". Balance ₹1,930.06.
+- **Also on 3 Dec, about 17:40 (owner said "Yes, add them"):** added "erpschoollog" and "tripura" (phrase,
+  campaign level) to the School campaign; negatives now 136. "schoollog" was already there as a broad
+  negative, which does not block the one-word form "erpschoollog", so it was not added again.
+- **Day's result, Thu 3 Dec (read 10:25 on 4 Dec):** ₹551.63, 29 clicks, 325 impressions, **1 lead**
+  (value 50, the Demo/Lead value; not segmented by conversion action this time). College ₹325.75 for
+  13 clicks (137 impressions) with the lead; School ₹225.88 for 16 clicks (188 impressions). The lead's
+  search was "academic erp" (2 clicks, ₹54.05), matched as a close variant of the exact keyword
+  [college erp software] in A - College ERP. Week Mon to Thu: ₹2,680.78 and 2 form leads.
+- **Fri 4 Dec (read 16:00):** ₹479.00, 26 clicks, 265 impressions, **1 Demo/Lead form lead** (confirmed by
+  segmenting on conversion action). The lead's search was "school erp software", one click for ₹12.27
+  through the exact keyword [school erp software] in S - School ERP. College ₹256.28 for 10 clicks, School
+  ₹222.72 for 16 clicks; no clear junk click among the 25 listed. Week Mon to Fri 16:00: ₹3,159.78 and
+  3 form leads. Balance ₹1,362.20.
+- **Slip during that check:** while setting Segment back to None, the page shifted after the button's
+  position was read and the click opened the inline budget editor of the paused "Online Examination
+  software" campaign (₹65.00). It was cancelled without saving and all five budgets were re-read
+  unchanged. Before clicking a toolbar button from a position read off the page, confirm with
+  `document.elementFromPoint` that the button is still under that point, and do not scroll in between.
 - **Lesson:** in the School campaign phrase match brings leads as well as name searches, so block names
   with negatives there rather than pausing the keyword. Check the Conversions column in the search terms
   report before pausing any keyword.
+
+### Plan: software development campaign (4 Dec 2026, NOT built)
+
+Owner asked on 4 Dec to add software development keywords and said "Yes, plan it". Nothing below exists
+in the account yet. Building the page, creating the campaign and moving budget each need a yes.
+
+**Decision: a third Search campaign, not keywords inside the ERP campaigns.** The ERP ads and landing
+pages offer a free ERP demo to colleges and schools; a business looking for a software vendor needs its
+own ad and page, and its clicks should not draw on the ERP budgets.
+
+**Keyword Planner figures (India, all languages, Google search, read 4 Dec):**
+
+| Keyword | Searches a month | Top-of-page bid, low to high |
+|---|---|---|
+| software development company in coimbatore | 390 | ₹17 to ₹44 |
+| mobile app development company in coimbatore | 390 | ₹31 to ₹88 |
+| app development company in coimbatore | 140 | ₹23 to ₹88 |
+| software company in coimbatore | 3,600 | ₹20 to ₹90 |
+| software development company in chennai | 590 | ₹29 to ₹205 |
+| custom software development company | 2,900 | ₹43 to ₹163 |
+| custom software development services | 1,900 | ₹52 to ₹238 |
+| software development company | 6,600 | ₹41 to ₹154 |
+| mobile app development company | 9,900 | ₹69 to ₹290 |
+| web application development company | 390 | ₹54 to ₹203 |
+| erp software development company | 720 | ₹34 to ₹423 |
+| warehouse management software | 4,400 | ₹25 to ₹110 |
+| order management software | 1,300 | ₹53 to ₹208 |
+| business process automation software | 590 | ₹47 to ₹232 |
+| hire dedicated developers | 720 | ₹106 to ₹1,091 |
+| software development (bare term) | 12,100 | ₹35 to ₹167 |
+
+"offshore software development company" (170) and "software development company in tamil nadu" had no
+bid data. The lookup left a draft keyword plan in Keyword Planner (plan 1447857425); it is not a campaign.
+
+**Phase 1 (launch): Coimbatore-named searches only.**
+
+- Campaign "Search - Software Development - Coimbatore", Search network only, location India (the city in
+  the keyword does the targeting), same schedule as the ERP campaigns, Maximise clicks with a ₹45 cap.
+- Ad group D - Software Development, exact match: [software development company in coimbatore],
+  [software development companies in coimbatore], [custom software development company in coimbatore],
+  [software development services in coimbatore].
+- Ad group M - Mobile Apps, exact match: [mobile app development company in coimbatore],
+  [app development company in coimbatore], [mobile app developers in coimbatore].
+- About 920 searches a month across the three measured keywords, so expect one or two clicks a working
+  day and ₹40 to ₹60 of spend. ₹100 a day would not be used.
+- **Budget (owner's rule: total stays ₹500):** proposed College ₹250, School ₹200, Software ₹50. School ERP
+  is left alone because it produced two of the week's three leads. Worst case is still 2 × ₹500 = ₹1,000.
+- Held back: [software company in coimbatore] (3,600 a month, but many of those searchers want a job or a
+  list of employers). Add it only after the negatives below have proved themselves.
+
+**Negatives from day one (campaign level, phrase):** job, jobs, career, careers, vacancy, hiring, fresher,
+freshers, internship, intern, salary, walk in, interview, course, courses, training, institute, class,
+classes, tutorial, free, download, list, top 10, reviews, glassdoor, naukri, linkedin, address, phone number,
+contact number.
+
+**Ad text (draft, check lengths in the editor; claims only from the site):**
+
+- Headlines: Software Company in Coimbatore · Custom Software Development · Mobile App Development ·
+  Web, Mobile & SaaS Apps · Built Around Your Business · From Requirement to Go-Live · Free Project
+  Consultation · Talk to Our Team · Aveon Infotech, Coimbatore · Coimbatore Based Since 2012.
+- Descriptions: "Custom web, mobile and SaaS applications built around how your business works." ·
+  "Coimbatore development centre serving clients across India. Request a free consultation." ·
+  "From requirement study to go-live with one team. Tell us what you need built."
+- The founding year is 2012 (`siteConfig.stats.foundedYear`, owner's decision of 4 Nov 2026; an earlier
+  draft of this plan said 2010, which was dropped). To confirm with the owner before use: that the first
+  consultation is free (the service page already offers "a Free Consultation"). No client counts, prices
+  or delivery times: none is confirmed for software projects.
+
+**Landing page (must exist before any ad runs):** a new page such as `/get-started/software`, with a short
+project enquiry form (name, phone, company; email and "what do you need built" optional). The existing
+`/get-started` layout and demo form are ERP-specific (product list, modules, on-campus training), so this
+is a new variant plus a new form, sending the lead through `saveLead()` and firing the existing Demo/Lead
+conversion so Google Ads counts it. The service pages `/services/custom-software-development` and
+`/services/mobile-app-development` send visitors to `/contact`, which is too long a path for ad traffic.
+
+**Phase 2 (only if phase 1 brings enquiries):** a Tamil Nadu-only campaign for [custom software development
+company] and [custom software development services], and a product-style ad group for [warehouse management
+software] and [order management software]. Their bids start near or above ₹45, so they need a higher cap
+and a budget decision.
+
+**How to judge it:** four weeks or about 40 clicks. Keep it if it brings at least two real project
+enquiries; otherwise pause it and return the ₹50 to College.
+
+**Order of work:** (1) owner tops up; (2) build and deploy the landing page and form; (3) create the
+campaign paused, owner reviews; (4) move ₹50 from College and enable; (5) add it to the hourly check.
+
+**Landing page built 4 Dec 2026 (owner said "Yes, build page"); local only, not committed or deployed:**
+
+- `/get-started/software` → `app/get-started/software/page.tsx` (noindex) rendering
+  `components/landing/SoftwareLandingPage.tsx`. It is a separate component, so the ERP landing pages
+  (`LandingPage.tsx`, `variants.ts`, `DemoBookingForm.tsx`) are untouched.
+- `components/forms/ProjectEnquiryForm.tsx`: name, contact number and company required; email and "What
+  do you need built?" optional and, on phones, behind a link. Events use `form_name: project_enquiry`
+  (`form_start` once, `form_submit`, `form_invalid` with `invalid_fields`, `form_error`); a successful send
+  fires the existing Google Ads lead conversion.
+- `app/api/project-enquiry/route.ts` with `projectEnquirySchema` in `lib/validations.ts`; the lead goes
+  through `saveLead()` with subject "[Website] Project enquiry: software development" and source `other`
+  (an existing value, so the Office 365 flow needs no change).
+- Copy repeats what `/services` and `/services/custom-software-development` already say. Left out on
+  purpose: the prices (₹15–25L and up), timelines, ISO 27001 / SOC 2 / 99.9% uptime and 90-day support
+  claims that the service page and its FAQ carry; the owner has not confirmed those for ads.
+- Tested locally at 375 px and 1280 px with the request blocked: empty company gives one error and
+  `form_invalid` with `company`; a complete form fires `form_submit` and makes the POST. The API returns
+  422 for an empty body and for a bad phone number. `/get-started`, `/get-started/school-erp` still 200 and
+  an unknown path still 404. `tsc`, lint and `npm run build` pass. Not tested: a real submission end to
+  end (it would send a real lead email).
 
 ---
 
