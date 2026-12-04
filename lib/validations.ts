@@ -61,6 +61,21 @@ export const demoBookingShortSchema = z.object({
   city: z.string().max(120).optional(),
 });
 
+/**
+ * Project enquiry (software development ad landing page): name, phone and
+ * company are required; email and a short description are optional.
+ */
+export const projectEnquirySchema = z.object({
+  name: demoBookingBase.name,
+  phone: demoBookingBase.phone,
+  company: z.string().min(2, "Please enter your company or organisation"),
+  email: z.union([z.literal(""), z.string().email("Please enter a valid email")]).optional(),
+  requirement: z.string().max(1000, "Please keep this under 1,000 characters").optional(),
+  /** Honeypot — must stay empty. */
+  website: z.string().max(0).optional().or(z.literal("")),
+  attribution: attributionSchema,
+});
+
 export const subscribeSchema = z.object({
   email: z.string().email("Please enter a valid email"),
   name: z.string().max(120).optional().or(z.literal("")),
@@ -74,4 +89,5 @@ export const subscribeSchema = z.object({
 export type ContactInput = z.infer<typeof contactSchema>;
 export type DemoBookingInput = z.infer<typeof demoBookingSchema>;
 export type DemoBookingShortInput = z.infer<typeof demoBookingShortSchema>;
+export type ProjectEnquiryInput = z.infer<typeof projectEnquirySchema>;
 export type SubscribeInput = z.infer<typeof subscribeSchema>;
