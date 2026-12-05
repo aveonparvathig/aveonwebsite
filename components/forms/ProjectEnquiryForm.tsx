@@ -21,7 +21,8 @@ const errorClass = "mt-1 text-xs text-red-600";
 
 const FORM_NAME = "project_enquiry";
 
-export default function ProjectEnquiryForm() {
+/** `service` is the landing page's key (softwareVariants), sent with the lead. */
+export default function ProjectEnquiryForm({ service }: { service?: string }) {
   const uid = useId();
   const [status, setStatus] = useState<"idle" | "submitting" | "success" | "error">("idle");
   const [moreOpen, setMoreOpen] = useState(false);
@@ -50,7 +51,7 @@ export default function ProjectEnquiryForm() {
       const res = await fetch("/api/project-enquiry", {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ ...data, attribution: getAttribution() }),
+        body: JSON.stringify({ ...data, service, attribution: getAttribution() }),
       });
       if (!res.ok) throw new Error(await res.text());
 
@@ -59,7 +60,7 @@ export default function ProjectEnquiryForm() {
         leadType: "form",
         source: "project_enquiry_form",
         value: 50,
-        properties: { form_name: FORM_NAME },
+        properties: { form_name: FORM_NAME, ...(service ? { service } : {}) },
       });
       // Paid-channel conversion (Google Ads + Meta), same lead action as the demo form.
       trackConversion("project_lead", 50);

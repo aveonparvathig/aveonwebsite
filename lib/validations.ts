@@ -71,6 +71,8 @@ export const projectEnquirySchema = z.object({
   company: z.string().min(2, "Please enter your company or organisation"),
   email: z.union([z.literal(""), z.string().email("Please enter a valid email")]).optional(),
   requirement: z.string().max(1000, "Please keep this under 1,000 characters").optional(),
+  /** Which landing page the enquiry came from (a softwareVariants `service` key). */
+  service: z.string().max(40).optional(),
   /** Honeypot — must stay empty. */
   website: z.string().max(0).optional().or(z.literal("")),
   attribution: attributionSchema,
