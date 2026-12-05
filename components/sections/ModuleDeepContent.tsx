@@ -10,8 +10,14 @@ export type ModuleDeepContentProps = {
   steps: { title: string; text: string }[];
   featuresTitle: string;
   features: { title: string; text: string }[];
+  /** Optional: reports grouped by type, shown after the features. */
+  reportsTitle?: string;
+  reportGroups?: { title: string; items: string[] }[];
   rolesTitle: string;
   roles: { role: string; text: string }[];
+  /** Optional: short outcome statements, shown after the roles. */
+  benefitsTitle?: string;
+  benefits?: string[];
   connectedTitle: string;
   connected: { label: string; href: string; text: string }[];
   faqs: ModuleFaq[];
@@ -55,6 +61,24 @@ export default function ModuleDeepContent(p: ModuleDeepContentProps) {
         </div>
       </section>
 
+      {p.reportGroups && p.reportGroups.length > 0 && (
+        <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-navy-900 sm:text-3xl">{p.reportsTitle ?? "Reports"}</h2>
+          <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+            {p.reportGroups.map((g) => (
+              <div key={g.title} className="rounded-xl border border-navy-100 bg-white p-5 shadow-card">
+                <h3 className="text-base font-bold text-navy-900">{g.title}</h3>
+                <ul className="mt-3 list-disc space-y-1.5 pl-5 text-sm leading-relaxed text-navy-700 marker:text-primary-600">
+                  {g.items.map((item) => (
+                    <li key={item}>{item}</li>
+                  ))}
+                </ul>
+              </div>
+            ))}
+          </div>
+        </section>
+      )}
+
       <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-navy-900 sm:text-3xl">{p.rolesTitle}</h2>
         <div className="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
@@ -66,6 +90,31 @@ export default function ModuleDeepContent(p: ModuleDeepContentProps) {
           ))}
         </div>
       </section>
+
+      {p.benefits && p.benefits.length > 0 && (
+        <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
+          <h2 className="text-2xl font-bold text-navy-900 sm:text-3xl">{p.benefitsTitle ?? "Benefits"}</h2>
+          <ul className="mt-8 grid gap-x-8 gap-y-4 rounded-xl bg-navy-50 p-6 sm:grid-cols-2">
+            {p.benefits.map((b) => (
+              <li key={b} className="flex items-start gap-3 text-[15px] leading-relaxed text-navy-800">
+                <svg
+                  className="mt-0.5 h-5 w-5 shrink-0 text-primary-600"
+                  viewBox="0 0 20 20"
+                  fill="currentColor"
+                  aria-hidden="true"
+                >
+                  <path
+                    fillRule="evenodd"
+                    d="M16.7 5.3a1 1 0 0 1 0 1.4l-7.5 7.5a1 1 0 0 1-1.4 0L3.3 9.7a1 1 0 1 1 1.4-1.4l3.8 3.8 6.8-6.8a1 1 0 0 1 1.4 0Z"
+                    clipRule="evenodd"
+                  />
+                </svg>
+                <span>{b}</span>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="mx-auto max-w-7xl px-4 pt-14 sm:px-6 lg:px-8">
         <h2 className="text-2xl font-bold text-navy-900 sm:text-3xl">{p.connectedTitle}</h2>

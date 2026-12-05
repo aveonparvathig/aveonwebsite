@@ -42,7 +42,11 @@ for (const { route, file } of staticRoutes()) {
 
 // Product pages served by the dynamic [slug] route share one template and one
 // data file, so they share a date; sitemap.ts looks this key up for them.
-const productTemplate = lastEdited([`${SITE_DIR}/products/[slug]/page.tsx`, "lib/data/products.ts"]);
+const productTemplate = lastEdited([
+  `${SITE_DIR}/products/[slug]/page.tsx`,
+  "lib/data/products.ts",
+  "lib/data/module-content.ts",
+]);
 if (productTemplate) dates["/products/[slug]"] = productTemplate;
 
 const sorted = Object.fromEntries(Object.entries(dates).sort(([a], [b]) => a.localeCompare(b)));

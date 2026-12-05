@@ -216,10 +216,14 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "fees-management": {
-    title: "Fee Management Software for Colleges",
+    title: "College & School Fee Management Software",
     description:
       "Fee management software for colleges and schools: Razorpay, PayU, Paytm and more, multi-bank collection, Tally integration, reminders and digital receipts.",
     keywords: [
+      "University Fee Management Software",
+      "Student Fee Payment Software",
+      "Student Dues Management Software",
+      "Automated Fee Reminder Software",
       "Online Fee Collection Software",
       "Fee Management Software with Tally Integration",
       "Fee Management Software",

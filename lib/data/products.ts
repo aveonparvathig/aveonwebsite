@@ -173,7 +173,7 @@ export const products: Product[] = [
     category: "management",
     tagline: "Fees & Accounts Management",
     description:
-      "One digital platform for fee collection: fee structures, online payments, digital receipts, dues tracking, scholarships and financial reports, all connected to your campus ERP.",
+      "One digital platform for fee collection in schools, colleges and universities: fee structures, online payments, digital receipts, dues tracking, scholarships and financial reports, all connected to your campus ERP.",
     features: [
       "Fee structure & installment plans",
       "Multiple payment gateways & bank accounts",

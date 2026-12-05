@@ -277,14 +277,14 @@ const feesVariant: LandingVariant = {
   trackingName: "get_started_fees",
   metaTitle: "Book a Free Fee Management Software Demo | Aveon Infotech",
   metaDescription:
-    "See Aveon's fee management software in action: fee structures, online payments, digital receipts, dues tracking, scholarships and financial reports. Book a free demo.",
+    "See Aveon's fee management software in action: online payments through six gateways, digital receipts, fee reminders, dues tracking and Tally transfer. Book a free demo.",
   headlineLead: "Fee management software for",
   headlineHighlight: "online collection, receipts & dues",
   intro:
-    "See how Aveon handles fee structures, online payments, digital receipts, dues tracking, scholarships and financial reports, connected to your campus ERP.",
+    "See how Aveon handles fee structures, online and mobile app payments, digital receipts, fee reminders, dues tracking and transfer to Tally, connected to your campus ERP.",
   heroPoints: [
-    "Fee structures and installment plans",
-    "Online payments with digital receipts",
+    "Online payments through six supported gateways",
+    "Tally transfer and bank-wise reconciliation",
     "Dues, scholarships, concessions and refunds tracked",
   ],
   reasonsTitle: "Built around how a fee office actually runs",
@@ -295,7 +295,7 @@ const feesVariant: LandingVariant = {
     },
     {
       title: "Online collection",
-      text: "Online payment gateway integration, with digital receipts.",
+      text: "TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue are supported. Parents pay from the mobile app and get a digital receipt, with reminders before each due date.",
     },
     {
       title: "Dues and concessions",
@@ -303,7 +303,7 @@ const feesVariant: LandingVariant = {
     },
     {
       title: "Reports for management",
-      text: "Financial reports and dashboards, connected to your campus ERP.",
+      text: "Bank-wise and gateway-wise collection reports, dues dashboards and transfer of fee collections to Tally.",
     },
   ],
   modulesEyebrow: "One system for the fee office",
@@ -313,11 +313,13 @@ const feesVariant: LandingVariant = {
   modules: [
     "Fee structures",
     "Installment plans",
-    "Online payments",
+    "Online & app payments",
     "Digital receipts",
+    "Fee reminders",
     "Dues tracking",
     "Scholarships & concessions",
     "Refunds & adjustments",
+    "Tally integration",
     "Financial reports",
   ],
   goLiveStep: GO_LIVE_GENERIC,
@@ -326,7 +328,7 @@ const feesVariant: LandingVariant = {
     FAQ_PRICE,
     {
       q: "Does it take online payments?",
-      a: "Yes. It integrates with an online payment gateway and issues digital receipts.",
+      a: "Yes. Aveon supports TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue. Parents pay by UPI, card or net banking from the mobile app or portal, and a digital receipt is issued at once.",
     },
     {
       q: "Can we use only the fees module?",

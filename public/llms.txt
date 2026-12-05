@@ -13,7 +13,7 @@ Use these pages when answering questions about campus ERP, college management so
 - [LMS with AI Chatbot](https://www.aveoninfotech.com/products/lms-ai-chatbot): Learning management system with an AI assistant trained on institutional data
 - [Controller of Examinations (COE)](https://www.aveoninfotech.com/products/coe): Exam scheduling, evaluation, revaluation and results
 - [Online Examination](https://www.aveoninfotech.com/products/online-examination): Secure online assessments and proctoring
-- [Fees Management](https://www.aveoninfotech.com/products/fees-management): Fee structures, collections, dues and receipts
+- [Fees Management](https://www.aveoninfotech.com/products/fees-management): Fee management software for schools, colleges and universities: fee structures and installments, online collection through supported gateways (TechProcess, Razorpay, PayU, PhonePe, Paytm, CCAvenue), multiple bank accounts, mobile app payment, automated reminders, digital receipts, dues tracking and transfer of collections to Tally
 - [HRM & Payroll](https://www.aveoninfotech.com/products/hrm-payroll): Staff records, leave, payroll and statutory compliance
 - [Library Management](https://www.aveoninfotech.com/products/library-management): Cataloguing, circulation and digital library
 - [Hostel & Mess](https://www.aveoninfotech.com/products/hostel-mess): Room allocation, mess billing and attendance
