@@ -722,6 +722,89 @@ rules under Tools → Bulk actions → Rules, both enabled.
   rule was rebuilt by picking the condition from the menu.
 - If one of the three is ever paused by hand and should stay off, remove it from rule 63014487.
 
+**More keywords, stage 1, Sat 5 Dec 2026 about 15:00 to 15:40 (owner approved the three-stage plan; the
+campaign stays PAUSED, budget ₹200 and the ₹45 cap unchanged):**
+
+The owner asked for eleven themes (mobile app, warehouse, order management, POS, logistics, college
+software, school software, ERP, digital transformation, e-commerce, website development) and said he
+wants enquiries for business ERP, websites and e-commerce, POS and digital transformation. Plan agreed:
+stage 1 now on the existing page, stage 2 (warehouse, order management) after two landing pages exist,
+stage 3 (websites and e-commerce, digital transformation, POS) after pages and facts from the owner.
+College software and school software stay in the two ERP campaigns.
+
+- **"Ad group 1" renamed D - Software Development**, plus one keyword: [logistics software development
+  company] (320 searches a month). It now holds five exact keywords.
+- **New ad group M - Mobile Apps:** [mobile app development company in coimbatore] (390), [app
+  development company in coimbatore] (140), [app developers in coimbatore] (70), [mobile app developers
+  in coimbatore] (20).
+- **New ad group R - ERP Development:** [erp software development company] (720), [custom erp software
+  development] (110), [erp software company in coimbatore] (90), [erp software developers] (70).
+- **13 keywords in all, every one exact match**, all to `/get-started/software`.
+- **16 more campaign negatives (phrase), 47 in all:** tally, sap, oracle, zoho, odoo, open source, source
+  code, github, pdf, ppt, project, what is, meaning, full form, login, excel.
+- **Ad M** headlines: Mobile App Development · App Developers in Coimbatore · Android & iOS App
+  Development · Mobile App Company Coimbatore · Native & Cross-Platform Apps · Works With Your Systems ·
+  Free Project Consultation · Talk to Our Team · Aveon Infotech, Coimbatore · Coimbatore Based Since
+  2012 · From Requirement to Go-Live · Built Around Your Business. Descriptions: "Native and
+  cross-platform apps for Android and iOS, built for your business." · "Apps built to work with your
+  existing systems and data. Request a free consultation." · "Coimbatore development centre serving
+  clients across India. Talk to our team." · "From requirement study to go-live with one team. Tell us
+  what you need built."
+- **Ad R** headlines: ERP Software Development · ERP Company in Coimbatore · Custom ERP Software · ERP
+  Built for Your Business · ERP Software Developers · 200+ Institutions Run on Ours · Works With Your
+  Systems · Free Project Consultation · Talk to Our Team · Aveon Infotech, Coimbatore · Coimbatore
+  Based Since 2012 · From Requirement to Go-Live. Descriptions: "Custom ERP software built around how
+  your organisation works, from study to go-live." · "Our ERP runs 200+ institutions. We build custom
+  ERP for your business too." · "Coimbatore development centre serving clients across India. Request a
+  free consultation." · "ERP that works with your existing systems and data. Tell us what you need
+  built."
+- **Google pre-fills the new ad group form.** It put ten broad keywords in the keyword box and 15
+  headlines and 4 descriptions of its own in the ad ("Top App Development Company", "Dedicated Offshore
+  Teams", "Premium App Software" and so on), and it re-fills the keyword box a few seconds after the page
+  opens. All of it was replaced before saving; nothing of Google's wording was saved. When adding an ad
+  group: wait for the pre-fill, clear the keyword box, overwrite every headline and description.
+- **Read back after saving:** three ad groups, 13 exact keywords in the right groups, three ads (D "Good",
+  M and R still "Pending" strength; Google reported no policy issues on save), 47 negatives. Campaigns
+  list: Software ₹200 Paused, School ₹200 and College ₹300 running, three Smart campaigns paused, account
+  total ₹500 a day. The two daily-stop rules were not opened or changed.
+- **How to judge once it is switched on:** about 40 clicks or two weeks per stage; keep an ad group that
+  brings a real enquiry, pause one that takes 15 or more clicks with none.
+
+**Stage 2 landing pages built, Sat 5 Dec 2026 (in the working tree; not live until committed and
+pushed; no ad group points at them yet):**
+
+- `/get-started/software/warehouse`, "Warehouse management software for receiving, storage, picking &
+  dispatch", for a future ad group W - Warehouse ([warehouse management software], [warehouse management
+  system], [wms software]).
+- `/get-started/software/order-management`, "Order management software for every order, from capture to
+  delivery", for a future ad group O - Order Management ([order management system], [order management
+  software]).
+- Same layout and form as `/get-started/software`, both noindex. The copy is in
+  `components/landing/softwareVariants.ts` and repeats the two service pages. Left out on purpose: the
+  figures in `lib/data/warehouse-faqs.ts` and `order-management-faqs.ts` (prices, weeks to implement, ROI and
+  savings percentages, ISO 27001, 99.9% uptime), which the owner has not confirmed.
+- The enquiry now carries which page it came from, so the lead email subject reads "Project enquiry:
+  warehouse management software" or "order management software".
+- Checked: type-check, lint and production build pass; both pages at 375 px and desktop width with no
+  sideways scroll; an empty company gives one error and sends nothing; a complete form sends one request
+  with `service: "warehouse"` (request intercepted, no lead created); `/get-started`,
+  `/get-started/school-erp` and `/get-started/software` unchanged; unknown paths give 404.
+- A new page for stage 3 is one more entry in `softwareServiceVariants`.
+
+**Day's result, Sat 5 Dec (read 14:40, schedule off; the 13:40 read was ₹422.77 and 22 clicks before
+one late-reported College click):** ₹453.17, 23 clicks, 280 impressions, no lead.
+College ₹234.63 for 8 clicks (127 impressions, ₹29.33 a click), all listed ones buyer searches. School ₹218.54 for
+15 clicks (153 impressions), 8 of them hostel searches (₹116.14); it passed its ₹200 budget by 10:50 and
+Google showed it no more that day, so the ₹240 stop never fired. One clear junk click: "one school suite"
+(₹14.59, via the phrase keyword "school management system"). Both daily-stop rules ran (07:02 and
+hourly) and paused nothing. Balance ₹5,632.39.
+
+**Week of 30 Nov to 5 Dec 2026:** ₹3,677.80 before GST (₹989.70, ₹564.29, ₹575.16, ₹551.63, ₹543.85,
+₹453.17), 3 Demo/Lead form leads, about ₹1,226 a lead, inside the ₹7,000 weekly limit. Leads: Wed School
+"best school management software in india" (₹12.80 click), Thu College "academic erp", Fri School "school
+erp software" (₹12.27 click). No Call or WhatsApp conversions. School ended every weekday between ₹209
+and ₹228, held by its ₹200 budget.
+
 **Day's result, Fri 4 Dec (read 18:40, schedule off):** ₹543.85, 28 clicks, 357 impressions, 1 Demo/Lead
 form lead. College ₹335.27 for 13 clicks (215 impressions); School ₹208.58 for 15 clicks (142 impressions)
 with the lead. Week Mon to Fri: ₹3,224.63 and 3 form leads. **Balance ₹6,225.82: a top-up of about ₹5,000
