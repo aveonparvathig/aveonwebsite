@@ -30,7 +30,7 @@ export const siteConfig = {
     linkedin: "https://www.linkedin.com/company/aveon-infotech/",
     instagram: "https://www.instagram.com/aveoninfotech/",
     twitter: "https://x.com/aveoninfotech",
-    facebook: "https://www.facebook.com/aveoninfotech/",
+    facebook: "https://www.facebook.com/AveonInfoTechPvtLtd/",
   },
   // Review and directory profiles: listed in schema sameAs, not shown as social icons.
   profiles: {
