@@ -35,6 +35,40 @@ export type LandingVariant = {
   whatsappMessage: string;
   /** Prefilled WhatsApp text for the lighter "get pricing" option under the form. */
   pricingMessage: string;
+
+  // Everything below is optional. A page that leaves a field out keeps the
+  // default wording, and a section whose field is absent is not rendered.
+
+  /** Pill above the headline. Default: "Free 30-minute demo". */
+  badge?: string;
+  /** Heading and line above the form. */
+  formTitle?: string;
+  formNote?: string;
+  /** Closing CTA button, and the short label on the phone bottom bar. */
+  ctaLabel?: string;
+  ctaShortLabel?: string;
+  /** Ways to start, shown as cards side by side, each with its own button. */
+  plans?: {
+    eyebrow: string;
+    title: string;
+    note: string;
+    items: {
+      name: string;
+      price: string;
+      text: string;
+      includes: string[];
+      ctaLabel: string;
+      /** Set: the button opens WhatsApp with this text. Unset: it scrolls to the form. */
+      whatsappMessage?: string;
+      highlighted?: boolean;
+    }[];
+  };
+  /** How the product works, as numbered steps. */
+  process?: { eyebrow: string; title: string; steps: { title: string; text: string }[] };
+  /** Grouped detail lists. */
+  details?: { eyebrow: string; title: string; groups: { title: string; items: string[] }[] };
+  /** Row of contact options other than the form. */
+  responses?: { title: string; text: string; callbackMessage: string };
 };
 
 const FAQ_COST = {
@@ -271,31 +305,98 @@ const hostelVariant: LandingVariant = {
   pricingMessage: "Hi Aveon, please share pricing for your Hostel & Mess system. Our institution and number of residents:",
 };
 
+/*
+ * Free fee collection offer, confirmed by the owner on 6 Dec 2026: the college
+ * pays Aveon nothing for the fee collection software and pays only the payment
+ * gateway's transaction charges, and the offer applies when fees are collected
+ * through the payment gateway Aveon arranges for the college. Not confirmed, so
+ * not stated anywhere: a charge percentage, a time limit, a student limit, or
+ * free setup. The split of features between the free and priced options below
+ * (own gateways, several gateways and bank accounts, Tally on the priced one)
+ * is an assumption the owner approved in the plan; change it here if it moves.
+ */
+const FEES_FREE_CONDITION =
+  "The offer applies when fees are collected through the payment gateway Aveon arranges for your institution.";
+
 const feesVariant: LandingVariant = {
   path: "fees-management",
   product: "fees-management",
   trackingName: "get_started_fees",
-  metaTitle: "Book a Free Fee Management Software Demo | Aveon Infotech",
+  metaTitle: "Free Fee Collection Software for Colleges | Aveon Infotech",
   metaDescription:
-    "See Aveon's fee management software in action: online payments through six gateways, digital receipts, fee reminders, dues tracking and Tally transfer. Book a free demo.",
-  headlineLead: "Fee management software for",
-  headlineHighlight: "online collection, receipts & dues",
-  intro:
-    "See how Aveon handles fee structures, online and mobile app payments, digital receipts, fee reminders, dues tracking and transfer to Tally, connected to your campus ERP.",
+    "Fee collection software with no software fee: you pay only payment gateway charges. Online payments, digital receipts, reminders and dues tracking. Book a demo.",
+  badge: "Free fee collection software",
+  headlineLead: "Free fee collection software for",
+  headlineHighlight: "schools, colleges & universities",
+  intro: `Use Aveon to collect fees online and pay nothing for the software. You pay only the payment gateway's transaction charges. ${FEES_FREE_CONDITION}`,
   heroPoints: [
-    "Online payments through six supported gateways",
-    "Tally transfer and bank-wise reconciliation",
-    "Dues, scholarships, concessions and refunds tracked",
+    "No software fee to Aveon, only gateway charges",
+    "Online and mobile app payments with instant receipts",
+    "Reminders, dues tracking and collection reports",
   ],
+  formTitle: "Get free fee collection software",
+  formNote: "Tell us about your institution. We respond within one business day.",
+  ctaLabel: "Get it free",
+  ctaShortLabel: "Get it free",
+  plans: {
+    eyebrow: "Three ways to start",
+    title: "Choose the option that fits your fee office",
+    note: "Free means no licence or subscription fee to Aveon for the fee collection software. Payment gateway transaction charges are set by the gateway; ask us for the current rates before you decide.",
+    items: [
+      {
+        name: "Free fee collection",
+        price: "₹0 software fee",
+        text: `Pay only the payment gateway's transaction charges. ${FEES_FREE_CONDITION}`,
+        includes: [
+          "Fee structures and installment plans",
+          "Online payment by UPI, card and net banking",
+          "Mobile app payment for parents and students",
+          "Instant digital receipts",
+          "Automated fee reminders",
+          "Dues tracking and collection reports",
+        ],
+        ctaLabel: "Get it free",
+        highlighted: true,
+      },
+      {
+        name: "Fees with your own gateways",
+        price: "Quoted by student count",
+        text: "For institutions that want to keep their own gateway accounts, or run several gateways and bank accounts.",
+        includes: [
+          "Everything in free fee collection",
+          "Your own gateway accounts",
+          "TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue supported",
+          "Multiple bank accounts, reported bank-wise",
+          "Transfer of fee collections to Tally",
+        ],
+        ctaLabel: "Ask for pricing",
+        whatsappMessage:
+          "Hi Aveon, please share pricing for Fees Management with our own payment gateways. Our institution and student count:",
+      },
+      {
+        name: "Fees with full campus ERP",
+        price: "Quoted by students and modules",
+        text: "Fees on the same student record as the rest of the campus, added module by module.",
+        includes: [
+          "Everything in fees with your own gateways",
+          "Admissions and academics",
+          "Examinations",
+          "Hostel and mess billing",
+          "No data migration between modules",
+        ],
+        ctaLabel: "Book a demo",
+      },
+    ],
+  },
   reasonsTitle: "Built around how a fee office actually runs",
   reasons: [
     {
-      title: "Fee structures and installments",
-      text: "Fee structures and installment plans set up in one place.",
+      title: "No software fee",
+      text: "The fee collection software costs you nothing. You pay only the payment gateway's transaction charges on the gateway Aveon arranges.",
     },
     {
       title: "Online collection",
-      text: "TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue are supported. Parents pay from the mobile app and get a digital receipt, with reminders before each due date.",
+      text: "Parents pay by UPI, card or net banking from the mobile app or portal and get a digital receipt, with reminders before each due date.",
     },
     {
       title: "Dues and concessions",
@@ -303,9 +404,66 @@ const feesVariant: LandingVariant = {
     },
     {
       title: "Reports for management",
-      text: "Bank-wise and gateway-wise collection reports, dues dashboards and transfer of fee collections to Tally.",
+      text: "Collection and dues dashboards for the principal and management, by day, month, semester and department.",
     },
   ],
+  process: {
+    eyebrow: "How it works",
+    title: "Fee collection in six steps",
+    steps: [
+      { title: "Configure fee structures", text: "Fee heads, amounts, late fees and installment schedules for each academic year." },
+      { title: "Assign fees to students", text: "Applied by course, department, batch and student category, not student by student." },
+      { title: "Remind parents", text: "Reminders by SMS, email and the mobile app before each due date and when a payment is overdue." },
+      { title: "Collect online", text: "Parents and students pay by UPI, card or net banking from the mobile app or the web portal." },
+      { title: "Issue receipts", text: "Each confirmed payment posts to the student's fee account and a digital receipt is issued at once." },
+      { title: "Track dues and collections", text: "Pending fees, partial payments and overdue installments per student, with collection reports for management." },
+    ],
+  },
+  details: {
+    eyebrow: "What you get",
+    title: "For parents, the fee office and management",
+    groups: [
+      {
+        title: "Parents and students, in the app",
+        items: [
+          "Fee details and pending dues",
+          "Upcoming installments",
+          "Pay online at any time",
+          "Past payments",
+          "Download receipts",
+        ],
+      },
+      {
+        title: "Fee office",
+        items: [
+          "Fee structures and installment plans",
+          "Scholarships, concessions and waivers",
+          "Refunds and fee adjustments",
+          "Cash and cheque receipts at the counter",
+          "Defaulter lists",
+        ],
+      },
+      {
+        title: "Management reports",
+        items: [
+          "Fee assigned against fee collected",
+          "Today's and month-wise collection",
+          "Course-wise and department-wise collection",
+          "Total outstanding dues",
+          "Successful and failed transactions",
+        ],
+      },
+      {
+        title: "Supported gateways",
+        items: ["TechProcess", "Razorpay", "PayU", "PhonePe", "Paytm", "CCAvenue"],
+      },
+    ],
+  },
+  responses: {
+    title: "Not ready to fill in a form?",
+    text: "Talk to us the way that suits you. We answer questions about the free offer, gateway charges and pricing directly.",
+    callbackMessage: "Hi Aveon, please call me back about free fee collection software. My name, institution and a good time to call:",
+  },
   modulesEyebrow: "One system for the fee office",
   modulesTitle: "From the fee structure to the receipt, on one record.",
   modulesText:
@@ -324,20 +482,43 @@ const feesVariant: LandingVariant = {
   ],
   goLiveStep: GO_LIVE_GENERIC,
   faqs: [
-    FAQ_COST,
-    FAQ_PRICE,
     {
-      q: "Does it take online payments?",
-      a: "Yes. Aveon supports TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue. Parents pay by UPI, card or net banking from the mobile app or portal, and a digital receipt is issued at once.",
+      q: "Is the fee collection software really free?",
+      a: `Yes. You pay Aveon no licence or subscription fee for the fee collection software. ${FEES_FREE_CONDITION}`,
+    },
+    {
+      q: "What do we pay, then?",
+      a: "Only the payment gateway's transaction charges on the fees collected online. The gateway sets those charges; ask us for the current rates before you decide.",
+    },
+    {
+      q: "Which payment gateway is used?",
+      a: "On the free option, the gateway Aveon arranges and integrates for your institution. If you want your own gateway accounts, choose the priced option.",
+    },
+    {
+      q: "Can we use our existing payment gateway account?",
+      a: "Yes, on the priced option. Aveon supports TechProcess, Razorpay, PayU, PhonePe, Paytm and CCAvenue, and you can run more than one gateway and bank account.",
+    },
+    {
+      q: "How are the other options priced?",
+      a: "By the number of students and the modules you switch on, on the cloud or on-premise. After a short scoping call we send an itemised quote within 24 hours.",
+    },
+    {
+      q: "Can parents pay from a mobile app?",
+      a: "Yes. Parents and students see fee details and dues in the Aveon mobile app, pay by UPI, card or net banking, and download receipts later.",
+    },
+    {
+      q: "Does it work with Tally?",
+      a: "Yes, on the priced options. Fee collection transactions are transferred to Tally under the fee heads you configured.",
     },
     {
       q: "Can we use only the fees module?",
-      a: "Yes. Begin with one module and add others later without migrating data between them.",
+      a: "Yes. Begin with fee collection and add other modules later without migrating data between them.",
     },
+    FAQ_COST,
     FAQ_NEXT,
   ],
   showTestimonial: true,
-  closingTitle: "Ready to see it in action?",
+  closingTitle: "Ready to collect fees without a software bill?",
   whatsappMessage: "Hi Aveon, I'd like a demo of your Fees Management software.",
   pricingMessage: "Hi Aveon, please share pricing for your Fees Management software. Our institution and student count:",
 };

@@ -174,7 +174,7 @@ export const feesContent: ModuleDeepContentProps = {
     },
     {
       question: "How is fee management software priced?",
-      answer: "Aveon is priced by the number of students and the modules you switch on, on the cloud or on-premise. After a short scoping call we send an itemised quote within 24 hours.",
+      answer: "Fee collection on its own carries no software fee when fees are collected through the payment gateway Aveon arranges for your institution; you pay only the gateway's transaction charges. With your own gateways or other modules, Aveon is priced by the number of students and the modules you switch on, on the cloud or on-premise. After a short scoping call we send an itemised quote within 24 hours.",
     },
   ],
 };

@@ -129,7 +129,7 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
           <div className="flex flex-col gap-4 sm:gap-6 lg:col-start-1 lg:row-start-1">
             <span className="inline-flex items-center gap-2 self-start rounded-full border border-navy-200 bg-white py-1.5 pl-2.5 pr-3.5 text-xs font-extrabold uppercase tracking-[0.1em] text-accent-700">
               <span aria-hidden className="h-2 w-2 rounded-full bg-accent-500" />
-              Free 30-minute demo
+              {variant.badge ?? "Free 30-minute demo"}
             </span>
 
             <h1 className="max-w-[600px] text-[clamp(28px,4.4vw,54px)] font-extrabold leading-[1.08] tracking-[-0.02em] text-navy-900">
@@ -180,9 +180,11 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
             <div className="overflow-hidden rounded-[20px] border border-navy-200 bg-white shadow-[0_24px_48px_-28px_rgb(16_26_51_/_0.35)]">
               <div className="h-1.5 bg-primary-700" />
               <div className="p-5 sm:p-7">
-                <h2 className="text-2xl font-extrabold tracking-[-0.01em] text-navy-900">Book your free demo</h2>
+                <h2 className="text-2xl font-extrabold tracking-[-0.01em] text-navy-900">
+                  {variant.formTitle ?? "Book your free demo"}
+                </h2>
                 <p className="mt-1 text-[15px] text-navy-600">
-                  No cost, no obligation. We respond within one business day.
+                  {variant.formNote ?? "No cost, no obligation. We respond within one business day."}
                 </p>
                 <div className="mt-5">
                   <ContactFormsProvider>
@@ -229,6 +231,75 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
       {/* Social proof */}
       <ClientLogosCarousel />
 
+      {/* Ways to start (optional) */}
+      {variant.plans && (
+        <section className="bg-navy-50">
+          <div className="mx-auto max-w-[1180px] px-4 py-16 sm:px-6 lg:py-[88px]">
+            <div className="max-w-[640px]">
+              <p className={eyebrow}>{variant.plans.eyebrow}</p>
+              <h2 className={`mt-3 ${sectionTitle}`}>{variant.plans.title}</h2>
+            </div>
+            <div className="mt-10 grid gap-5 lg:grid-cols-3">
+              {variant.plans.items.map((plan) => (
+                <div
+                  key={plan.name}
+                  className={`flex flex-col gap-4 rounded-2xl bg-white p-[26px] ${
+                    plan.highlighted ? "border-2 border-primary-700" : "border border-navy-200"
+                  }`}
+                >
+                  <div>
+                    <h3 className="text-lg font-extrabold text-navy-900">{plan.name}</h3>
+                    <p
+                      className={`mt-2 text-[26px] font-extrabold leading-tight tracking-[-0.01em] ${
+                        plan.highlighted ? "text-primary-700" : "text-navy-900"
+                      }`}
+                    >
+                      {plan.price}
+                    </p>
+                  </div>
+                  <p className="text-[15px] leading-relaxed text-navy-700">{plan.text}</p>
+                  <ul className="flex flex-col gap-2.5">
+                    {plan.includes.map((item) => (
+                      <li key={item} className="flex items-start gap-2.5 text-[15px] text-navy-900">
+                        <svg
+                          className="mt-0.5 h-[18px] w-[18px] shrink-0 text-green-700"
+                          fill="none"
+                          viewBox="0 0 24 24"
+                          stroke="currentColor"
+                          strokeWidth={2.6}
+                          strokeLinecap="round"
+                          strokeLinejoin="round"
+                          aria-hidden
+                        >
+                          <path d="M5 12.5l4.5 4.5L19 7.5" />
+                        </svg>
+                        {item}
+                      </li>
+                    ))}
+                  </ul>
+                  <a
+                    href={
+                      plan.whatsappMessage
+                        ? `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(plan.whatsappMessage)}`
+                        : "#demo"
+                    }
+                    {...(plan.whatsappMessage ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                    className={`mt-auto inline-flex min-h-12 items-center justify-center rounded-xl px-[22px] text-[15px] font-extrabold transition ${
+                      plan.highlighted
+                        ? "bg-primary-700 text-white hover:bg-primary-800"
+                        : "border border-navy-400 text-navy-900 hover:border-primary-700 hover:text-primary-700"
+                    }`}
+                  >
+                    {plan.ctaLabel}
+                  </a>
+                </div>
+              ))}
+            </div>
+            <p className="mt-6 max-w-[820px] text-sm leading-relaxed text-navy-600">{variant.plans.note}</p>
+          </div>
+        </section>
+      )}
+
       {/* Why Aveon */}
       <section className="bg-white">
         <div className="mx-auto max-w-[1180px] px-4 py-16 sm:px-6 lg:py-[88px]">
@@ -249,6 +320,29 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
           </div>
         </div>
       </section>
+
+      {/* How it works (optional) */}
+      {variant.process && (
+        <section className="bg-white">
+          <div className="mx-auto max-w-[1180px] px-4 pb-16 sm:px-6 lg:pb-[88px]">
+            <div className="max-w-[640px]">
+              <p className={eyebrow}>{variant.process.eyebrow}</p>
+              <h2 className={`mt-3 ${sectionTitle}`}>{variant.process.title}</h2>
+            </div>
+            <ol className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+              {variant.process.steps.map((s, i) => (
+                <li key={s.title} className="flex flex-col gap-3 rounded-2xl bg-navy-50 p-7">
+                  <span className="flex h-10 w-10 items-center justify-center rounded-full bg-navy-900 text-base font-extrabold text-white">
+                    {i + 1}
+                  </span>
+                  <h3 className="text-[19px] font-extrabold text-navy-900">{s.title}</h3>
+                  <p className="text-[15px] leading-relaxed text-navy-700">{s.text}</p>
+                </li>
+              ))}
+            </ol>
+          </div>
+        </section>
+      )}
 
       {/* Modules */}
       <section className="bg-navy-50">
@@ -276,6 +370,30 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
           </ul>
         </div>
       </section>
+
+      {/* Grouped detail lists (optional) */}
+      {variant.details && (
+        <section className="bg-white">
+          <div className="mx-auto max-w-[1180px] px-4 pt-16 sm:px-6 lg:pt-[88px]">
+            <div className="max-w-[640px]">
+              <p className={eyebrow}>{variant.details.eyebrow}</p>
+              <h2 className={`mt-3 ${sectionTitle}`}>{variant.details.title}</h2>
+            </div>
+            <div className="mt-10 grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
+              {variant.details.groups.map((g) => (
+                <div key={g.title} className="rounded-2xl border border-navy-200 bg-white p-[26px]">
+                  <h3 className="text-lg font-extrabold text-navy-900">{g.title}</h3>
+                  <ul className="mt-3 list-disc space-y-2 pl-5 text-[15px] leading-relaxed text-navy-700 marker:text-primary-700">
+                    {g.items.map((item) => (
+                      <li key={item}>{item}</li>
+                    ))}
+                  </ul>
+                </div>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
 
       {/* Steps */}
       <section className="bg-white">
@@ -317,6 +435,41 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
         </section>
       )}
 
+      {/* Other ways to respond (optional) */}
+      {variant.responses && (
+        <section className="bg-navy-50">
+          <div className="mx-auto flex max-w-[1180px] flex-col gap-6 px-4 py-14 sm:px-6 lg:flex-row lg:items-center lg:justify-between lg:py-[72px]">
+            <div className="max-w-[520px]">
+              <h2 className="text-[clamp(22px,2.4vw,30px)] font-extrabold leading-tight tracking-[-0.01em] text-navy-900">
+                {variant.responses.title}
+              </h2>
+              <p className="mt-2.5 text-[17px] leading-relaxed text-navy-700">{variant.responses.text}</p>
+            </div>
+            <div className="grid gap-3 sm:grid-cols-2">
+              {[
+                { label: `Call ${siteConfig.phone}`, href: `tel:${tel}`, external: false },
+                { label: "Chat on WhatsApp", href: whatsappHref, external: true },
+                {
+                  label: "Request a call back",
+                  href: `https://wa.me/${siteConfig.whatsapp}?text=${encodeURIComponent(variant.responses.callbackMessage)}`,
+                  external: true,
+                },
+                { label: "Ask for pricing", href: pricingHref, external: true },
+              ].map((o) => (
+                <a
+                  key={o.label}
+                  href={o.href}
+                  {...(o.external ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+                  className="inline-flex min-h-12 items-center justify-center rounded-xl border border-navy-400 bg-white px-[22px] text-[15px] font-extrabold text-navy-900 transition hover:border-primary-700 hover:text-primary-700"
+                >
+                  {o.label}
+                </a>
+              ))}
+            </div>
+          </div>
+        </section>
+      )}
+
       {/* FAQ */}
       <section className="bg-white">
         <div className="mx-auto max-w-[1180px] px-4 py-16 sm:px-6 lg:py-[88px]">
@@ -349,7 +502,7 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
                 href="#demo"
                 className="inline-flex min-h-[52px] items-center rounded-xl bg-white px-[26px] text-base font-extrabold text-navy-900 transition hover:bg-navy-50"
               >
-                Book my free demo
+                {variant.ctaLabel ?? "Book my free demo"}
               </a>
               <a
                 href={`tel:${tel}`}
@@ -409,7 +562,7 @@ export default function LandingPage({ variant }: { variant: LandingVariant }) {
             href="#demo"
             className="inline-flex min-h-12 items-center justify-center rounded-xl bg-primary-700 text-[15px] font-extrabold text-white"
           >
-            Book demo
+            {variant.ctaShortLabel ?? "Book demo"}
           </a>
         </div>
       </nav>
