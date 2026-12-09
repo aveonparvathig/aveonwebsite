@@ -65,7 +65,7 @@ export const orderManagementFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "How secure is OMS data?",
-    answer: "Enterprise security: data encryption, audit trails, role-based access, and 99.9% uptime.",
+    answer: "Enterprise security: data encryption, audit trails, and role-based access.",
   },
   {
     question: "What's the typical implementation cost?",

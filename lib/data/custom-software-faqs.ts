@@ -25,7 +25,7 @@ export const customSoftwareFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "How do you ensure code quality?",
-    answer: "We maintain rigorous quality standards through: code reviews on every commit, automated testing, QA testing phases, penetration testing, performance optimization, and ISO 9001 certified processes.",
+    answer: "We maintain rigorous quality standards through: code reviews on every commit, automated testing, QA testing phases, performance optimization, and ISO 9001 certified processes.",
   },
   {
     question: "Can you modernize our existing software?",
@@ -57,7 +57,7 @@ export const customSoftwareFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "What about ROI? Is custom development worth it?",
-    answer: "Most projects pay for themselves within 12-18 months through operational savings, efficiency gains, and automation. For example: automation projects save 80% of staff time annually, often paying for themselves in under 12 months.",
+    answer: "It depends on how much manual work the software replaces and how many people use it. Custom development makes sense when packaged products do not fit your process or need constant workarounds. During discovery we look at your current effort and costs with you, so you can judge the return before you commit.",
   },
   {
     question: "Can we hire the team after the project?",
@@ -73,7 +73,7 @@ export const customSoftwareFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "What about security and compliance?",
-    answer: "Security is built into every project: end-to-end encryption, regular security audits, penetration testing, and data backup/disaster recovery with 99.9% uptime SLA.",
+    answer: "Security is built into every project: end-to-end encryption, regular security audits, and data backup/disaster recovery.",
   },
   {
     question: "Can we start with a small project and expand?",

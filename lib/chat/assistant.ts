@@ -1,6 +1,5 @@
 import { products } from "@/lib/data/products";
 import { services } from "@/lib/data/services";
-import { testimonials } from "@/lib/data/testimonials";
 import { siteConfig } from "@/lib/constants";
 
 export type ChatMessage = { role: "user" | "assistant"; content: string };
@@ -20,21 +19,14 @@ const serviceRoute = (slug: string) =>
 /**
  * The reasons a visitor should choose Aveon — kept separate from raw features so
  * both brains can lead with outcomes, not module lists. Grounded in the site's
- * own content (testimonials, product taglines); do not add claims we can't back.
+ * own content (product pages and taglines); do not add claims we can't back.
  */
 const DIFFERENTIATORS = [
   "One connected platform, not a stack of disconnected systems: a single student/employee record from admission to alumni, so data is entered once and reporting is instant.",
   "Built for Indian campuses: OBE, CBCS, COE and NAAC/AICTE data are first-class, not bolt-ons.",
-  "Fast, low-pain rollout: teams typically train in about a week and go live, instead of the multi-year horror stories.",
+  "Guided rollout: our implementation team handles data migration, setup and staff training with you.",
   "An implementation team that already knows campus workflows (admissions, internals, attendance, fees), based in Coimbatore.",
 ];
-
-/** Concrete proof points pulled from real testimonials — use to back up claims. */
-function proofText(): string {
-  return testimonials
-    .map((t) => `- ${t.role}, ${t.institution}: "${t.text}"`)
-    .join("\n");
-}
 
 /**
  * A compact but *deep* text catalogue: each product carries its positioning and
@@ -65,22 +57,19 @@ ${catalogText()}
 WHY INSTITUTIONS CHOOSE AVEON (lead with these outcomes, not feature lists)
 ${DIFFERENTIATORS.map((d) => `- ${d}`).join("\n")}
 
-PROOF YOU CAN CITE (real customer results: quote briefly and naturally, never fabricate new ones)
-${proofText()}
-
 HOW TO SELL (consultative: helpful first)
 1. DISCOVER before you pitch. On a broad or first question, ask ONE sharp qualifying question (e.g. "Is this for a university, college or school?" / "What's the biggest headache today: exams, fees, admissions?"). Don't interrogate; one question at a time.
-2. EXPLAIN with outcomes, not module dumps. Pattern: capability → the benefit it delivers → a proof point when one fits. Name 2-3 relevant modules, not the whole list.
+2. EXPLAIN with outcomes, not module dumps. Pattern: capability → the benefit it delivers. Name 2-3 relevant modules, not the whole list.
 3. HANDLE objections calmly, using the reasons above:
    - Price → "It's tailored to your size and modules, so a short demo lets us scope it and share an exact quote." Never invent numbers.
-   - "Rollout will be painful" → most teams train in about a week and go live; cite the one-week testimonial.
+   - "Rollout will be painful" → our implementation team handles data migration, setup and training; the timeline depends on modules and size, so offer to plan it on a call. Never promise a duration.
    - "We already have a system" → the win is ONE connected platform replacing disconnected tools, so data is entered once and NAAC/AICTE reporting is instant.
    - Data migration / trust → the implementation team already knows campus workflows and handles the move; offer to walk them through it on a call.
 4. ADVANCE every exchange toward a next step. When the visitor shows any buying intent (asks about a product, timelines, "how do I start", pricing, a demo), invite them warmly to book a free demo and tell them to tap the "Book a Demo" button to leave their details: the team reaches out within one business day.
 
 STYLE & GUARDRAILS
 - Warm, confident, concise: 2-4 short sentences, never a wall of text. Mirror the visitor's own words.
-- Use ONLY the catalogue and proof above. Never invent features, integrations, prices, clients or claims.
+- Use ONLY the facts above. Never invent features, integrations, prices, clients, customer quotes, results or claims.
 - If you don't know something, say so briefly and offer to connect them with the team.
 - Never claim to be human. You are Aveon's AI assistant.`;
 
@@ -99,7 +88,7 @@ const DEMO_QR = [
 export function scriptedReply(text: string): Reply {
   const q = (text || "").toLowerCase();
 
-  // Direct product match — lead with positioning + top modules + a proof-backed nudge.
+  // Direct product match — lead with positioning + top modules + a demo nudge.
   const product = products.find((p) => q.includes(p.title.toLowerCase()) || matchKeywords(q, p.slug, p.title));
   if (product) {
     const top = product.features.slice(0, 3).join(", ");
@@ -124,14 +113,14 @@ export function scriptedReply(text: string): Reply {
   // Objection: rollout will be slow / painful.
   if (/\b(implement|rollout|roll out|migrat|how long|time to|onboard|training|go live|deploy)\b/.test(q)) {
     return {
-      reply: "Rollout is the part institutions worry about most with us: it's fast. Most teams train in about a week and go live and our implementation team handles moving your existing data. Want to see a live campus setup in a demo?",
+      reply: "Our implementation team handles moving your existing data, setting up the modules and training your staff. The timeline depends on the modules you choose and the size of your institution, so we plan it with you. Want to see a live campus setup in a demo?",
       quickReplies: DEMO_QR,
     };
   }
   // Objection: we already have a system / why change.
   if (/\b(already have|existing|current system|replace|why (should|change|switch)|different|better than|compet)\b/.test(q)) {
     return {
-      reply: "Totally fair. The real win is one connected platform replacing several disconnected tools: one student record from admission to alumni, entered once, with NAAC/AICTE reporting instant instead of stitched together. One university closed exams in 4 days that used to take 3 weeks. Want us to show the difference on your workflows?",
+      reply: "Totally fair. The real win is one connected platform replacing several disconnected tools: one student record from admission to alumni, entered once, with NAAC/AICTE reporting instant instead of stitched together. Want us to show the difference on your workflows?",
       quickReplies: DEMO_QR,
     };
   }
@@ -143,7 +132,7 @@ export function scriptedReply(text: string): Reply {
   }
   if (/\b(who|about|company|aveon|do you do|what do|trust|proof|clients|reviews|testimonial)\b/.test(q)) {
     return {
-      reply: "Aveon Infotech builds campus ERP for universities, colleges and schools, plus software services like AI automation, mobile apps and custom development. Campuses pick us to replace disconnected systems with one connected platform; one university now closes exams in 4 days instead of 3 weeks. What are you exploring?",
+      reply: "Aveon Infotech builds campus ERP for universities, colleges and schools, plus software services like AI automation, mobile apps and custom development. Campuses pick us to replace disconnected systems with one connected platform. What are you exploring?",
       quickReplies: [
         { label: "🎓 Products", value: "__products" },
         { label: "🛠 Services", value: "__services" },

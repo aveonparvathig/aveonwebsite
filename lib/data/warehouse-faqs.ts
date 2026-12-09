@@ -45,7 +45,7 @@ export const warehouseFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "How secure is WMS data?",
-    answer: "Enterprise-grade security: data encryption, regular backups, disaster recovery, 99.9% uptime SLA, role-based access control.",
+    answer: "Enterprise-grade security: data encryption, regular backups, disaster recovery, and role-based access control.",
   },
   {
     question: "What's the cost of WMS implementation?",

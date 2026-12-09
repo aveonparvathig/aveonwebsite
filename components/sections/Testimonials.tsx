@@ -25,6 +25,7 @@ const initials = (name: string) =>
 
 export default async function Testimonials() {
   const items = await fetchOrFallback<Testimonial[]>(testimonialsQuery, fallbackTestimonials);
+  if (items.length === 0) return null;
 
   return (
     <section className="mx-auto max-w-[1320px] px-4 py-12 sm:px-6 lg:px-10 lg:py-14">

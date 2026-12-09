@@ -108,20 +108,8 @@ const products = [
   },
 ];
 
-const testimonials = [
-  {
-    name: "Dr. R. Subramanian", role: "Registrar", institution: "Leading University, Tamil Nadu", rating: 5, featured: true,
-    text: "Aveon's University ERP replaced six disconnected systems on our campus. Examinations that took our COE office three weeks to process now close in four days."
-  },
-  {
-    name: "Prof. Meena Krishnan", role: "Principal", institution: "Autonomous Arts & Science College", rating: 5, featured: true,
-    text: "The implementation team understood college workflows out of the box attendance, internals, fee collection. Our staff needed just one week of training to go live."
-  },
-  {
-    name: "S. Anand", role: "Administrator", institution: "CBSE Senior Secondary School", rating: 4, featured: false,
-    text: "Parents love the instant alerts and the fee portal. For the office, everything from admissions to transport is finally in one place."
-  },
-];
+// Add only real, client-approved testimonials here.
+const testimonials = [];
 
 const posts = [
   {

@@ -124,7 +124,7 @@ const DEVELOPMENT_PHASES: { phase: string; duration: string; steps: { title: str
     steps: [
       { title: "QA Testing", description: "Comprehensive quality assurance" },
       { title: "Performance Tuning", description: "Optimize speed and resource usage" },
-      { title: "Security Audit", description: "Penetration testing and vulnerability assessment" },
+      { title: "Security Audit", description: "Vulnerability assessment before go-live" },
       { title: "User Acceptance", description: "Test with end users and gather feedback" },
     ],
   },
@@ -634,14 +634,6 @@ export default function CustomSoftwareContent() {
                 <li className="flex gap-3">
                   <CheckIcon />
                   <span className="text-navy-700">Regular security audits</span>
-                </li>
-                <li className="flex gap-3">
-                  <CheckIcon />
-                  <span className="text-navy-700">Penetration testing</span>
-                </li>
-                <li className="flex gap-3">
-                  <CheckIcon />
-                  <span className="text-navy-700">99.9% uptime SLA</span>
                 </li>
               </ul>
             </div>
