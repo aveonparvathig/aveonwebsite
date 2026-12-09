@@ -61,7 +61,7 @@ export const offshoreFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "What about data security?",
-    answer: "ISO 27001 certified, encrypted communication, VPN access, NDA signed, no data stored locally.",
+    answer: "Encrypted communication, VPN access, NDA signed, no data stored locally.",
   },
   {
     question: "Can we scale up or down?",

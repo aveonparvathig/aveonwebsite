@@ -73,7 +73,7 @@ export const customSoftwareFaqs: { question: string; answer: string }[] = [
   },
   {
     question: "What about security and compliance?",
-    answer: "Security is built into every project: ISO 27001 compliance, SOC 2 Type II certification, end-to-end encryption, regular security audits, penetration testing, and data backup/disaster recovery with 99.9% uptime SLA.",
+    answer: "Security is built into every project: end-to-end encryption, regular security audits, penetration testing, and data backup/disaster recovery with 99.9% uptime SLA.",
   },
   {
     question: "Can we start with a small project and expand?",

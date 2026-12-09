@@ -1,8 +1,8 @@
-# Google Business Profile: software development text (draft, 8 Dec 2026)
+# Google Business Profile: software development text (8 Dec 2026)
 
-Status: **draft, waiting for the owner's approval. Nothing here is on Google yet.**
+Status: **applied on 8 Dec 2026.** Description accepted, first post published (no photo), nine services saved and pending Google's review (up to one day).
 
-Purpose: the profile currently describes a campus ERP company. This text puts software development first and keeps
+Purpose: the profile previously described a campus ERP company. This text puts software development first and keeps
 campus ERP second, so the profile can match searches such as "software development company in coimbatore".
 Replaces the description in `GBP_OPTIMISATION_PACK.md` §2.1.
 

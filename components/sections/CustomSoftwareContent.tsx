@@ -150,58 +150,6 @@ const DEVELOPMENT_PHASES: { phase: string; duration: string; steps: { title: str
   },
 ];
 
-/** Case studies with actual metrics. */
-const CASE_STUDIES: { title: string; client: string; role: string; challenge: string; solution: string; results: { metric: string; value: string }[]; testimonial: string; author: string }[] = [
-  {
-    title: "Multi-Campus ERP Integration",
-    client: "Prominent South Indian University",
-    role: "Custom ERP Development + Integration",
-    challenge: "8 campuses using different systems with no unified data access or reporting",
-    solution: "Built custom ERP with multi-campus module, integrated all legacy systems, migrated 20 years of data",
-    results: [
-      { metric: "Unified Data", value: "8 campuses → single source of truth" },
-      { metric: "Manual Work Reduction", value: "60% reduction in manual data entry" },
-      { metric: "Annual Savings", value: "₹45 lakhs in operational costs" },
-      { metric: "Implementation Time", value: "14 weeks" },
-      { metric: "User Adoption", value: "95% within 30 days" },
-    ],
-    testimonial: "Aveon built exactly what we needed. Not an off-the-shelf system, but our system. The offshore team was responsive, professional, and delivered on time.",
-    author: "Dr. Rajesh Kumar, Registrar",
-  },
-  {
-    title: "Legacy System Modernization",
-    client: "50+ Year Old Engineering College",
-    role: "Complete System Rebuild",
-    challenge: "Running ancient green-screen system, hard to maintain, no mobile access, staff frustrated",
-    solution: "Built modern web application from scratch, migrated 20 years of historical data with validation",
-    results: [
-      { metric: "System Speed", value: "40% faster processes" },
-      { metric: "Mobile Access", value: "Students can now use from anywhere" },
-      { metric: "Data Security", value: "Modern encryption and compliance" },
-      { metric: "Staff Productivity", value: "3 hours → 30 mins per day saved" },
-      { metric: "Implementation Time", value: "3 months" },
-    ],
-    testimonial: "Our college was stuck in the past. Now we have a modern system that feels like it was built for us, because it was.",
-    author: "Dr. Priya Sharma, Principal",
-  },
-  {
-    title: "AI-Powered NAAC Automation",
-    client: "Multi-Disciplinary University",
-    role: "Custom AI Automation Solution",
-    challenge: "Manual NAAC data collection across 15 departments, error-prone, staff burnout from compliance work",
-    solution: "Built AI system that auto-collects data from various modules, validates, and generates reports automatically",
-    results: [
-      { metric: "Data Accuracy", value: "100% compliance rate (vs 85% manual)" },
-      { metric: "Staff Time", value: "80% reduction in compliance work" },
-      { metric: "Audit Trail", value: "Automatic timestamped record" },
-      { metric: "Report Generation", value: "2 weeks → 2 days" },
-      { metric: "ROI Payback", value: "Paid for itself in year 1" },
-    ],
-    testimonial: "The AI automation transformed our NAAC process. What used to take our team weeks now happens automatically.",
-    author: "Dr. Vikram Singh, Compliance Officer",
-  },
-];
-
 /** Pricing models. */
 const PRICING_MODELS: { model: string; description: string; when: string; examples: string[] }[] = [
   {
@@ -539,64 +487,6 @@ export default function CustomSoftwareContent() {
         </div>
       </section>
 
-      {/* ── Case Studies ── */}
-      <section className="border-t border-navy-100 bg-white">
-        <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
-          <div className="max-w-2xl">
-            <h2 className="text-2xl font-bold text-navy-900 sm:text-3xl">Custom Development Case Studies</h2>
-            <p className="mt-3 text-lg text-navy-600">
-              See how we&apos;ve helped institutions build solutions that transformed their operations.
-            </p>
-          </div>
-
-          <div className="mt-10 space-y-6">
-            {CASE_STUDIES.map((study) => (
-              <div key={study.title} className="rounded-2xl border border-navy-100 bg-gradient-to-br from-navy-50 to-white p-6 sm:p-8">
-                <div className="grid sm:grid-cols-3 gap-6 mb-6 pb-6 border-b border-navy-100">
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.12em] text-navy-400">Client</p>
-                    <p className="mt-2 font-semibold text-navy-900">{study.client}</p>
-                  </div>
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.12em] text-navy-400">Project Type</p>
-                    <p className="mt-2 font-semibold text-navy-900">{study.role}</p>
-                  </div>
-                  <div>
-                    <p className="text-xs font-bold uppercase tracking-[0.12em] text-navy-400">Challenge</p>
-                    <p className="mt-2 font-semibold text-navy-900 text-sm">{study.challenge}</p>
-                  </div>
-                </div>
-
-                <div className="mb-6">
-                  <p className="text-xs font-bold uppercase tracking-[0.12em] text-navy-400 mb-2">Solution</p>
-                  <p className="text-navy-700 leading-relaxed">{study.solution}</p>
-                </div>
-
-                <div className="mb-6">
-                  <p className="text-xs font-bold uppercase tracking-[0.12em] text-primary-600 mb-3">Key Results</p>
-                  <div className="grid sm:grid-cols-2 gap-3">
-                    {study.results.map((result) => (
-                      <div key={result.metric} className="flex gap-3">
-                        <CheckIcon />
-                        <div className="text-sm">
-                          <p className="font-semibold text-navy-900">{result.value}</p>
-                          <p className="text-navy-600">{result.metric}</p>
-                        </div>
-                      </div>
-                    ))}
-                  </div>
-                </div>
-
-                <div className="rounded-xl border border-primary-200 bg-primary-50 p-4">
-                  <p className="italic text-navy-700">&quot;{study.testimonial}&quot;</p>
-                  <p className="mt-2 text-sm font-semibold text-navy-900">— {study.author}</p>
-                </div>
-              </div>
-            ))}
-          </div>
-        </div>
-      </section>
-
       {/* ── Development Phases Staircase (Updated) ── */}
       <section className="border-t border-navy-100 bg-gradient-to-b from-navy-50 to-white">
         <div className="mx-auto max-w-7xl px-4 py-12 sm:px-6 lg:px-8">
@@ -735,16 +625,8 @@ export default function CustomSoftwareContent() {
 
           <div className="mt-10 grid sm:grid-cols-2 gap-6">
             <div className="rounded-2xl border border-navy-100 bg-navy-50 p-6 sm:p-8">
-              <h3 className="font-bold text-navy-900">Data Security Standards</h3>
+              <h3 className="font-bold text-navy-900">Data Security</h3>
               <ul className="mt-4 space-y-3">
-                <li className="flex gap-3">
-                  <CheckIcon />
-                  <span className="text-navy-700">ISO 27001 Information Security Management</span>
-                </li>
-                <li className="flex gap-3">
-                  <CheckIcon />
-                  <span className="text-navy-700">SOC 2 Type II compliant</span>
-                </li>
                 <li className="flex gap-3">
                   <CheckIcon />
                   <span className="text-navy-700">End-to-end encryption</span>
