@@ -874,6 +874,75 @@ arrived between 17:25 and 18:40.**
   an unknown path still 404. `tsc`, lint and `npm run build` pass. Not tested: a real submission end to
   end (it would send a real lead email).
 
+**Software campaign switched ON, Mon 7 Dec 2026 about 11:00 (owner: "can we start software development",
+after being shown the ₹840 worst-case day and the shorter balance):**
+
+- Campaign 24595520765 enabled from the campaigns table; status "Eligible (Learning), Bid strategy
+  learning". Budgets read back unchanged: College ₹300, School ₹200, Software ₹200 (account ₹700/day).
+  Smart campaigns still paused.
+- Morning rule "Daily cap - switch campaigns back on (morning)" edited to cover all three campaigns
+  ("Selected 3 campaigns"). Editing makes a new version: its rule ID is now 62956277 (was 63014754).
+  The hourly stop rule 62930735 was not touched (College ₹360, School ₹240, Software ₹240), last run
+  10:55 that day; both rules show enabled.
+- Worst case per day with the stop: about ₹840 plus up to one hour's overshoot, inside the ₹1,000 ceiling.
+- Hourly checks replaced with a three-campaign prompt (session jobs 3dd5e02d weekdays, f4385111 Saturday).
+- Balance at 10:46 that day: ₹5,392.32; with three campaigns it lasts to about Sat 12 Dec.
+- Judge stage 1 at about 40 clicks or two weeks (around Mon 21 Dec); an ad group with 15+ clicks and no
+  enquiry is a candidate to pause.
+
+**First day with three campaigns, Mon 7 Dec 2026 (read 18:20):** College ₹391.30 (11 clicks, paused by the
+stop rule at about 14:55), School ₹268.03 (21 clicks, 1 enquiry, paused by the stop rule), Software ₹98.75
+(3 clicks, 87 views, still running) = ₹758.08, under the ₹1,000 ceiling. The stop rule worked as designed.
+
+**13 negatives added to the School campaign only, Mon 7 Dec 2026 18:17 (owner: "yes"); 136 → 149,
+verified by the table count:** broad `schoolon`, `vmedulife`, `schooltime`, `uolo`, `1schoolerp`, `iscuela`,
+`schoolites`, `uab`; phrase "school on", "quick campus", "unite india", "school deeds", "school universe".
+All were competitor or app names seen in that day's search terms ("school on" and "uolo manage" had one
+click each). College campaign negatives unchanged at 126.
+
+**Mon 7 Dec final figures (read Tue 8 Dec):** College ₹391.30 (11 clicks), School ₹268.03 (21 clicks,
+2 enquiries: 1 Demo/Lead form and 1 Call or WhatsApp tap), Software ₹140.92 (4 clicks: M 3, R 1, D 0)
+= ₹800.25.
+
+**2 negatives added to the Software campaign only, Tue 8 Dec 2026 about 12:05 (owner: "Yes, block
+them"); 47 → 49, verified by the table count:** phrase "it companies" and "it company". That morning
+"it companies in coimbatore" and "coimbatore it companies" had taken 6 of the campaign's 11 clicks
+(₹97.16), matched as close variants of [software development company in coimbatore]. None of the 13
+keywords contains either phrase. Software since 7 Dec at 11:15 on 8 Dec: D 10 clicks, M 3, R 2 = 15
+clicks, ₹309.54, no enquiry.
+
+**Tue 8 Dec day totals (read 18:55, schedule off):** College ₹363.31 (13 clicks, paused by the stop
+rule), School ₹182.25 (14 clicks), Software ₹292.38 (28 clicks, paused by the stop rule) = ₹837.94,
+no enquiry. Week Mon–Tue ₹1,638.19. Balance ₹3,699.33. No "it company" click after the 12:05 block.
+Software since 7 Dec: D 27 clicks (8 of them the blocked searches), M 3, R 2 = 32 clicks, ₹433.30, no
+enquiry. The software landing page form has still not had a live test enquiry (owner not yet asked
+to say yes).
+
+**Live test enquiry on /get-started/software, Wed 9 Dec 2026 morning (owner: "Yes, test it"):** one
+submission with name "TEST - Website check", number 0000000000, company "TEST - please ignore", no
+email. `/api/project-enquiry` answered 200 `{"ok":true}`, the page showed "Enquiry received", and
+`form_start` and `form_submit` (form_name project_enquiry) were sent to GA4. Not confirmed: that the
+notification email reached the owner's inbox (owner to check), and the Google Ads `conversion` call
+itself (the read was cut off; it is the same lead tag the ERP demo form uses, and a test without an ad
+click is not counted in Google Ads anyway).
+Owner confirmed the same morning that the notification email arrived ("Yes, it arrived"), so lead
+delivery from the software landing page works end to end.
+
+**Wed 9 Dec day totals (read Thu 10 Dec about 10:00):** College ₹364.54 (12 clicks, stopped by the
+rule), School ₹249.95 (19 clicks, stopped by the rule, 1 enquiry: a Call or WhatsApp tap), Software
+₹225.54 (9 clicks: R 7, D 2, no enquiry) = ₹840.03, 40 clicks. Week Mon–Wed ₹2,478.22. Software since
+7 Dec to end of 9 Dec: D 29, M 3, R 9 = 41 clicks, ₹658.84, no enquiry, so the 40-click test is reached.
+Balance on Thu 10 Dec 10:00: ₹2,590.64. The morning rule enabled all three campaigns on 10 Dec.
+
+**Owner decision, Thu 10 Dec 2026 about 10:20: ad group D stays on ("Keep it running").** At that point
+D had 31 clicks since 7 Dec (21 after leaving out "it company" and "it startup" searches) and no
+enquiry; R 9, M 3; campaign 43 clicks, ₹695.10. Nothing was changed in the account.
+
+**2 negatives added to the Software campaign only, Thu 10 Dec 2026 about 10:30 (owner: "Yes, block
+them"); 49 → 51:** phrase "startup" and "tech companies". Reason: "coimbatore it startup companies"
+took both of D's clicks that morning (₹36.26) and "tech companies in coimbatore" was showing; both are
+people looking for a list of companies. None of the 13 keywords contains either phrase.
+
 ---
 
 ## 3. Keywords (start tight — phrase & exact only, no broad)
