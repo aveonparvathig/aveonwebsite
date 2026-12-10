@@ -35,7 +35,7 @@ const regions = [
   },
   {
     region: "Pollachi",
-    institutions: ["Dr. Mahalingam College of Engineering & Technology (Autonomous)", "Vanavarayar Institute of Agriculture"],
+    institutions: ["Vanavarayar Institute of Agriculture"],
   },
   { region: "Perambalur", institutions: ["Dhanalakshmi Srinivasan Engineering College (Autonomous)"] },
   { region: "Nagapattinam", institutions: ["E.G.S. Pillay Engineering College"] },
@@ -71,7 +71,7 @@ const tnLayer = [
 
 const faqs = [
   { q: "Do you support Anna University affiliated colleges outside Coimbatore?", a: "Yes. The platform configures Anna University regulations, exam patterns and return formats as settings, and our implementation team travels across Tamil Nadu. Current clients span Coimbatore, Pollachi, Perambalur, Nagapattinam and Tiruchengode." },
-  { q: "Can an autonomous college run its Controller of Examinations on Aveon?", a: "Yes. Autonomous colleges such as Dr. Mahalingam College and Dhanalakshmi Srinivasan Engineering College run examination workflows on the platform, from question-paper handling to consolidated mark statements." },
+  { q: "Can an autonomous college run its Controller of Examinations on Aveon?", a: "Yes. Autonomous colleges such as Dhanalakshmi Srinivasan Engineering College run examination workflows on the platform, from question-paper handling to consolidated mark statements." },
   { q: "How is support delivered in Tamil Nadu?", a: "From Coimbatore. Implementation and training happen on campus; after go-live every institution has a named support contact reachable by phone and email, with on-site visits for examination and admission seasons." },
   { q: "How long does a Tamil Nadu college take to go live?", a: "A single college with reasonable data typically follows a four-week playbook: data migration, configuration of the affiliating-university structure, role-based training and a supervised go-live scheduled away from admissions and university exams." },
 ];
