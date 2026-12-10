@@ -15,15 +15,6 @@ type ClientTestimonial = {
 
 const clientTestimonials: ClientTestimonial[] = [
   {
-    college: "Dr. Mahalingam College of Engineering & Technology",
-    location: "Pollachi, Tamil Nadu",
-    name: "Dr. P. Govindasamy",
-    role: "Principal & Joint Secretary",
-    photo: "/testimonials/dr-govindasamy.jpg",
-    quote:
-      "Examination work is the most demanding part of our academic year. With Aveon, scheduling, hall arrangements and result processing follow one clear workflow, and our records are accurate and easy to find.",
-  },
-  {
     college: "Coimbatore Institute of Engineering and Technology (CIET)",
     location: "Coimbatore, Tamil Nadu",
     name: "Dr. K. A. Chinnaraju",
