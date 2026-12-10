@@ -4,6 +4,7 @@ import { products } from "@/lib/data/products";
 import { posts } from "@/lib/data/posts";
 import { staticPosts } from "@/lib/data/static-posts";
 import { stateSlugs } from "@/lib/data/states";
+import { citySlugs, cityPath } from "@/lib/data/cities";
 import { comparisons } from "@/lib/data/comparisons";
 import pageDates from "@/lib/data/page-dates.json";
 
@@ -63,6 +64,8 @@ const serviceRoutes = [
   "/services/offshore-team",
   "/services/order-management-system",
   "/services/warehouse-management-system",
+  // City pages exist only once a city has real project details (lib/data/cities.ts).
+  ...citySlugs.map(cityPath),
 ];
 
 const accreditationRoutes = ["aicte", "iqac", "naac", "nba", "nirf", "unsdg"].map(

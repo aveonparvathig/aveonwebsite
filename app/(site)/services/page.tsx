@@ -5,6 +5,7 @@ import { services } from "@/lib/data/services";
 import CTASection from "@/components/sections/CTASection";
 import { breadcrumbJsonLd, faqJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import { siteConfig } from "@/lib/constants";
+import { CITIES_DATA, citySlugs, cityPath } from "@/lib/data/cities";
 
 // Target search: "software development company in coimbatore".
 // Do not add prices, delivery times, savings figures, certifications or client
@@ -485,6 +486,28 @@ export default function ServicesPage() {
           className="h-[360px] w-full rounded-2xl border border-navy-100"
         />
       </section>
+
+      {/* Other cities: shown only once a city page is published */}
+      {citySlugs.length > 0 && (
+        <section className="border-y border-navy-100 bg-navy-50">
+          <div className={`py-12 ${container}`}>
+            <h2 className={h2}>Clients across India</h2>
+            <p className={lead}>
+              We also build software for businesses outside Coimbatore. See our work in:
+            </p>
+            <ul className="mt-6 flex flex-wrap gap-3">
+              {citySlugs.map((slug) => (
+                <li key={slug}>
+                  <Link href={cityPath(slug)} className={textLink}>
+                    Software development in {CITIES_DATA[slug].name}
+                    <Arrow />
+                  </Link>
+                </li>
+              ))}
+            </ul>
+          </div>
+        </section>
+      )}
 
       {/* FAQ */}
       <section className="mx-auto max-w-4xl px-6 py-12 sm:py-14">
