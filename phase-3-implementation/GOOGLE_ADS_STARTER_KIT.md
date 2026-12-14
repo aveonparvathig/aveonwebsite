@@ -943,6 +943,96 @@ them"); 49 → 51:** phrase "startup" and "tech companies". Reason: "coimbatore 
 took both of D's clicks that morning (₹36.26) and "tech companies in coimbatore" was showing; both are
 people looking for a list of companies. None of the 13 keywords contains either phrase.
 
+**Thu 10 Dec 2026, read at 13:46: two things on the Software campaign.**
+- First enquiry: 1 "Call or WhatsApp tap" conversion, from the search "software companies in coimbatore"
+  (ad group D, keyword [custom software development company in coimbatore]). Software since 7 Dec:
+  D 32 clicks (22 clean), M 3, R 9 = 44 clicks, ₹724.46, 1 enquiry.
+- Paused by the hourly stop rule 62930735 at 11:55:50 (change history: "Automated rule, 1 campaign
+  paused"; rule results: "1 row affected") although the campaign's cost for the day shows only ₹65.62
+  against its ₹240 limit (3 clicks, same as at 11:15). The rule's Software action still reads
+  "Cost > ₹240.00, Selected 1 campaign". Cause not confirmed: either Google counted clicks at 11:55 that
+  it later removed as invalid, or the rule misfired. The 12:55 run made no changes. Not re-enabled;
+  the owner was asked. Day at 13:46: College ₹201.89, School ₹141.38, Software ₹65.62 = ₹408.89.
+- Re-enabled Thu 10 Dec 2026 about 14:40 on the owner's word ("Yes, switch it on"); status back to
+  Eligible, budget ₹200, day cost still ₹65.62. Watch the 14:55 and later rule runs: if the rule pauses
+  it again while its day cost is under ₹240, the rule is at fault, not invalid clicks.
+
+**Thu 10 Dec final (read Fri 11 Dec 23:05):** College ₹373.98 (15 clicks, stopped by the rule), School
+₹236.86 (18 clicks), Software ₹236.23 (16 clicks, all ad group D) = ₹847.07, 49 clicks. 2 enquiries, both
+Software D: 1 Demo/Lead form (search "software development companies in coimbatore") and 1 Call or
+WhatsApp tap ("software companies in coimbatore"). The rule did not pause Software again after the
+14:40 re-enable, so the 11:55 pause looks like a one-off (clicks later removed), not a broken rule.
+
+**Fri 11 Dec day (read 23:05, schedule off):** College ₹303.07 (12 clicks: A 7, B 3, E 2), School ₹234.87
+(18 clicks: H 10, S 8), Software ₹251.01 (19 clicks: D 17, R 2; paused by the rule at 18:55 after passing
+₹240) = ₹788.95, 49 clicks, 517 views. 1 enquiry: Call or WhatsApp tap, Software D, search "software
+company in coimbatore". Junk: School 1 of 15 visible clicks ("gnanavyuham"), College 0 of 10, Software 0
+of 6 visible. Balance ₹777.59, no top-up since 4 Dec.
+
+**Week Mon 7 – Fri 11 Dec:** ₹4,114.24 of ₹7,000, 229 clicks, 6 enquiries (2 forms, 4 taps).
+College ₹1,796.20 / 63 clicks / 0 enquiries; School ₹1,171.96 / 90 clicks / 3; Software ₹1,146.08 /
+76 clicks / 3 (all D, all on 10–11 Dec after the "it company" and "startup" negatives).
+Software since 7 Dec: D 62 clicks / 3 enquiries, R 11 / 0, M 3 / 0.
+
+**Google's Recommendations page read Fri 11 Dec 23:15 (score 72.9%, auto-apply off for all 20 types).**
+Declined for now: Maximise conversions and target CPA (would drop the click caps; too few enquiries),
+search partners, Display Expansion, remove redundant keywords (would delete exact keywords that bring
+clicks), Google's auto-written responsive ads (homepage URL, unconfirmed text), Customer Match,
+[online education management system]. Images and logo are the owner's step (rights confirmation).
+
+**Two changes made Fri 11 Dec 2026 about 23:30 (owner: "Yes, add both"):**
+
+- College, ad group E - Admissions: exact keyword **[admission management system]** added (52 → 53
+  keywords, under review). Google suggested phrase match; exact was used to keep searches clean.
+- Software campaign: it had **no sitelinks at all** (Google's card showed four placeholders). Two added
+  at campaign level, both under review:
+
+| Sitelink | Description lines | Lands on |
+|---|---|---|
+| Mobile App Development | Android, iOS and cross-platform · Request a free consultation | `/services/mobile-app-development` |
+| Warehouse Software | Receiving, picking and dispatch · Stock tracked by rack and bin | `/get-started/software/warehouse` |
+
+  Budgets, caps, rules and status were not touched.
+
+**Four more sitelinks added to the Software campaign, Sat 12 Dec 2026 08:49 (owner: "Yes, add four"),
+so it now has Google's six.** The two from 11 Dec are already Eligible; these four are under review:
+
+| Sitelink | Description lines | Lands on |
+|---|---|---|
+| Order Management Software | From order capture to delivery · Track every order on one platform | `/get-started/software/order-management` |
+| Custom Software | Web, mobile and SaaS applications · From requirement study to go-live | `/services/custom-software-development` |
+| About Aveon Infotech | Coimbatore based since 2012 · Coimbatore development centre | `/about` |
+| Contact Our Team | Request a free consultation · Call us or send a message | `/contact` |
+
+  "Call, WhatsApp or send a message" was shortened to "Call us or send a message": the contact page
+  itself shows a phone number and a form, not a WhatsApp link.
+
+**2 negatives added to the School campaign only, Sat 12 Dec 2026 about 09:55 (owner: "Yes, block
+them"); 149 → 151:** phrase "teleios" and "sikhlo". Both are competitor names that took a click each
+that morning ("teleios school management system", "sikhlo school app", ₹28.01 together). At 09:45 the
+day stood at ₹176.98, 12 clicks, no enquiry; balance ₹685.42.
+
+**Sat 12 Dec final (read Mon 14 Dec 10:30):** College ₹376.47 (12 clicks), School ₹222.69 (16),
+Software ₹74.48 (4) = ₹673.64, 32 clicks, 299 views, no enquiry. Sunday 13 Dec: no ads, ₹0.
+**Week Mon 7 – Sat 12 Dec: ₹4,787.88 of ₹7,000, 261 clicks, 6 enquiries (2 forms, 4 taps).**
+Software since 7 Dec: D 66 clicks / 3 enquiries, R 11 / 0, M 3 / 0 (80 clicks, ₹1,220.56).
+
+**Mon 14 Dec 10:30: ads not showing, balance ₹0.00 ("Funds exhausted").** All three campaigns are
+enabled with budgets ₹300, ₹200, ₹200 and zero views. A ₹5,000 NetBanking payment made on 12 Dec is
+shown as "Manual payment pending" ("Allow a few days for payment to be applied"). December net cost
+₹8,839.63 against ₹5,000 of payments applied so far.
+
+**Mon 14 Dec 10:35, after the owner said "now I recharged":** Summary shows last payment "13 Dec,
+₹5,000.00, Manual payment, UPI: QR code" (Google's billing date), but available funds are still ₹0.00
+and the three campaigns still have zero views. Billing activity (`/aw/billing/billingactivity`, reached
+from the Billing menu) lists it as "Reference number generated … for ₹5,000.00" with ₹0.00 credited;
+on 4 Dec the same line was followed by a second entry carrying the ₹5,000 credit. Also there: GST
+estimate for 1–14 Dec −₹1,348.42, which took the running balance from ₹1,348.42 to ₹0.00.
+
+**Mon 14 Dec 10:45: the ₹5,000 UPI payment is credited.** Available funds ₹5,000.00, December
+payments ₹10,000.00 (4 Dec and this one). Campaigns enabled at ₹300, ₹200, ₹200; no views reported
+yet at 10:45 (ads were off from 08:30 until the credit, about 10:40).
+
 ---
 
 ## 3. Keywords (start tight — phrase & exact only, no broad)
