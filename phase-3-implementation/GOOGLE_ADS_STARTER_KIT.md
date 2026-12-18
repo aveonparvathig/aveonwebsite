@@ -1033,6 +1033,54 @@ estimate for 1–14 Dec −₹1,348.42, which took the running balance from ₹1
 payments ₹10,000.00 (4 Dec and this one). Campaigns enabled at ₹300, ₹200, ₹200; no views reported
 yet at 10:45 (ads were off from 08:30 until the credit, about 10:40).
 
+**Mon 14 Dec, final: ₹922.85, 49 clicks, 0 enquiries** (the highest day so far; previous high ₹847.07).
+College ₹418.29 / 16 clicks (A 12, E 3, B 1), paused by the hourly rule at about 17:55 above ₹360.
+Software ₹303.66 / 17 clicks (all D), paused by the rule at about 14:55 above ₹240. School ₹200.90 / 16
+clicks, never reached ₹240. Both paused campaigns ran about ₹60 past their limits before the rule's
+next hourly run, which is why the day went above the usual ₹840. Google removed two repeat clicks on
+"admission management" (₹42.92 credited back the same afternoon). Search terms clean; one borderline
+Software click, "it firms in coimbatore" (₹17.31). Balance at 19:36: ₹3,911.04.
+
+**Tue 15 Dec 09:35: one negative added to College (126 → 127), on the owner's "Yes, block it".**
+Phrase `"epravesh"`: the search "epravesh up" (Uttar Pradesh government admission portal) cost one
+click, ₹26.46, on the phrase keyword "online admission system for colleges" in ad group E. All three
+campaigns were re-enabled by the morning rule; ₹49.43 and 2 clicks at 09:25. Week so far (Mon to
+09:25 Tue): ₹972.28 of ₹7,000. Software running note since 7 Dec: D 84 clicks / 3 enquiries, R 11 / 0,
+M 3 / 0.
+**Wed 16 Dec 2026 about 16:45: two keywords added to the Software campaign, ad group D (owner chose
+"Keep India, add both as planned"); 13 → 15 keywords, both "Pending, Under review":** exact
+`[software development company]` and phrase `"software development company"`. Reason: the owner searched
+"software development company" near the office and Aveon showed nowhere; the campaign had only exact
+"...in coimbatore" keywords, so it never bid on that search. Location stays India (owner was told the
+phrase also matches "...in Chennai", "...in Bangalore" and similar, and that D already reaches its ₹240
+cap most afternoons). Budget ₹200/day, bidding, schedule and the stop rules were not touched. Watch the
+search terms for city and "list"/"top" searches from outside Coimbatore over the next two days.
+
+**Finals, Tue 15 – Thu 17 Dec.** Tue: ₹748.06, 55 clicks, 3 enquiries (College 1 tap; Software 2
+forms). Wed: ₹972.92, 50 clicks, 1 enquiry (College tap); the highest day so far, ₹27.08 under the
+ceiling; College ₹442.60 and School ₹282.03 were stopped by the hourly rule at 15:55, Software
+₹248.29 at 18:55. Thu: ₹717.77, 58 clicks, 4 enquiries (Software 1 form + 2 taps, School 1 tap);
+School stopped by the rule at ₹273.52. Week Mon–Thu: ₹3,361.60 of ₹7,000. Owner on 16 Dec: the
+hourly stop limits stay ₹360 / ₹240 / ₹240 ("No, keep them").
+
+**Fri 18 Dec 09:50: four phrase negatives added to the Software campaign on the owner's "Yes, block
+them"; 51 → 55, verified by the table count:** `"apexon"`, `"cognizant"`, `"ltm"`, `"slj infotech"`.
+Reason: the new phrase keyword "software development company" showed the ad for other companies'
+names ("apexon coimbatore" 4 views, "cognizant near coimbatore tamil nadu", "ltm coimbatore", "slj
+infotech coimbatore"); no click was visible, but two Software clicks that morning were hidden.
+Software since 7 Dec at 09:40: D 151 clicks / 8 enquiries (4 forms, 4 taps), R 14 / 0, M 6 / 0.
+Still open, not answered: School candidates "imrdlms", "imrd lms", "school mdm" (₹41.12 on 17 Dec).
+
+**Fri 18 Dec 16:05: three phrase negatives added on the owner's "Block them", verified by the table
+counts.** College 127 → 128: `"accsoft"` (the search "accsoft cdgi" cost one click, ₹20.26, via the
+keyword "admission management software": another vendor's login at a college). Software 55 → 57:
+`"infognana"`, `"info gana"` (the search "info gana coimbatore" cost one click, ₹6.41: another
+company's name). At 16:00 the day stood at ₹636.27, 53 clicks, 0 enquiries (College ₹295.56 / 12,
+School ₹145.03 / 11, Software ₹195.68 / 30). Software since 7 Dec: D 179 clicks / 8 enquiries, R 14 /
+0, M 6 / 0 (199 clicks, ₹2,481.82). Other company names still showing the Software ad with no click,
+not blocked (offered, not answered): cloudseed technologies, dotcod innovation, next logic,
+technosoft, aana solutions, altos technologies, jiametric technologies.
+
 ---
 
 ## 3. Keywords (start tight — phrase & exact only, no broad)
