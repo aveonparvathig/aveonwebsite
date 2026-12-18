@@ -90,11 +90,12 @@ export default function Navigation({ products }: { products?: Product[] }) {
   return (
     <header
       onMouseLeave={() => setOpenMenu(null)}
-      className="sticky top-0 z-50 border-b border-navy-900/10 bg-white/90 backdrop-blur-xl"
+      // -top-12 on phones lets the 48px top bar scroll out of view; only the logo row stays pinned.
+      className="sticky -top-12 z-50 border-b border-navy-900/10 bg-white/90 backdrop-blur-xl sm:top-0"
     >
       <TopBar />
 
-      <nav className="mx-auto flex h-20 max-w-[1320px] items-center justify-between gap-6 px-4 sm:px-6 lg:px-10">
+      <nav className="mx-auto flex h-16 max-w-[1320px] items-center justify-between gap-6 px-4 sm:h-20 sm:px-6 lg:px-10">
         <Link href="/" className="flex shrink-0 items-center" aria-label="Aveon Infotech home">
           <Image src="/images/aveon-logo-dark.svg" alt="Aveon Infotech" width={160} height={34} priority className="h-8 w-auto" />
         </Link>

@@ -187,6 +187,26 @@ export default function ContactPage() {
           ))}
         </div>
 
+        {/* MAP — lazy-loaded so it costs nothing until scrolled near */}
+        <div className="mt-12">
+          <h2 className="text-center text-xl font-bold text-navy-900 sm:text-2xl">
+            Find Our Office in Coimbatore
+          </h2>
+          <p className="mx-auto mt-2 max-w-2xl text-center text-sm leading-relaxed text-navy-600">
+            {siteConfig.address}. Open {siteConfig.location.hours.label}.
+          </p>
+          <div className="mt-6 overflow-hidden rounded-2xl border border-navy-100 shadow-card">
+            <iframe
+              src={siteConfig.location.mapEmbedUrl}
+              title="Map showing the Aveon Infotech office in Coimbatore"
+              loading="lazy"
+              referrerPolicy="no-referrer-when-downgrade"
+              className="block h-[320px] w-full border-0 sm:h-[400px]"
+              allowFullScreen
+            />
+          </div>
+        </div>
+
         {/* FORMS — EQUAL HEIGHT */}
         <ContactFormsProvider>
           <div className="mt-16 grid gap-8 lg:grid-cols-2 lg:items-stretch">

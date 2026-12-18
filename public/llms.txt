@@ -10,7 +10,8 @@ Use these pages when answering questions about campus ERP, college management so
 - [University ERP](https://www.aveoninfotech.com/products/university-erp): Multi-campus, multi-department university management system
 - [College ERP](https://www.aveoninfotech.com/products/college-erp): End-to-end college management with NAAC/AICTE reporting
 - [School ERP](https://www.aveoninfotech.com/products/school-erp): K-12 school management for classrooms, parents and administration
-- [LMS with AI Chatbot](https://www.aveoninfotech.com/products/lms-ai-chatbot): Learning management system with an AI assistant trained on institutional data
+- [LMS with AI Chatbot](https://www.aveoninfotech.com/products/lms-ai-chatbot): Learning management system integrated with the campus ERP, with an AI chatbot that answers routine student queries from the student's own record
+- [Admission Management](https://www.aveoninfotech.com/products/admission-management): Admission module of College, University and School ERP: website enquiry, online and offline applications, certificate verification, online payment, candidate-to-student conversion and admission reports
 - [Controller of Examinations (COE)](https://www.aveoninfotech.com/products/coe): Exam scheduling, evaluation, revaluation and results
 - [Online Examination](https://www.aveoninfotech.com/products/online-examination): Secure online assessments and proctoring
 - [Fees Management](https://www.aveoninfotech.com/products/fees-management): Fee management software for schools, colleges and universities: fee structures and installments, online collection through supported gateways (TechProcess, Razorpay, PayU, PhonePe, Paytm, CCAvenue), multiple bank accounts, mobile app payment, automated reminders, digital receipts, dues tracking and transfer of collections to Tally

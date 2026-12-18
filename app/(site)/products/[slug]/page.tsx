@@ -16,7 +16,7 @@ import LibraryContent, { libraryFaqs } from "@/components/sections/LibraryConten
 import HostelContent, { hostelFaqs } from "@/components/sections/HostelContent";
 import InventoryContent, { inventoryFaqs } from "@/components/sections/InventoryContent";
 import ModuleDeepContent from "@/components/sections/ModuleDeepContent";
-import { feesContent, onlineExamContent } from "@/lib/data/module-content";
+import { feesContent, onlineExamContent, lmsContent } from "@/lib/data/module-content";
 import { fetchOrFallback } from "@/lib/sanity";
 import { productBySlugQuery } from "@/lib/queries";
 
@@ -31,10 +31,16 @@ const brandedTitles: Record<string, string> = {
   "university-erp": "University Management System",
   // Keyword-first H1: page one for "college erp software" is held by pages that say it in the H1.
   "college-erp": "College ERP Software for Affiliated and Autonomous Colleges",
-  "school-erp": "School Management Software",
+  "school-erp": "School Management System for CBSE, State-Board & Matriculation Schools",
   "coe": "Controller of Examination & Examination Management Software",
   "online-examination": "Online Examination Software for Colleges",
   "fees-management": "Fee Management Software for Colleges & Schools",
+  // Category-first headings: buyers search "hostel management system", not the product's short name.
+  "hostel-mess": "Hostel & Mess Management System for Colleges",
+  "library-management": "Library Management System for Colleges & Schools",
+  "inventory-management": "Inventory Management System for Campuses",
+  "hrm-payroll": "HR & Payroll Software for Educational Institutions",
+  "lms-ai-chatbot": "Learning Management System (LMS) with AI Chatbot",
 };
 
 async function loadProduct(slug: string): Promise<Product | undefined> {
@@ -62,8 +68,19 @@ const seoOverrides: Record<string, Metadata> = {
   // Description-only overrides: the product copy (local or CMS) runs past the
   // ~160 characters Google shows, so the meta description gets a shorter cut.
   "lms-ai-chatbot": {
+    title: "Learning Management System (LMS) with AI Chatbot",
     description:
-      "Learning management system with an AI chatbot: courses, learning resources, assessments and instant student assistance in one digital environment.",
+      "Learning management system for colleges with an AI chatbot: courses, assignments, online assessments, progress tracking and instant answers to student queries.",
+    keywords: [
+      "Learning Management System",
+      "LMS for Colleges",
+      "LMS Software",
+      "College LMS",
+      "AI Chatbot for Colleges",
+      "AI Chatbot for Students",
+      "LMS with AI Chatbot",
+      "Online Assessment Software",
+    ],
   },
   "inventory-management": {
     title: "Inventory Management System for Campuses",
@@ -154,7 +171,7 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "school-erp": {
-    title: "School ERP & School Management Software",
+    title: "School Management System & School ERP Software",
     description:
       "School management software for CBSE, state-board and matriculation schools: admissions, attendance, fees, exams, report cards, transport and a parent app.",
     keywords: [
@@ -192,10 +209,13 @@ const seoOverrides: Record<string, Metadata> = {
     ],
   },
   "college-erp": {
-    title: "College & Campus ERP Software for India",
+    // "College management system" is what buyers type (paid-search terms, Dec 2026);
+    // "campus ERP software" keeps the phrase the page already ranks for.
+    title: "College Management System & Campus ERP Software",
     description:
-      "College and campus ERP software for affiliated and autonomous colleges: admissions, attendance, OBE, exams, fees, hostel and NAAC reports in one system.",
+      "College management system and ERP software for affiliated and autonomous colleges: admissions, attendance, OBE, exams, fees, hostel and NAAC reports in one.",
     keywords: [
+      "College Management System",
       "College ERP Software",
       "Campus ERP",
       "Campus ERP Software",
@@ -286,6 +306,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     "inventory-management",
     "fees-management",
     "online-examination",
+    "lms-ai-chatbot",
   ]);
   const hasRichContent = richContentSlugs.has(product.slug);
 
@@ -306,6 +327,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
     ...(product.slug === "inventory-management" ? [faqJsonLd(inventoryFaqs)] : []),
     ...(product.slug === "fees-management" ? [faqJsonLd(feesContent.faqs)] : []),
     ...(product.slug === "online-examination" ? [faqJsonLd(onlineExamContent.faqs)] : []),
+    ...(product.slug === "lms-ai-chatbot" ? [faqJsonLd(lmsContent.faqs)] : []),
   ];
 
   return (
@@ -375,6 +397,7 @@ export default async function ProductPage({ params }: ProductPageProps) {
       {product.slug === "inventory-management" && <InventoryContent />}
       {product.slug === "fees-management" && <ModuleDeepContent {...feesContent} />}
       {product.slug === "online-examination" && <ModuleDeepContent {...onlineExamContent} />}
+      {product.slug === "lms-ai-chatbot" && <ModuleDeepContent {...lmsContent} />}
 
       {/* ── Key Features (only for products without a bespoke content page) ── */}
       {!hasRichContent && (
@@ -414,6 +437,15 @@ export default async function ProductPage({ params }: ProductPageProps) {
                 {p.title}
               </Link>
             ))}
+          {/* Admissions is a module with its own page, not an entry in the products list. */}
+          {["college-erp", "university-erp", "school-erp", "fees-management"].includes(product.slug) && (
+            <Link
+              href="/products/admission-management"
+              className="rounded-full border border-navy-200 px-5 py-2.5 text-sm font-medium text-navy-800 hover:border-primary-400 hover:text-primary-600"
+            >
+              Admission Management
+            </Link>
+          )}
         </div>
       </section>
 

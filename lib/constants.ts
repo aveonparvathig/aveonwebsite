@@ -19,6 +19,9 @@ export const siteConfig = {
     country: "IN",
     mapUrl:
       "https://www.google.com/maps/search/?api=1&query=Aveon+Infotech+Private+Limited+Kathir+Avenue+Hope+College+Coimbatore",
+    // Keyless Google Maps embed for the contact page, searching the same name and address.
+    mapEmbedUrl:
+      "https://www.google.com/maps?q=Aveon+Infotech+Private+Limited,+33,+Kathir+Avenue,+Andal+Veedi+3rd+Street,+Hope+College,+Coimbatore+641004&output=embed",
     hours: {
       days: ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
       opens: "08:30",

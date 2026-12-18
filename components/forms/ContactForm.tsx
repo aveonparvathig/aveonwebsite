@@ -158,22 +158,22 @@ export default function ContactForm({ defaultSubject }: ContactFormProps = {}) {
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <input placeholder="Name *" autoComplete="off" className={inputClass} {...register("name")} />
+          <input placeholder="Name *" aria-label="Name" autoComplete="off" className={inputClass} {...register("name")} />
           {errors.name && <p className="mt-1 text-xs text-red-600">{errors.name.message}</p>}
         </div>
         <div>
-          <input placeholder="Email *" type="email" autoComplete="off" className={inputClass} {...register("email")} />
+          <input placeholder="Email *" aria-label="Email" type="email" autoComplete="off" className={inputClass} {...register("email")} />
           {errors.email && <p className="mt-1 text-xs text-red-600">{errors.email.message}</p>}
         </div>
       </div>
 
       <div className="grid gap-4 sm:grid-cols-2">
         <div>
-          <input placeholder="Phone *" type="tel" autoComplete="off" className={inputClass} {...register("phone")} />
+          <input placeholder="Phone *" aria-label="Phone" type="tel" autoComplete="off" className={inputClass} {...register("phone")} />
           {errors.phone && <p className="mt-1 text-xs text-red-600">{errors.phone.message}</p>}
         </div>
         <div>
-          <input placeholder="Subject *" autoComplete="off" className={inputClass} {...register("subject")} />
+          <input placeholder="Subject *" aria-label="Subject" autoComplete="off" className={inputClass} {...register("subject")} />
           {errors.subject && <p className="mt-1 text-xs text-red-600">{errors.subject.message}</p>}
         </div>
       </div>
@@ -181,6 +181,7 @@ export default function ContactForm({ defaultSubject }: ContactFormProps = {}) {
       <div>
         <textarea
           placeholder="Your message *"
+          aria-label="Your message"
           rows={3}
           autoComplete="off"
           className={`${inputClass} resize-none overflow-y-auto transition-[height] duration-150`}

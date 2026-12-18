@@ -35,7 +35,7 @@ export const products: Product[] = [
     title: "College ERP",
     slug: "college-erp",
     category: "erp",
-    tagline: "Campus Management System",
+    tagline: "College Management System",
     description:
       "One platform for your entire college: admissions, academics, OBE, CBCS, COE, fees, library, hostel, HR, placement, NAAC and analytics on a single connected campus.",
     features: [
@@ -255,9 +255,13 @@ export const products: Product[] = [
 ];
 
 /** Wording fixes applied on top of CMS content, so they hold even when Sanity still has the old text. */
-export function applyProductOverrides<T extends { slug?: string; description?: string }>(product: T): T {
+export function applyProductOverrides<T extends { slug?: string; description?: string; tagline?: string }>(product: T): T {
   if (product?.slug === "university-erp" && product.description) {
     return { ...product, description: product.description.replace(", placement,", ", Controller of Examinations,") };
+  }
+  // Buyers search "college management system"; the label above the page heading and in the menu says so.
+  if (product?.slug === "college-erp" && product.tagline) {
+    return { ...product, tagline: "College Management System" };
   }
   return product;
 }

@@ -30,6 +30,5 @@ export default function robots(): MetadataRoute.Robots {
       { userAgent: aiCrawlers, allow: "/", disallow: privatePaths },
     ],
     sitemap: `${siteConfig.url}/sitemap.xml`,
-    host: siteConfig.url,
   };
 }

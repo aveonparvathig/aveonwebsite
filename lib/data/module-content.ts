@@ -246,3 +246,207 @@ export const onlineExamContent: ModuleDeepContentProps = {
     },
   ],
 };
+
+/*
+ * Admission management page (/products/admission-management), added 18 Dec 2026.
+ * Admissions is a module of College, University and School ERP, not a 15th
+ * product, so it is not in lib/data/products.ts. Every feature named here is
+ * already listed under "Admission Management" on those three product pages;
+ * do not add merit lists, counselling rounds, entrance tests or messaging
+ * channels without the owner's confirmation.
+ */
+export const admissionProduct = {
+  title: "Admission Management",
+  slug: "admission-management",
+  category: "management" as const,
+  tagline: "Admission Management System",
+  description:
+    "Admission management for colleges, universities and schools: enquiries, online and offline applications, certificate verification, online payment and one-step conversion from candidate to student.",
+  features: [
+    "Online & offline admission",
+    "Website enquiry & candidate profile",
+    "Application sales & course preference",
+    "Certificate verification",
+    "Online payment & candidate-to-student conversion",
+    "Admission reports & student strength analysis",
+  ],
+  order: 0,
+};
+
+export const admissionContent: ModuleDeepContentProps = {
+  introTitle: "What is an admission management system?",
+  intro: [
+    "An admission management system is the software a college, university or school uses to run admissions from the first enquiry to the day the applicant becomes a student. It records enquiries, takes applications online and at the counter, holds each candidate's profile, qualifications and course preference, records the payment, tracks certificate verification and converts the admitted candidate into a student record.",
+    "Aveon Admission Management is a module of Aveon College ERP, University ERP and School ERP. The record created at admission is the same record that academics, fees, examinations, hostel and library use afterwards, so nothing is typed in a second time.",
+    "Many institutions still run admissions on paper forms, a spreadsheet of enquiries and a separate fee register. The cost shows up twice. First as re-entry: each admitted student is typed again into the student register, the fee system and the ID-card list. Then as missing answers: nobody can say how many enquiries became applications, or how many students each programme has admitted, without counting by hand.",
+    "With admissions inside the ERP, an enquiry from the website or the front office becomes a candidate record. The application adds qualifications, contact details and course preference. Certificates are verified against it. When the candidate is admitted, one conversion step creates the student, and admission reports and student strength analysis read from the same records.",
+  ],
+  stepsTitle: "How admissions work in Aveon",
+  steps: [
+    { title: "Capture the enquiry", text: "Enquiries from the website form and the front office are recorded as candidates, with contact details and the course they asked about." },
+    { title: "Take the application", text: "Applications are accepted online or at the counter, and application sales are recorded, so both routes end up in one list." },
+    { title: "Complete the candidate profile", text: "Qualifications, contact details and course preference are held on the candidate's profile, ready for the office to review." },
+    { title: "Record the payment", text: "Candidates can pay online, and the payment is recorded against their application." },
+    { title: "Verify certificates", text: "The office checks the candidate's certificates against the application and records the verification." },
+    { title: "Convert candidate to student", text: "An admitted candidate becomes a student in one step. The profile, qualifications and course carry over to the student record." },
+    { title: "Record scholarships", text: "Scholarships are recorded against the admitted student, so the fee office starts from the right figure." },
+    { title: "Review admission reports", text: "Admission reports and student strength analysis show management where each course stands during the admission season." },
+  ],
+  featuresTitle: "Admission management features",
+  features: [
+    { title: "Online & offline admission", text: "Run online applications and counter admissions side by side. Both create the same candidate record, so the office works from one list." },
+    { title: "Website enquiry", text: "An enquiry submitted on your website arrives in the ERP as a candidate, instead of sitting in an inbox waiting to be copied." },
+    { title: "Application sales", text: "Record applications issued and sold, so the number of forms out matches the number of applications that come back." },
+    { title: "Candidate enquiry & profile", text: "Each candidate has one profile from first enquiry onward, which the admission office updates as the application progresses." },
+    { title: "Qualification & contact details", text: "Previous qualifications and contact details are captured on the application and stay with the student after admission." },
+    { title: "Course preference", text: "Candidates state the course they are applying for, and the office sees demand course by course." },
+    { title: "Certificate verification", text: "Verification of a candidate's certificates is recorded against the application, so it is clear who has been checked and who has not." },
+    { title: "Online payment", text: "Candidates pay online during admission, and the payment sits on the same record as the application." },
+    { title: "Candidate-to-student conversion", text: "One step turns an admitted candidate into a student. No one re-types the application into a student register." },
+    { title: "Bulk student import", text: "Bring existing students in from Excel, with their photos, when you first move to the ERP or admit a large batch at once." },
+    { title: "Scholarship management", text: "Record scholarships at admission so that the student's fee account reflects them from the first term." },
+    { title: "Admission reports & student strength", text: "Admission reports and student strength analysis are produced from the admission records, in place of manual counts." },
+  ],
+  rolesTitle: "Who uses it",
+  roles: [
+    { role: "Admission office", text: "Record enquiries, receive applications, verify certificates and convert admitted candidates from one screen." },
+    { role: "Principal & management", text: "Follow admissions and student strength during the season without asking for a spreadsheet." },
+    { role: "Applicants & parents", text: "Enquire on the website, apply online and pay online, without a trip to the campus for each step." },
+    { role: "Accounts & fee office", text: "Start each student's fee account from the admission record, with scholarships already on it." },
+  ],
+  benefitsTitle: "What changes for the admission office",
+  benefits: [
+    "An admitted candidate becomes a student without being typed in again.",
+    "Every enquiry is on record, so follow-up does not depend on a notebook.",
+    "Online and counter applications sit in one list.",
+    "Certificate verification is recorded against each candidate.",
+    "Student strength is a report, not a manual count.",
+    "Fees, academics and examinations start from the admission record.",
+  ],
+  connectedTitle: "Where the admission record goes next",
+  connected: [
+    { label: "College ERP", href: "/products/college-erp", text: "Admissions for affiliated and autonomous colleges, on the same database as academics, OBE, examinations and NAAC data." },
+    { label: "University ERP", href: "/products/university-erp", text: "Admission, registration and student records for a university, connected to examinations, fees and research." },
+    { label: "School ERP", href: "/products/school-erp", text: "Online admission and enquiry, application management and registration for schools, with a parent portal." },
+    { label: "Fees Management", href: "/products/fees-management", text: "Fee structures, online collection and receipts that pick up each student from the admission record." },
+  ],
+  faqs: [
+    {
+      question: "What is an admission management system?",
+      answer: "An admission management system runs an institution's admissions from enquiry to enrolment: enquiries, applications, candidate profiles, payments, certificate verification and the conversion of admitted candidates into students. In a campus ERP it shares one record with academics, fees and examinations.",
+    },
+    {
+      question: "Is Aveon Admission Management a separate product?",
+      answer: "It is a module of Aveon College ERP, University ERP and School ERP. In a demo we walk through admissions on your own process and help you decide which modules your institution should start with.",
+    },
+    {
+      question: "Does it handle both online and offline admissions?",
+      answer: "Yes. Online applications and counter admissions both create the same candidate record, so the admission office works from a single list.",
+    },
+    {
+      question: "Can applicants pay online?",
+      answer: "Yes. Candidates can pay online during admission, and the payment is recorded against their application.",
+    },
+    {
+      question: "What happens after a candidate is admitted?",
+      answer: "The candidate is converted to a student in one step. The profile, qualifications and course carry over, and the same student record is then used for academics, attendance, fees, examinations, library and hostel.",
+    },
+    {
+      question: "Can we import our existing students?",
+      answer: "Yes. Students can be imported in bulk from Excel, including their photos.",
+    },
+    {
+      question: "Does it work for schools as well as colleges?",
+      answer: "Yes. Aveon School ERP includes online admission and enquiry, application management, candidate registration, student profiles and qualifications, document details and admission reports.",
+    },
+    {
+      question: "Can we see it before deciding?",
+      answer: "Yes. The demo is free. We show admissions on a process like yours, from enquiry to student conversion.",
+    },
+  ],
+};
+
+/*
+ * LMS & AI Chatbot page body, added 18 Dec 2026. Feature claims stay within
+ * the product's own feature list (lib/data/products.ts) and what the site's
+ * guides already say about the chatbot: it answers from the student's own ERP
+ * record. Do not name languages, messaging channels, video tools or content
+ * standards without the owner's confirmation.
+ */
+export const lmsContent: ModuleDeepContentProps = {
+  introTitle: "What is a learning management system with an AI chatbot?",
+  intro: [
+    "A learning management system (LMS) is the software a college uses to deliver courses online: faculty publish course material, set assignments and assessments, and follow each student's progress, while students find everything for a course in one place. Aveon LMS adds an AI chatbot that answers students' routine questions straight away.",
+    "Aveon LMS is integrated with the campus ERP's course and enrolment data. A student who is enrolled in a course in the ERP is in the course in the LMS, and faculty do not maintain a second list of classes.",
+    "The chatbot is connected to the ERP, so it is not a generic FAQ bot. Questions such as \"when is my fee due?\", \"what is my attendance?\" and \"how do I get a bonafide certificate?\" are answered from the student's own record. Those are the questions that fill a campus office every day, and a chatbot that can only repeat the FAQ page does not reduce them.",
+  ],
+  stepsTitle: "How teaching and learning run on Aveon LMS",
+  steps: [
+    { title: "Faculty build the course", text: "Faculty author the course and add its learning material, organised the way the course is taught." },
+    { title: "Students open their courses", text: "Students see the courses they are enrolled in, with the material, assignments and assessments for each." },
+    { title: "Set assignments & assessments", text: "Faculty set assignments and online assessments, and students complete them in the LMS." },
+    { title: "Discuss", text: "Discussion forums give each course a place for questions and answers outside the classroom." },
+    { title: "Ask the chatbot", text: "Students ask routine questions in plain language and the AI chatbot answers at once, from their own record." },
+    { title: "Track progress", text: "Progress tracking and analytics show faculty how each student and each course is doing." },
+  ],
+  featuresTitle: "LMS and AI chatbot features",
+  features: [
+    { title: "Course authoring & delivery", text: "Faculty create courses and deliver learning material to the students enrolled in them." },
+    { title: "AI chatbot for student support", text: "Instant answers to routine student queries, such as fee dates, attendance and certificate requests, from the student's own ERP record." },
+    { title: "Assignments", text: "Set, collect and review assignments inside the course, in place of paper and email." },
+    { title: "Online assessments", text: "Run assessments online as part of the course." },
+    { title: "Progress tracking & analytics", text: "See progress student by student and course by course, so faculty can act before the end of term." },
+    { title: "Discussion forums", text: "Course forums where students and faculty carry on the conversation after class." },
+    { title: "Certificates & gamification", text: "Award certificates on completion and use gamification to keep students engaged." },
+    { title: "One record with the ERP", text: "Courses and enrolments come from the campus ERP, so the LMS and the office work from the same student data." },
+  ],
+  rolesTitle: "Who uses it",
+  roles: [
+    { role: "Faculty", text: "Publish course material, set assignments and assessments, and follow each student's progress." },
+    { role: "Students", text: "Find every course in one place, submit work online and get routine answers from the chatbot." },
+    { role: "HODs & academic heads", text: "See learning progress across courses from the analytics, without collecting reports." },
+    { role: "Campus office", text: "Spend less time on repeated questions, because the chatbot answers them from the student's record." },
+  ],
+  benefitsTitle: "What changes on campus",
+  benefits: [
+    "Course material, assignments and assessments for a course are in one place.",
+    "Faculty do not keep a separate list of students for the LMS.",
+    "Students get routine answers at once, at any hour.",
+    "The chatbot answers from the student's actual record, so the answer is specific to them.",
+    "Progress is visible during the term, not only after the examination.",
+    "Office staff keep their time for the conversations that need a person.",
+  ],
+  connectedTitle: "Connected Aveon modules",
+  connected: [
+    { label: "College ERP", href: "/products/college-erp", text: "The course and enrolment data the LMS runs on, with academics, OBE, examinations and fees." },
+    { label: "University ERP", href: "/products/university-erp", text: "LMS as part of a university-wide platform across departments and campuses." },
+    { label: "Online Examination", href: "/products/online-examination", text: "Question banks, scheduled online exams, proctoring and auto-evaluation for formal examinations." },
+    { label: "AI in higher education", href: "/blog/ai-in-higher-education", text: "Our guide to where AI works on an Indian campus today, including chatbots on live ERP data." },
+  ],
+  faqs: [
+    {
+      question: "What is a learning management system (LMS)?",
+      answer: "A learning management system is software for delivering courses online. Faculty publish course material, set assignments and assessments and track progress, and students find everything for a course in one place.",
+    },
+    {
+      question: "What does the AI chatbot answer?",
+      answer: "Routine student questions, for example when a fee is due, what their attendance is, or how to get a bonafide certificate. Because the chatbot is connected to the ERP, it answers from the student's own record.",
+    },
+    {
+      question: "How is this different from a generic FAQ chatbot?",
+      answer: "A generic chatbot repeats what is on an FAQ page. The Aveon chatbot is connected to the campus ERP, so its answers are about the individual student who is asking.",
+    },
+    {
+      question: "Is the LMS connected to the college ERP?",
+      answer: "Yes. Aveon LMS is integrated with the ERP's course and enrolment data, so students enrolled in a course in the ERP are in that course in the LMS.",
+    },
+    {
+      question: "Does the LMS support online assessments?",
+      answer: "Yes. Assignments and online assessments are part of the LMS. For formal examinations with question banks and proctoring, see Aveon Online Examination.",
+    },
+    {
+      question: "Can we see it before deciding?",
+      answer: "Yes. The demo is free, and we show the LMS and the chatbot on courses like yours.",
+    },
+  ],
+};

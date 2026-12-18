@@ -25,17 +25,12 @@ function editDate(path: string): Date | undefined {
   return iso ? new Date(iso) : undefined;
 }
 
-function entry(
-  path: string,
-  priority: number,
-  changeFrequency: Entry["changeFrequency"] = "monthly",
-  lastModified: Date | undefined = editDate(path),
-): Entry {
+// No <priority> or <changefreq>: Google and Bing ignore both, so the sitemap
+// carries only the URL and a real edit date.
+function entry(path: string, lastModified: Date | undefined = editDate(path)): Entry {
   return {
     url: `${siteConfig.url}${path}`,
     ...(lastModified ? { lastModified } : {}),
-    changeFrequency,
-    priority,
   };
 }
 
@@ -53,7 +48,8 @@ const staticRoutes = [
 ];
 
 // Indexable commercial pages that sit outside the hubs above.
-const commercialRoutes = ["/pricing", "/resources/college-erp-buyers-guide"];
+// Admission management is an ERP module with its own page, not one of the products.
+const commercialRoutes = ["/pricing", "/resources/college-erp-buyers-guide", "/products/admission-management"];
 
 const legalRoutes = ["/privacy", "/terms"];
 
@@ -82,18 +78,18 @@ const solutionRoutes = [
 
 export default function sitemap(): MetadataRoute.Sitemap {
   return [
-    entry("", 1, "weekly"),
-    ...hubRoutes.map((p) => entry(p, 0.9, "weekly")),
-    ...commercialRoutes.map((p) => entry(p, 0.8)),
-    ...staticRoutes.map((p) => entry(p, 0.7)),
-    ...legalRoutes.map((p) => entry(p, 0.3, "yearly")),
-    ...products.map((p) => entry(`/products/${p.slug}`, 0.8)),
-    ...accreditationRoutes.map((p) => entry(p, 0.7)),
-    ...serviceRoutes.map((p) => entry(p, 0.8)),
-    ...solutionRoutes.map((p) => entry(p, 0.7)),
+    entry(""),
+    ...hubRoutes.map((p) => entry(p)),
+    ...commercialRoutes.map((p) => entry(p)),
+    ...staticRoutes.map((p) => entry(p)),
+    ...legalRoutes.map((p) => entry(p)),
+    ...products.map((p) => entry(`/products/${p.slug}`)),
+    ...accreditationRoutes.map((p) => entry(p)),
+    ...serviceRoutes.map((p) => entry(p)),
+    ...solutionRoutes.map((p) => entry(p)),
     // Reviewed date = the day the competitor's site was last re-read.
-    ...comparisons.map((c) => entry(`/comparisons/${c.slug}`, 0.7, "monthly", new Date(c.reviewed))),
-    ...posts.map((p) => entry(`/blog/${p.slug}`, 0.6, "monthly", new Date(p.publishedAt))),
-    ...staticPosts.map((p) => entry(`/blog/${p.slug}`, 0.6, "monthly", new Date(p.dateModified))),
+    ...comparisons.map((c) => entry(`/comparisons/${c.slug}`, new Date(c.reviewed))),
+    ...posts.map((p) => entry(`/blog/${p.slug}`, new Date(p.updatedAt ?? p.publishedAt))),
+    ...staticPosts.map((p) => entry(`/blog/${p.slug}`, new Date(p.dateModified))),
   ];
 }

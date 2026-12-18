@@ -33,7 +33,9 @@ export async function generateMetadata({
   const { slug } = await params;
   const post = await loadPost(slug);
   if (!post) return {};
-  return { title: getPost(slug)?.seoTitle ?? post.title, description: post.excerpt };
+  const local = getPost(slug);
+  // Posts with a long-form body in the repo use the repo's excerpt too.
+  return { title: local?.seoTitle ?? post.title, description: local?.sections ? local.excerpt : post.excerpt };
 }
 
 function formatDate(iso: string) {
@@ -49,14 +51,20 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
   const post = await loadPost(slug);
   if (!post) notFound();
 
+  // A long-form body kept in the repo wins over the CMS copy of the same post.
+  const local = getPost(slug);
+  const longForm = local?.sections ? local : undefined;
+  const author = longForm?.author ?? post.author;
+  const excerpt = longForm?.excerpt ?? post.excerpt;
+
   const jsonLd = [
     articleJsonLd({
       title: post.title,
-      excerpt: post.excerpt,
+      excerpt,
       slug: post.slug,
       publishedAt: post.publishedAt,
-      dateModified: post.publishedAt,
-      author: post.author,
+      dateModified: longForm?.updatedAt ?? post.publishedAt,
+      author,
     }),
     breadcrumbJsonLd([
       { name: "Home", href: "/" },
@@ -83,11 +91,47 @@ export default async function BlogPostPage({ params }: BlogPageProps) {
           {post.title}
         </h1>
         <p className="mt-4 text-sm text-navy-500">
-          {post.author} · {formatDate(post.publishedAt)}
+          {author} · {formatDate(post.publishedAt)}
+          {longForm?.updatedAt && <> · Updated {formatDate(longForm.updatedAt)}</>}
         </p>
 
         <div className="prose-lg mt-10 space-y-5 leading-relaxed text-navy-700">
-          {post.content ? (
+          {longForm ? (
+            <>
+              {longForm.paragraphs.map((p, i) => (
+                <p key={i}>{p}</p>
+              ))}
+              {longForm.sections!.map((s) => (
+                <section key={s.heading} className="space-y-4 pt-4">
+                  <h2 className="text-2xl font-bold leading-snug text-navy-900">{s.heading}</h2>
+                  {s.paragraphs?.map((p, i) => (
+                    <p key={i}>{p}</p>
+                  ))}
+                  {s.list && (
+                    <ul className="list-disc space-y-2.5 pl-6 marker:text-primary-600">
+                      {s.list.map((item) => (
+                        <li key={item}>{item}</li>
+                      ))}
+                    </ul>
+                  )}
+                </section>
+              ))}
+              {longForm.related && (
+                <section className="space-y-3 pt-4">
+                  <h2 className="text-2xl font-bold leading-snug text-navy-900">Related reading</h2>
+                  <ul className="list-disc space-y-2 pl-6 marker:text-primary-600">
+                    {longForm.related.map((r) => (
+                      <li key={r.href}>
+                        <Link href={r.href} className="font-semibold text-primary-600 hover:text-primary-700">
+                          {r.label}
+                        </Link>
+                      </li>
+                    ))}
+                  </ul>
+                </section>
+              )}
+            </>
+          ) : post.content ? (
             /* eslint-disable-next-line @typescript-eslint/no-explicit-any */
             <PortableText value={post.content as any} />
           ) : (

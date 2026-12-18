@@ -383,7 +383,7 @@ export const collegeErpFaqs: { question: string; answer: string }[] = [
   {
     question: "What is a College ERP?",
     answer:
-      "A College ERP is an integrated platform that runs a college's academic, administrative and operational processes in one place, from admission to graduation, replacing the dozens of disconnected tools most institutions juggle today.",
+      "A College ERP, also called a college management system, is an integrated platform that runs a college's academic, administrative and operational processes in one place, from admission to graduation, replacing the dozens of disconnected tools most institutions juggle today.",
   },
   {
     question: "What is the difference between College ERP and a Campus Management System?",

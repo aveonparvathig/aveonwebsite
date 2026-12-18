@@ -1,6 +1,7 @@
 import type { Metadata } from "next";
 import Link from "next/link";
 import RelatedGuides from "@/components/blog/RelatedGuides";
+import { BreadcrumbSchema } from "@/components/seo/BreadcrumbSchema";
 
 export const metadata: Metadata = {
   title: "Multi-Campus Management | Unified Platform",
@@ -44,6 +45,12 @@ export default function MultiCampusPage() {
 
   return (
     <div className="min-h-dvh bg-white">
+      <BreadcrumbSchema
+        trail={[
+          { name: "Solutions", href: "/solutions" },
+          { name: "Multi-Campus Management", href: "/solutions/multi-campus-management" },
+        ]}
+      />
       {/* Hero */}
       <section className="relative overflow-hidden bg-gradient-to-b from-primary-50 to-white py-16 sm:py-20 lg:py-24">
         <div className="mx-auto max-w-[1320px] px-4 sm:px-6 lg:px-10">
