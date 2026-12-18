@@ -4,6 +4,7 @@ import Image from "next/image";
 import { HeroImage } from "@/components/ui/OptimizedImage";
 import { faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import CTASection from "@/components/sections/CTASection";
+import RelatedServices from "@/components/sections/RelatedServices";
 import OffshoreContent, { offshoreFaqs } from "@/components/sections/OffshoreContent";
 
 export const metadata: Metadata = {
@@ -105,6 +106,8 @@ export default function OffshoreTeamPage() {
       </section>
 
       <OffshoreContent />
+
+      <RelatedServices current="/services/offshore-team" />
 
       <CTASection />
     </>

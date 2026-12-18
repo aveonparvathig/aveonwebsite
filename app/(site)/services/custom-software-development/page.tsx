@@ -4,6 +4,7 @@ import Image from "next/image";
 import { HeroImage } from "@/components/ui/OptimizedImage";
 import { faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import CTASection from "@/components/sections/CTASection";
+import RelatedServices from "@/components/sections/RelatedServices";
 import CustomSoftwareContent from "@/components/sections/CustomSoftwareContent";
 import { customSoftwareFaqs } from "@/lib/data/custom-software-faqs";
 
@@ -100,6 +101,8 @@ export default function CustomSoftwareDevelopmentPage() {
       </section>
 
       <CustomSoftwareContent />
+
+      <RelatedServices current="/services/custom-software-development" />
 
       <CTASection />
     </>

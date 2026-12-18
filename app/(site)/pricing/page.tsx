@@ -263,7 +263,7 @@ export default function PricingPage() {
             </p>
             <p className="mt-5 text-sm text-navy-600">
               Prefer to talk?{" "}
-              <a href={`tel:${tel}`} className="font-semibold text-primary-600">{siteConfig.phone}</a>
+              <a href={`tel:${tel}`} className="-my-3 inline-block py-3 font-semibold text-primary-600">{siteConfig.phone}</a>
               {" · "}Mon–Sat, 8:30 AM–6:30 PM IST
             </p>
             <div className="mt-3">

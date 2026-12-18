@@ -16,7 +16,10 @@ export default function AboutSection() {
           </h2>
 
           <p className="mt-4.5 max-w-[520px] text-[17px] leading-[1.72] text-navy-700">
-            Aveon Infotech builds{" "}
+            {/* A plain "who we are" statement that a search or AI answer can
+                quote. Every figure comes from siteConfig; add no new claims. */}
+            Aveon Infotech is a software company in Coimbatore, India, founded in{" "}
+            {siteConfig.stats.foundedYear}. It builds{" "}
             <Link href="/products/college-erp" className="font-semibold text-primary-600 hover:underline">
               campus ERP software for colleges
             </Link>{" "}
@@ -24,8 +27,8 @@ export default function AboutSection() {
             <Link href="/products/university-erp" className="font-semibold text-primary-600 hover:underline">
               university ERP
             </Link>
-            , used by {siteConfig.stats.institutions} institutions across India to run admissions, exams, fees,
-            HR, hostel and NAAC reporting on one database.
+            . Its {siteConfig.stats.products} products are used by {siteConfig.stats.institutions} institutions
+            across India to run admissions, exams, fees, HR, hostel and NAAC reporting on one database.
           </p>
           <p className="mt-3 max-w-[520px] text-[17px] leading-[1.72] text-navy-700">
             Our platforms are engineered to enterprise security and reliability standards, bringing consistent quality to every solution we build.

@@ -92,7 +92,7 @@ export default function ContactPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-primary-600">Call Us</p>
               <a
                 href={`tel:${siteConfig.phone.replace(/\s/g, "")}`}
-                className="mt-1 block text-xl font-bold text-navy-900 transition-colors hover:text-primary-600"
+                className="block py-2 text-xl font-bold text-navy-900 transition-colors hover:text-primary-600"
               >
                 {siteConfig.phone}
               </a>
@@ -111,7 +111,7 @@ export default function ContactPage() {
               <p className="text-xs font-bold uppercase tracking-wider text-primary-600">Email Us</p>
               <a
                 href={`mailto:${siteConfig.email}`}
-                className="mt-1 block text-xl font-bold text-navy-900 transition-colors hover:text-primary-600"
+                className="block py-2 text-xl font-bold text-navy-900 transition-colors hover:text-primary-600"
               >
                 {siteConfig.email}
               </a>

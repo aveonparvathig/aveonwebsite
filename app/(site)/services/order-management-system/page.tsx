@@ -4,6 +4,7 @@ import Image from "next/image";
 import { HeroImage } from "@/components/ui/OptimizedImage";
 import { faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import CTASection from "@/components/sections/CTASection";
+import RelatedServices from "@/components/sections/RelatedServices";
 import OrderManagementContent, { orderManagementFaqs } from "@/components/sections/OrderManagementContent";
 
 export const metadata: Metadata = {
@@ -100,6 +101,8 @@ export default function OrderManagementPage() {
       </section>
 
       <OrderManagementContent />
+
+      <RelatedServices current="/services/order-management-system" />
 
       <CTASection />
     </>

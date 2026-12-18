@@ -4,6 +4,7 @@ import Image from "next/image";
 import { HeroImage } from "@/components/ui/OptimizedImage";
 import { faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import CTASection from "@/components/sections/CTASection";
+import RelatedServices from "@/components/sections/RelatedServices";
 import MobileAppContent, { mobileAppFaqs } from "@/components/sections/MobileAppContent";
 
 export const metadata: Metadata = {
@@ -96,6 +97,8 @@ export default function MobileAppDevelopmentPage() {
       </section>
 
       <MobileAppContent />
+
+      <RelatedServices current="/services/mobile-app-development" />
 
       <CTASection />
     </>

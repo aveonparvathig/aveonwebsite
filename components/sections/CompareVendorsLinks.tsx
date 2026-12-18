@@ -12,21 +12,21 @@ export default function CompareVendorsLinks() {
             Side-by-side comparisons using facts from each vendor&apos;s own website, including where they are the
             better fit, plus a scorecard you can apply to any vendor.
           </p>
-          <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2 text-[15px]">
+          <ul className="mt-2 flex flex-wrap gap-x-6 text-[15px]">
             {comparisons.map((c) => (
               <li key={c.slug}>
-                <Link href={`/comparisons/${c.slug}`} className="font-semibold text-primary-600 hover:underline">
+                <Link href={`/comparisons/${c.slug}`} className="inline-flex min-h-11 items-center font-semibold text-primary-600 hover:underline">
                   Aveon vs {c.vendor}
                 </Link>
               </li>
             ))}
             <li>
-              <Link href="/comparisons" className="font-semibold text-primary-600 hover:underline">
+              <Link href="/comparisons" className="inline-flex min-h-11 items-center font-semibold text-primary-600 hover:underline">
                 Vendor scorecard
               </Link>
             </li>
             <li>
-              <Link href="/resources/college-erp-buyers-guide" className="font-semibold text-primary-600 hover:underline">
+              <Link href="/resources/college-erp-buyers-guide" className="inline-flex min-h-11 items-center font-semibold text-primary-600 hover:underline">
                 ERP buyer&apos;s guide
               </Link>
             </li>

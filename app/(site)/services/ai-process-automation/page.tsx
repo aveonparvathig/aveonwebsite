@@ -4,6 +4,7 @@ import Image from "next/image";
 import { HeroImage } from "@/components/ui/OptimizedImage";
 import { faqJsonLd, breadcrumbJsonLd, serviceJsonLd } from "@/lib/structured-data";
 import CTASection from "@/components/sections/CTASection";
+import RelatedServices from "@/components/sections/RelatedServices";
 import AiAutomationContent, { aiAutomationFaqs } from "@/components/sections/AiAutomationContent";
 
 export const metadata: Metadata = {
@@ -93,6 +94,8 @@ export default function AiProcessAutomationPage() {
       </section>
 
       <AiAutomationContent />
+
+      <RelatedServices current="/services/ai-process-automation" />
 
       <CTASection />
     </>
