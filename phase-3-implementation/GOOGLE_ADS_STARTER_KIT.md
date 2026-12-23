@@ -1081,6 +1081,130 @@ School ₹145.03 / 11, Software ₹195.68 / 30). Software since 7 Dec: D 179 cli
 not blocked (offered, not answered): cloudseed technologies, dotcod innovation, next logic,
 technosoft, aana solutions, altos technologies, jiametric technologies.
 
+**Fri 18 Dec final and Sat 19 Dec.** Friday ended at ₹813.72, 70 clicks, 0 enquiries (College ₹358.60 /
+15, School ₹214.76 / 16, Software ₹240.36 / 39). The balance ran out that evening (₹0.04 on Saturday
+at 09:55, ads stopped); the owner paid ₹5,000 by UPI on Saturday morning (Google dates it 18 Dec) and
+ads resumed by 10:40. Payments so far: November ₹14,723.01, December ₹15,000 (4, 13 and 18 Dec).
+Saturday's ads ended at 13:30; as read at 16:10 the day stood at ₹604.65, 44 clicks, 3 enquiries (all
+Call or WhatsApp taps by their value of 50: one from S - School ERP, two from A - College ERP):
+College ₹89.49 / 4, School ₹246.51 / 17 (paused by the hourly rule), Software ₹268.65 / 23 (paused by
+the rule; two clicks posted late). Week Mon 14 to Sat 19 Dec: ₹4,779.97 of ₹7,000. Balance ₹4,337.61.
+Software since 7 Dec: D 211 clicks / 8 enquiries, R 14 / 0, M 6 / 0 (231 clicks, ₹2,795.15).
+
+**Sat 19 Dec 13:45: seven phrase negatives added on the owner's "Block them", verified by the table
+counts.** School 151 → 155: `"smc"`, `"kidzdestiny"`, `"schoolingen"`, `"ashram"` (five clicks,
+₹71.14, all via the keyword "school management system": other schools' or products' names). Software
+57 → 59: `"cognithorz"`, `"technosoft"` (the searches "cognithorz ooty" ₹11.42 and "tesco technosoft"
+₹7.38: other companies' names). College 128 → 129: `"applicant dashboard"` (one click, ₹25.16, in ad
+group E: a portal seeker). Not blocked: "xeas" (one Software click, ₹15.47, not identified).
+
+**Mon 21 Dec: two-week review of the Software campaign (7-20 Dec, 12 ad days), read-only.** Campaign:
+2,059 impressions, 230 clicks, ₹2,789.79, 8 enquiries (4 forms, 4 Call or WhatsApp taps by value) =
+₹348.72 per enquiry, average click ₹12.13. Same window for the others: School ₹4,330.98 / 310 clicks /
+7 taps (₹618.71 each); College ₹6,192.67 / 233 clicks / 5 taps (₹1,238.53 each).
+By ad group: D 210 clicks, ₹2,309.49, 8 enquiries (₹288.69 each); R 14 clicks, ₹344.56, 0; M 6
+clicks, ₹135.74, 0. By keyword (clicks / cost / enquiries): "software development company" phrase 75 /
+₹661.63 / 2; [software development company in coimbatore] 57 / ₹608.28 / 1; [software development
+services in coimbatore] 48 / ₹524.54 / 2; [custom software development company in coimbatore] 24 /
+₹443.79 / 2; [software development companies in coimbatore] 5 / ₹68.87 / 1; [erp software company in
+coimbatore] 11 / ₹231.02 / 0; [erp software development company] 2 / ₹79.26 / 0; [custom erp software
+development] 1 / ₹34.28 / 0; [app developers in coimbatore] 3 / ₹102.66 / 0; [mobile app developers in
+coimbatore] 3 / ₹33.08 / 0; the other five keywords 1 click between them.
+Search terms: 158 of 230 clicks visible (62 terms); almost all are "software company / companies in
+coimbatore" wordings; junk about 11 clicks, ₹167 (other companies' names, "top ten in India" lists,
+other cities). R's visible searches were all ERP-company searches (9 clicks, ₹222). Reading: D works
+and is limited by its ₹240 stop on busy days; R and M have too few clicks to judge (at the campaign's
+3.5% rate, 15 clicks would bring about half an enquiry). Today so far (not in the window): 26 clicks,
+₹110.98, 1 form in D; R reached its 15th click.
+
+**Mon 21 Dec about 13:00: owner says the Software enquiries were "mostly not" genuine; seven phrase
+negatives added to ad group D only, on the owner's "Add them", verified in the list (campaign list 59
+→ 66, seven rows at ad group level).** `"software companies"`, `"software company"`, `"it companies"`,
+`"it company"`, `"it firms"`, `"it industry"`, `"startup"`. Reason: about 140 of D's 158 visible
+clicks were company look-ups ("software companies in coimbatore" and similar), and 5 of the 6
+traceable enquiries came from them. "software development company / companies" still match, because
+"development" sits between the words; R and M are untouched, so "erp software companies in
+coimbatore" still shows. Expected: D falls to a handful of clicks a week and the campaign's spend
+drops by roughly ₹150-200 a day. Reversible by removing the seven rows. Review after one week (about
+Mon 28 Dec) before deciding what to do with the freed budget. So the ₹349 per enquiry above
+overstates the campaign: do not use it to argue for moving budget to Software.
+
+**Mon 21 Dec final:** ₹813.79, 76 clicks, 3 forms (all Software D). College ₹396.54 (15 clicks,
+stopped by the rule), School ₹233.79 (18), Software ₹183.46 (43). After the D negatives, Software's
+visible clicks were other companies' names through the phrase keyword ("cts saravanampatti",
+"cloudseed technologies coimbatore", "ar company near me").
+
+**Tue 22 Dec final (read 18:40):** ₹833.64, 49 clicks, 5 enquiries. College ₹443.18 (15 clicks,
+stopped by the rule at about 16:20; 3 Demo/Lead forms and 1 Call or WhatsApp tap, all ad group A, from
+"college erp" and "college management system"), School ₹171.37 (14), Software ₹219.09 (20 clicks, 1
+Call or WhatsApp tap in D). Junk: School 5 of 10 listed clicks, ₹63.74 (shalapro 2, skulex, edu mitra,
+vidya cube); Software 7 of 12 listed clicks (infosys 3, capestart, embedded company, it services
+companies, it solutions). The intended search "software development companies coimbatore" got 3
+clicks for ₹6.03. Those junk phrases were offered as negatives three times and not answered: not
+blocked.
+
+**Wed 23 Dec about 10:35: phrase keyword `"software development company"` paused in ad group D, on the
+owner's "Pause it", verified in the keyword list (Paused; the other 14 keywords still Eligible).**
+Reason: it was the source of the other-company-name clicks, which change every day and cannot be
+blocked one by one: this morning 3 of Software's 4 clicks (₹28.10 of ₹32.09: "cognisive coimbatore",
+"info nimblix in", "zenvora technologies hadapsar"), and most of Tuesday's junk. Over 7-20 Dec it took
+75 clicks, ₹661.63, for 2 enquiries. The exact keywords [software development company] and [software
+development company in coimbatore] keep running. Expected: D gets quieter still. Reversible by
+enabling the keyword again. Software since 7 Dec at this point: D 276 clicks / 12 enquiries (7 forms,
+5 taps), R 15 / 0, M 6 / 0 (297 clicks, ₹3,224.43). Review still about Mon 28 Dec.
+
+**Wed 23 Dec about 15:45: 30-day read (23 Nov - 22 Dec) on the owner's "optimise", then nine negatives
+added.** Account: ₹14,988.41, 901 clicks, 29 enquiries (₹516.84 each). College ₹7,032.39 / 263 clicks
+/ 9 (₹781.38 each); School ₹4,749.49 / 343 / 7 (₹678.50); Software ₹3,206.53 / 295 / 13 (₹246.66,
+mostly not genuine by the owner's word).
+By ad group (clicks / cost / enquiries): College A 187 / about ₹5,021 / 9 (₹558 each: [college
+management system] 83 / ₹2,164.14 / 4, [college erp] 69 / ₹1,968.93 / 2, [college management
+software] 20 / ₹487.58 / 2, [college erp software] 15 / ₹400.44 / 1); College B 50 / about ₹1,297 /
+0; College E 24 / about ₹663 / 0; N no clicks. School S 198 / ₹2,705.68 / 7 (₹386 each: phrase
+"school management system" 105 / ₹1,420.15 / 6, [school erp software] 5 / ₹64.92 / 1, [school
+management system] 53 / ₹736.75 / 0, [school erp] 21 / ₹295.59 / 0); School H 145 / ₹2,043.81 / 0
+([hostel management] 77 / ₹1,107.71, [hostel management system] 53 / ₹746.66); F no clicks.
+So about ₹4,000 of the ₹14,988 (27%) went to three ad groups with no enquiry: College B and E and
+School H. At A's and S's rates those 219 clicks would have been expected to bring about 8 enquiries.
+By device (clicks / cost / enquiries): College phones 221 / ₹5,910.58 / 9, computers 42 / ₹1,121.81 /
+0; School phones 301 / ₹4,169.99 / 4, computers 41 / ₹564.48 / 3; Software phones 202 / ₹2,239.66 /
+6, computers 93 / ₹966.87 / 7. No consistent pattern, so no device change proposed.
+Negatives added and verified (phrase, campaign level): School 155 → 159 `"shalapro"`, `"edu mitra"`,
+`"skulex"`, `"vidya cube"` (5 clicks, ₹63.74 on Tue 22 Dec); Software 66 → 71 `"infosys"`,
+`"capestart"`, `"embedded"`, `"it services"`, `"it solutions"` (8 clicks on 22-23 Dec). Segment set
+back to None and the date range to Today. Asked the owner, not done: pausing College B and E and
+School H (the owner had asked for hostel earlier, so H is the owner's call).
+
+**Owner decision, Wed 23 Dec about 16:00: "no, add negative keywords only".** College B and E and
+School H stay on; optimisation is through negative keywords. Do not propose pausing ad groups again
+unless the owner asks.
+
+**Wed 23 Dec about 17:10: 73 negatives added on the owner's approved plan, all at campaign level,
+every word verified in the lists.** Chosen from all search terms of 23 Nov - 22 Dec against the
+existing lists. Reversible by removing the rows.
+- School 159 → 189. Names that got clicks (about ₹200, 15 clicks): `"school pad"`, `schoolpad`,
+  `"one school suite"`, `"one school app"`, `mdm`, `"school desk"`, `"student graph"`,
+  `"school mitra"`, `vedanta`, `imrdlms`, `imrd`, `gnanavyuham`, `schoolmate`, `schooleartherp`,
+  `"school earth"`, `schoolease`, `"school 123"`. Student-project words, preventive:
+  `"source code"`, `php`, `java`, `python`, `"er diagram"`, `dfd`, `uml`, `"use case"`, `synopsis`,
+  `abstract`, `documentation`, `template`, `excel`.
+- College 129 → 155. Names that got clicks (about ₹122, 4 clicks): `eadmission`, `oafportal`,
+  `"oaf portal"`, `"nu erp"`, `agam`. Admission-seeker words, preventive: `"merit list"`,
+  `eligibility`, `scholarship`, `entrance`, `"hall ticket"`, `"application status"`, `allotment`,
+  `prospectus`. The same 13 student-project words as School.
+- Software 71 → 88. Names and places that got clicks (about ₹99, 9 clicks): `"cts"`, `"wipro"`,
+  `"cloudseed"`, `"soranova"`, `"cognisive"`, `"nimblix"`, `"zenvora"`, `"kolhapur"`, `"xeas"`.
+  Large IT employers, preventive: `"tcs"`, `"hcl"`, `"accenture"`, `"bosch"`, `"kgisl"`,
+  `"tech mahindra"`, `"capgemini"`, `"ibm"`.
+- Left out on purpose: `"one school"` (would block "all in one school management software"),
+  `report`, `exam`, `registration`, `booking`, `"near me"`, `pg`, `madrasah`, `"school dashboard"`,
+  `"3.0"`.
+- Limit of this change: the junk still open was only about ₹420 in 30 days (3% of spend). The
+  roughly ₹4,000 on College B, College E and School H is not touched, because their clicks are on
+  on-target wordings ("hostel management", "hostel management system", "campus management system",
+  "university management system", "admission management") that negatives cannot filter.
+- After the change: budgets ₹300 / ₹200 / ₹200, all three Eligible, date range Today, Segment None.
+
 ---
 
 ## 3. Keywords (start tight — phrase & exact only, no broad)
