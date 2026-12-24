@@ -1205,6 +1205,34 @@ existing lists. Reversible by removing the rows.
   "university management system", "admission management") that negatives cannot filter.
 - After the change: budgets ₹300 / ₹200 / ₹200, all three Eligible, date range Today, Segment None.
 
+**Wed 23 Dec 17:19 check:** ₹666.34, 36 clicks, 1 enquiry (College A, Demo/Lead form, search
+"collegeerp"). Balance ₹1,687.72. Software had no click after the 10:35 keyword pause.
+
+**Owner decision, Wed 23 Dec about 17:50: Software Development campaign off from Thu 24 Dec.**
+Done at 17:58 by pausing its three ad groups (D - Software Development, M - Mobile Apps,
+R - ERP Development), not the campaign: the morning rule enables all three campaigns at 07:00-08:00
+and would switch a paused campaign back on. So the campaign shows Enabled / Eligible with no active
+ad group and cannot spend. Rules, budgets, keywords and negatives were not touched. To switch it
+back on: enable the three ad groups (the phrase keyword "software development company" in D stays
+paused). Software since 7 Dec at the stop: about 301 clicks, ₹3,260, 12 enquiries, all in D, which
+the owner judged "mostly not" genuine. At 17:59 College (₹387.57) and School (₹257.88) were paused
+by the hourly rule for the day; day total ₹699.16, 38 clicks.
+
+**Thu 24 Dec final (read 18:58):** ₹561.02, 27 clicks, 1 enquiry (College ad group B, type not
+checked). College ₹384.27 / 14 clicks (stopped by the rule), School ₹176.75 / 13, Software ₹0 (off).
+Balance ₹874.13, no payment since 18 Dec. Week Mon-Thu about ₹2,908.
+
+**Owner decision, Thu 24 Dec about 19:00: no ads on Fri 25 Dec (Christmas) and Sat 26 Dec.**
+Done at about 19:15 through the ad schedule, because the morning rule would re-enable a paused
+campaign. College (24457638856) and School (24457300776): schedule changed from
+"Mondays - Fridays 08:30-18:30" + "Saturdays 08:30-13:30" to four rows, Mondays, Tuesdays,
+Wednesdays and Thursdays, each 08:30-18:30. Ads restart by themselves on Mon 28 Dec 08:30.
+Software schedule not touched (its ad groups are paused). Rules, budgets, bids and keywords not
+touched. Google resets the per-row figures in the Ad schedule report when rows change.
+**TO RESTORE before Fri 1 Jan 2027:** in each of the two campaigns add back "Fridays 08:30-18:30"
+and "Saturdays 08:30-13:30". The owner answered "Yes, run both" for Fri 1 and Sat 2 Jan (24 Dec),
+so restore on Mon 28 Dec; not before Sat 26 Dec 13:30, or ads would run on the holiday.
+
 ---
 
 ## 3. Keywords (start tight — phrase & exact only, no broad)
